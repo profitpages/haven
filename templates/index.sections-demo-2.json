@@ -1,5 +1,40 @@
 {
   "sections": {
+    "founder_note_founder_s_note": {
+      "type": "founder-note",
+      "settings": {}
+    },
+    "gift_guide_gift_guide": {
+      "type": "gift-guide",
+      "settings": {},
+      "blocks": {
+        "tier_1": {
+          "type": "tier",
+          "settings": {}
+        },
+        "tier_2": {
+          "type": "tier",
+          "settings": {
+            "label": "Under $500",
+            "title": "Everyday essentials",
+            "text": "Side tables, lamps and mirrors."
+          }
+        },
+        "tier_3": {
+          "type": "tier",
+          "settings": {
+            "label": "Statement",
+            "title": "Statement pieces",
+            "text": "Sofas, dining tables and sideboards."
+          }
+        }
+      },
+      "block_order": [
+        "tier_1",
+        "tier_2",
+        "tier_3"
+      ]
+    },
     "hero_hero": {
       "type": "hero",
       "settings": {}
@@ -100,6 +135,22 @@
         "text": "<p>Start with one piece you love, then let the room grow around it.</p>",
         "button_label": "Explore the collection",
         "placeholder_art": "chair"
+      }
+    },
+    "image_with_text_image_with_text_floating": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "card",
+        "image_side": "left",
+        "min_height": 640,
+        "color_scheme": "scheme-2",
+        "kicker": "Made to order",
+        "kicker_plain": false,
+        "heading": "Your fabric, your size",
+        "text": "<p>Choose from over 40 fabrics and three depths. Every made-to-order piece is built for your room in 8–10 weeks.</p>",
+        "button_label": "Start your order",
+        "button_style": "solid",
+        "placeholder_art": "sofa"
       }
     },
     "ingredients_material_tabs": {
@@ -300,17 +351,15 @@
         "column_2": {
           "type": "column",
           "settings": {
-            "title": "Evening",
-            "text": "<p>Low-lit warmth for the evening.</p>",
-            "link_label": "Shop evening"
+            "title": "Bedroom",
+            "text": "<p>Beds, bedside tables and soft textiles for slower mornings.</p>"
           }
         },
         "column_3": {
           "type": "column",
           "settings": {
-            "title": "Living room",
-            "text": "<p>Delicate hoops and studs for every day.</p>",
-            "link_label": "Shop everyday"
+            "title": "Dining",
+            "text": "<p>Tables and chairs made for gathering, every day.</p>"
           }
         }
       },
@@ -324,11 +373,9 @@
       "type": "multicolumn",
       "settings": {
         "style": "icon",
-        "kicker": "The Haven promise",
-        "heading": "Small details, carefully kept.",
         "columns": 4,
-        "text_align": "center",
-        "heading_align": "center",
+        "heading": "Why Haven",
+        "align": "center",
         "color_scheme": "scheme-2"
       },
       "blocks": {
@@ -336,35 +383,35 @@
           "type": "column",
           "settings": {
             "icon": "truck",
-            "title": "Complimentary shipping",
-            "text": "<p>On every order over $100.</p>",
+            "title": "White-glove delivery",
+            "text": "<p>Room of choice, set up and packaging removed.</p>",
             "link_label": ""
           }
         },
         "column_2": {
           "type": "column",
           "settings": {
-            "icon": "gift",
+            "icon": "swatch",
             "title": "Free fabric samples",
-            "text": "<p>On every upholstered piece.</p>",
+            "text": "<p>Up to five swatches, delivered free.</p>",
             "link_label": ""
           }
         },
         "column_3": {
           "type": "column",
           "settings": {
-            "icon": "recycle",
-            "title": "Responsibly sourced wood",
-            "text": "<p>Made to be kept.</p>",
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "<p>Easy returns on unused pieces.</p>",
             "link_label": ""
           }
         },
         "column_4": {
           "type": "column",
           "settings": {
-            "icon": "rabbit",
-            "title": "Easy care",
-            "text": "<p>Always, everywhere.</p>",
+            "icon": "hammer",
+            "title": "Built to last",
+            "text": "<p>Solid wood frames and a one-year warranty.</p>",
             "link_label": ""
           }
         }
@@ -380,32 +427,34 @@
       "type": "multicolumn",
       "settings": {
         "style": "numbered",
+        "columns": 3,
         "kicker": "How it works",
-        "heading": "Your room, in three steps.",
+        "heading": "Your room, in three steps",
+        "align": "left",
         "color_scheme": "scheme-3"
       },
       "blocks": {
         "column_1": {
           "type": "column",
           "settings": {
-            "title": "Choose your piece",
-            "text": "<p>Browse or book a styling appointment.</p>",
+            "title": "Measure your space",
+            "text": "<p>Use our size guide and the dimensions on every product page.</p>",
             "link_label": ""
           }
         },
         "column_2": {
           "type": "column",
           "settings": {
-            "title": "Personalise it",
-            "text": "<p>Gift-wrapped and delivered in two to five days.</p>",
+            "title": "Order free samples",
+            "text": "<p>Feel the fabrics and finishes at home before you decide.</p>",
             "link_label": ""
           }
         },
         "column_3": {
           "type": "column",
           "settings": {
-            "title": "Wear it every day",
-            "text": "<p>Free resizing within 30 days.</p>",
+            "title": "We deliver & set up",
+            "text": "<p>White-glove delivery to the room of your choice.</p>",
             "link_label": ""
           }
         }
@@ -422,30 +471,24 @@
       "blocks": {
         "row_1": {
           "type": "row",
-          "settings": {
-            "caption": "Light on the planet, made to last.",
-            "button_label": "Discover the collection"
-          }
+          "settings": {}
         },
         "row_2": {
           "type": "row",
           "settings": {
-            "frame": "arch",
-            "kicker": "Craft",
-            "heading": "Finished by hand.",
-            "text": "<p>Each piece is built, upholstered and finished by hand, then checked twice before it leaves the workshop.</p>",
-            "show_dot": true,
-            "button_label": "Explore the craft"
+            "kicker": "Materials",
+            "heading": "Natural, considered materials",
+            "text": "<p>Oak, travertine, linen and wool — chosen to age beautifully and feel warm to the touch.</p>",
+            "button_label": "Our materials"
           }
         },
         "row_3": {
           "type": "row",
           "settings": {
-            "frame": "offset",
-            "kicker": "Packaging",
-            "heading": "Packaging, rethought.",
-            "text": "<p>Plastic-free, recyclable packaging — and we take it away on white-glove deliveries.</p>",
-            "button_label": "Our commitments"
+            "kicker": "Delivery",
+            "heading": "White-glove, room of your choice",
+            "text": "<p>Our team brings larger pieces into the room you choose, sets them up and takes the packaging away.</p>",
+            "button_label": "How delivery works"
           }
         }
       },
@@ -546,73 +589,11 @@
       "block_order": [
         "promo_1"
       ]
-    },
-    "recently_viewed_recently_viewed": {
-      "type": "recently-viewed",
-      "settings": {}
-    },
-    "rich_text_rich_text": {
-      "type": "rich-text",
-      "settings": {},
-      "blocks": {
-        "kicker_1": {
-          "type": "kicker",
-          "settings": {}
-        },
-        "heading_2": {
-          "type": "heading",
-          "settings": {}
-        },
-        "text_3": {
-          "type": "text",
-          "settings": {}
-        },
-        "signature_4": {
-          "type": "signature",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "kicker_1",
-        "heading_2",
-        "text_3",
-        "signature_4"
-      ]
-    },
-    "ritual_steps_care_guide": {
-      "type": "ritual-steps",
-      "settings": {},
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "title": "Wear",
-            "text": "Dust weekly with a soft dry cloth."
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "title": "Polish",
-            "text": "Blot spills straight away with a clean, damp cloth."
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "title": "Store",
-            "text": "Keep wood and fabrics out of direct sunlight."
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3"
-      ]
     }
   },
   "order": [
+    "founder_note_founder_s_note",
+    "gift_guide_gift_guide",
     "hero_hero",
     "hero_image_banner",
     "hero_image_banner_centered",
@@ -620,6 +601,7 @@
     "image_with_text_image_with_text",
     "image_with_text_image_with_text_dark_blo",
     "image_with_text_image_with_text_split",
+    "image_with_text_image_with_text_floating",
     "ingredients_material_tabs",
     "ingredients_material_tabs_panel",
     "logo_list_press_logos",
@@ -634,9 +616,6 @@
     "product_dimensions_details_dimensions",
     "promise_band_promise_band",
     "promo_banner_promotional_cards",
-    "promo_banner_editorial_banner",
-    "recently_viewed_recently_viewed",
-    "rich_text_rich_text",
-    "ritual_steps_care_guide"
+    "promo_banner_editorial_banner"
   ]
 }

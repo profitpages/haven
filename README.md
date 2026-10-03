@@ -122,12 +122,23 @@ The approved design audit (tokens, section inventory, components, animations, de
 - Countdown
 - Logos
 - Scrolling text
-- Video and Video reviews
+- Video
 - Shoppable gallery
 - Blog posts
 - Rich text
-- Multirow and Multicolumn
 - Custom Liquid
+
+### Additional sections
+- **Video reviews (TikTok style).** 9:16 cards that play muted while in view or on hover, with progress bars, a mute toggle and a tagged-product chip. Tapping a card opens a full-screen vertical feed: swipe or scroll, arrow keys, and mute / shop / share buttons. Upload vertical MP4s to each block (or paste a direct MP4 link). Videos never autoplay for visitors who have reduce-motion turned on.
+- **Image with text.** Layouts: split, panel, inset, and the new floating card.
+- **Multirow.** Split or overlapping-card rows, a 50/50 or 60/40 image width, an alternating side, and an optional colour band per row.
+- **Multicolumn.** Image, icon, numbered or text styles; 2–5 columns; left or centred; swipeable on mobile.
+- **Room makeover.** Drag-to-compare before/after slider (keyboard accessible) with up to 4 shop-the-room products.
+- **Room gallery.** Swipeable room cards with a label, copy and product thumbnails.
+- **Collection mosaic.** One large tile plus four small ones; the large tile can sit left or right.
+- **Fabric swatches.** Colour dots or fabric photos with names and notes, plus a CTA to order free samples.
+- **Will it fit?** Shoppers enter their space and doorway; the section compares them with `custom.width` / `custom.depth` / `custom.height`. Add it to the product template. It hides when the product has no dimensions.
+- **By the numbers.** Large figures that count up once when scrolled into view. The demo figures (30-day returns, 1-year warranty, 5 samples, 40+ fabrics) must be replaced with your real policies.
 
 ## 4. Metafields to create
 *Settings › Custom data › Products › Add definition.* Fields without values are hidden automatically. No invented values are ever shown.

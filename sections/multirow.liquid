@@ -1,59 +1,39 @@
 {%- comment -%}
-  Multirow — alternating image + text rows in Lumière's frame language.
-  Each row picks its frame (curved corner, arch + slab, offset block, square), optional caption chip,
-  accent dot and an optional featured product.
+  Multirow — alternating image / text rows in the Haven editorial style. Each row can carry its own colour scheme.
 {%- endcomment -%}
-{{ 'section-features.css' | asset_url | stylesheet_tag }}
+{{ 'section-haven-more.css' | asset_url | stylesheet_tag }}
 {%- liquid
   assign s = section.settings
-  assign arts = 'portrait,serum,jar,pump,swatch,tube' | split: ','
+  assign arts = 'room,sofa,chair,lamp,table,vase' | split: ','
+  case s.image_ratio
+    when 'square'
+      assign ratio = '1'
+    when 'landscape'
+      assign ratio = '4 / 3'
+    when 'tall'
+      assign ratio = '4 / 5'
+    else
+      assign ratio = 'auto'
+  endcase
 -%}
 <section class="section color-{{ s.color_scheme }}">
   <div class="page-width">
-    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, align: s.heading_align -%}
-    <div class="lrow lrow--{{ s.style }}{% if s.alternate %} lrow--alt{% endif %}{% if s.image_right %} lrow--start-right{% endif %}">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, align: 'center' -%}
+    <div class="mrow mrow--{{ s.layout }} mrow--w{{ s.image_width }}{% if s.alternate %} mrow--alternate{% endif %}" style="--row-gap: {{ s.row_gap }}px; --ratio: {{ ratio }};">
       {%- for block in section.blocks -%}
-        {%- liquid
-          assign b = block.settings
-          assign i = forloop.index0 | modulo: 6
-          assign p = b.product
-          assign img = b.image | default: p.featured_media.preview_image
-          assign frame = 'frame--corner has-shadow'
-          case b.frame
-            when 'arch'
-              assign frame = 'frame--arch has-slab'
-            when 'offset'
-              assign frame = 'frame--square'
-            when 'square'
-              assign frame = 'frame--square has-shadow'
-          endcase
-        -%}
-        <article class="lrow__row lrow__row--{{ b.frame }}{% if s.style == 'panels' %} color-{{ b.color_scheme }}{% endif %}" data-reveal {{ block.shopify_attributes }}>
-          <div class="lrow__media lrow__media--{{ s.ratio }}">
-            {%- if b.frame == 'offset' -%}<span class="lrow__slab" aria-hidden="true"></span>{%- endif -%}
-            <div class="lrow__frame frame {{ frame }}">
-              {%- render 'responsive-image', image: img, max: 1400, sizes: '(min-width: 990px) 45vw, 92vw', class: 'lrow__img', art: arts[i], tone: 'linen' -%}
-            </div>
-            {%- if b.show_dot and settings.decor_enable -%}<span class="dot-accent lrow__dot" aria-hidden="true"></span>{%- endif -%}
-            {%- if b.caption != blank -%}<span class="caption-chip caption-chip--serif lrow__caption">{{ b.caption | escape }}</span>{%- endif -%}
+        {%- assign b = block.settings -%}
+        {%- assign i = forloop.index0 | modulo: 6 -%}
+        <div class="mrow__row{% if b.color_scheme != blank and b.color_scheme != s.color_scheme %} mrow__row--band color-{{ b.color_scheme }}{% endif %}" data-reveal {{ block.shopify_attributes }}>
+          <div class="mrow__media{% if ratio == 'auto' %} mrow__media--fill{% endif %}">
+            {%- render 'responsive-image', image: b.image, max: 1600, sizes: '(min-width: 990px) 55vw, 100vw', class: 'mrow__img', art: arts[i], alt: b.image.alt -%}
           </div>
-          <div class="lrow__copy">
-            {%- if s.numbered -%}<span class="lrow__num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{%- endif -%}
+          <div class="mrow__copy">
             {%- if b.kicker != blank -%}<p class="kicker">{{ b.kicker | escape }}</p>{%- endif -%}
-            {%- if b.heading != blank -%}<h3 class="h2 lrow__title">{{ b.heading | escape }}</h3>{%- endif -%}
-            {%- if b.text != blank -%}<div class="rte lrow__text">{{ b.text }}</div>{%- endif -%}
-            {%- if p != blank -%}
-              <a class="lrow__product" href="{{ p.url }}">
-                <span class="lrow__product-title">{{ p.title | escape }}</span>
-                {%- render 'price', product: p -%}
-              </a>
-            {%- endif -%}
-            {%- if b.button_label != blank -%}
-              {%- assign row_link = b.button_link | default: p.url -%}
-              {%- render 'button', label: b.button_label, url: row_link, style: b.button_style -%}
-            {%- endif -%}
+            {%- if b.heading != blank -%}<h3 class="mrow__title">{{ b.heading | escape }}</h3>{%- endif -%}
+            {%- if b.text != blank -%}<div class="rte mrow__text">{{ b.text }}</div>{%- endif -%}
+            {%- render 'button', label: b.button_label, url: b.button_link, style: s.button_style -%}
           </div>
-        </article>
+        </div>
       {%- endfor -%}
     </div>
   </div>
@@ -63,210 +43,46 @@
 {
   "name": "Multirow",
   "class": "section-multirow",
-  "max_blocks": 6,
+  "max_blocks": 8,
   "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Made for the way you live" },
+    { "type": "richtext", "id": "text", "label": "Text" },
     {
-      "type": "text",
-      "id": "kicker",
-      "label": "Kicker",
-      "default": "Why it feels different"
+      "type": "select", "id": "layout", "label": "Row style",
+      "options": [{ "value": "split", "label": "Image beside text" }, { "value": "overlap", "label": "Text card overlapping the image" }],
+      "default": "split"
     },
     {
-      "type": "text",
-      "id": "heading",
-      "label": "Heading",
-      "default": "Considered in every detail."
+      "type": "select", "id": "image_width", "label": "Image width",
+      "options": [{ "value": "50", "label": "Half" }, { "value": "60", "label": "Wide (60%)" }],
+      "default": "60"
     },
     {
-      "type": "richtext",
-      "id": "text",
-      "label": "Text"
-    },
-    {
-      "type": "select",
-      "id": "heading_align",
-      "label": "Heading alignment",
-      "options": [
-        {
-          "value": "left",
-          "label": "Left"
-        },
-        {
-          "value": "center",
-          "label": "Center"
-        }
-      ],
-      "default": "left"
-    },
-    {
-      "type": "select",
-      "id": "style",
-      "label": "Row style",
-      "options": [
-        {
-          "value": "open",
-          "label": "Open, hairline dividers"
-        },
-        {
-          "value": "panels",
-          "label": "Each row in its own color panel"
-        }
-      ],
-      "default": "open"
-    },
-    {
-      "type": "select",
-      "id": "ratio",
-      "label": "Image shape",
-      "options": [
-        {
-          "value": "landscape",
-          "label": "Landscape 3:2"
-        },
-        {
-          "value": "square",
-          "label": "Square"
-        },
-        {
-          "value": "portrait",
-          "label": "Portrait 4:5"
-        }
-      ],
+      "type": "select", "id": "image_ratio", "label": "Image shape",
+      "options": [{ "value": "auto", "label": "Fill the row" }, { "value": "landscape", "label": "Landscape 4:3" }, { "value": "tall", "label": "Portrait 4:5" }, { "value": "square", "label": "Square" }],
       "default": "landscape"
     },
+    { "type": "checkbox", "id": "alternate", "label": "Alternate image sides", "default": true },
+    { "type": "range", "id": "row_gap", "label": "Space between rows", "min": 0, "max": 120, "step": 8, "unit": "px", "default": 72 },
     {
-      "type": "checkbox",
-      "id": "image_right",
-      "label": "First image on the right",
-      "default": false
+      "type": "select", "id": "button_style", "label": "Button style",
+      "options": [{ "value": "link", "label": "Underlined link" }, { "value": "outline", "label": "Outline" }, { "value": "solid", "label": "Solid" }],
+      "default": "link"
     },
-    {
-      "type": "checkbox",
-      "id": "alternate",
-      "label": "Alternate image side",
-      "default": true
-    },
-    {
-      "type": "checkbox",
-      "id": "numbered",
-      "label": "Number the rows (01, 02…)",
-      "default": true
-    },
-    {
-      "type": "color_scheme",
-      "id": "color_scheme",
-      "label": "Color scheme",
-      "default": "scheme-1"
-    }
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
   ],
   "blocks": [
     {
-      "type": "row",
-      "name": "Row",
+      "type": "row", "name": "Row",
       "settings": [
-        {
-          "type": "image_picker",
-          "id": "image",
-          "label": "Image",
-          "info": "Defaults to the product image when a product is chosen."
-        },
-        {
-          "type": "select",
-          "id": "frame",
-          "label": "Frame",
-          "options": [
-            {
-              "value": "corner",
-              "label": "Curved corner"
-            },
-            {
-              "value": "arch",
-              "label": "Arch with champagne slab"
-            },
-            {
-              "value": "offset",
-              "label": "Offset outline"
-            },
-            {
-              "value": "square",
-              "label": "Square"
-            }
-          ],
-          "default": "corner"
-        },
-        {
-          "type": "text",
-          "id": "caption",
-          "label": "Caption chip"
-        },
-        {
-          "type": "checkbox",
-          "id": "show_dot",
-          "label": "Accent dot",
-          "default": false
-        },
-        {
-          "type": "text",
-          "id": "kicker",
-          "label": "Kicker",
-          "default": "Texture"
-        },
-        {
-          "type": "text",
-          "id": "heading",
-          "label": "Heading",
-          "default": "A gel that turns to silk."
-        },
-        {
-          "type": "richtext",
-          "id": "text",
-          "label": "Text",
-          "default": "<p>Soft enough to sink into, structured enough to last — every piece is finished by hand.</p>"
-        },
-        {
-          "type": "product",
-          "id": "product",
-          "label": "Featured product",
-          "info": "Shows the title and price with a link."
-        },
-        {
-          "type": "text",
-          "id": "button_label",
-          "label": "Button label"
-        },
-        {
-          "type": "url",
-          "id": "button_link",
-          "label": "Button link",
-          "info": "Defaults to the product."
-        },
-        {
-          "type": "select",
-          "id": "button_style",
-          "label": "Button style",
-          "options": [
-            {
-              "value": "link",
-              "label": "Underlined link"
-            },
-            {
-              "value": "outline",
-              "label": "Outline"
-            },
-            {
-              "value": "solid",
-              "label": "Solid"
-            }
-          ],
-          "default": "link"
-        },
-        {
-          "type": "color_scheme",
-          "id": "color_scheme",
-          "label": "Panel color scheme",
-          "info": "Used with the 'color panel' row style.",
-          "default": "scheme-2"
-        }
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Craftsmanship" },
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Built by hand, made to stay" },
+        { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Solid wood frames, tailored upholstery and finishes applied by hand in small family workshops.</p>" },
+        { "type": "text", "id": "button_label", "label": "Button label", "default": "Discover our craft" },
+        { "type": "url", "id": "button_link", "label": "Button link" },
+        { "type": "color_scheme", "id": "color_scheme", "label": "Row color scheme", "info": "Pick a different scheme to give this row its own background band." }
       ]
     }
   ],
@@ -274,34 +90,9 @@
     {
       "name": "Multirow",
       "blocks": [
-        {
-          "type": "row",
-          "settings": {
-            "caption": "Light on the planet, made to last.",
-            "button_label": "Discover the collection"
-          }
-        },
-        {
-          "type": "row",
-          "settings": {
-            "frame": "arch",
-            "kicker": "Craft",
-            "heading": "Finished by hand.",
-            "text": "<p>Each piece is built, upholstered and finished by hand, then checked twice before it leaves the workshop.</p>",
-            "show_dot": true,
-            "button_label": "Explore the craft"
-          }
-        },
-        {
-          "type": "row",
-          "settings": {
-            "frame": "offset",
-            "kicker": "Packaging",
-            "heading": "Packaging, rethought.",
-            "text": "<p>Plastic-free, recyclable packaging — and we take it away on white-glove deliveries.</p>",
-            "button_label": "Our commitments"
-          }
-        }
+        { "type": "row" },
+        { "type": "row", "settings": { "kicker": "Materials", "heading": "Natural, considered materials", "text": "<p>Oak, travertine, linen and wool — chosen to age beautifully and feel warm to the touch.</p>", "button_label": "Our materials" } },
+        { "type": "row", "settings": { "kicker": "Delivery", "heading": "White-glove, room of your choice", "text": "<p>Our team brings larger pieces into the room you choose, sets them up and takes the packaging away.</p>", "button_label": "How delivery works" } }
       ]
     }
   ]

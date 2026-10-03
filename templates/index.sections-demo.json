@@ -243,6 +243,49 @@
       "type": "collection-hero",
       "settings": {}
     },
+    "collection_mosaic_collection_mosaic": {
+      "type": "collection-mosaic",
+      "settings": {},
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "title": "Living room"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "title": "Lighting"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "title": "Tables"
+          }
+        },
+        "collection_4": {
+          "type": "collection",
+          "settings": {
+            "title": "Textiles"
+          }
+        },
+        "collection_5": {
+          "type": "collection",
+          "settings": {
+            "title": "Decor"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_4",
+        "collection_5"
+      ]
+    },
     "collection_spotlight_collection_spotligh": {
       "type": "collection-spotlight",
       "settings": {}
@@ -523,40 +566,9 @@
         "limit": 8
       }
     },
-    "founder_note_founder_s_note": {
-      "type": "founder-note",
+    "fit_checker_will_it_fit_": {
+      "type": "fit-checker",
       "settings": {}
-    },
-    "gift_guide_gift_guide": {
-      "type": "gift-guide",
-      "settings": {},
-      "blocks": {
-        "tier_1": {
-          "type": "tier",
-          "settings": {}
-        },
-        "tier_2": {
-          "type": "tier",
-          "settings": {
-            "label": "Under $500",
-            "title": "Everyday essentials",
-            "text": "Side tables, lamps and mirrors."
-          }
-        },
-        "tier_3": {
-          "type": "tier",
-          "settings": {
-            "label": "Statement",
-            "title": "Statement pieces",
-            "text": "Sofas, dining tables and sideboards."
-          }
-        }
-      },
-      "block_order": [
-        "tier_1",
-        "tier_2",
-        "tier_3"
-      ]
     }
   },
   "order": [
@@ -568,6 +580,7 @@
     "collage_editorial_collage",
     "collection_grid_collection_grid",
     "collection_hero_collection_banner",
+    "collection_mosaic_collection_mosaic",
     "collection_spotlight_collection_spotligh",
     "collection_tabs_collection_tabs",
     "comparison_table_comparison_table",
@@ -583,7 +596,6 @@
     "featured_products_featured_products",
     "featured_products_decor",
     "featured_products_bestseller_carousel",
-    "founder_note_founder_s_note",
-    "gift_guide_gift_guide"
+    "fit_checker_will_it_fit_"
   ]
 }

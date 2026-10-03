@@ -57,6 +57,12 @@ a.trust-strip__title:hover { text-decoration: underline; }
 .iwt--split .iwt__inner { max-width: 520px; }
 .iwt--split .iwt__text { font-size: .94rem; line-height: 1.75; }
 
+.iwt--card .iwt__grid { position: relative; display: block; min-height: var(--min-h, 640px); }
+.iwt--card .iwt__media { position: absolute; inset: 0; }
+.iwt--card .iwt__copy { position: absolute; top: 50%; left: clamp(20px, 8vw, 128px); width: min(460px, calc(100% - 40px)); padding: clamp(32px, 4vw, 56px); transform: translateY(-50%); box-shadow: 0 18px 50px rgba(var(--shadow-rgb), calc(.1 * var(--shadow-k))); }
+.iwt--card.iwt--img-right .iwt__copy { left: auto; right: clamp(20px, 8vw, 128px); }
+.iwt--card .iwt__title { font-size: calc(clamp(1.9rem, 3.2vw, 2.75rem) * var(--heading-scale)); }
+
 /* ---------- Editorial cards ---------- */
 .ecards { display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
 .ecard__link { position: relative; display: block; min-height: var(--card-h, 370px); height: 100%; overflow: hidden; color: #fff; text-decoration: none; background: var(--linen); }
@@ -192,6 +198,9 @@ a.trust-strip__title:hover { text-decoration: underline; }
   .iwt--img-right .iwt__media { order: 0; }
   .iwt--panel .iwt__media, .iwt--inset .iwt__media.iwt__media--fill { min-height: 360px; }
   .iwt--panel .iwt__copy { padding: 56px 24px 64px; }
+  .iwt--card .iwt__grid { min-height: 0; }
+  .iwt--card .iwt__media { position: relative; min-height: 340px; }
+  .iwt--card .iwt__copy, .iwt--card.iwt--img-right .iwt__copy { position: relative; top: auto; left: auto; right: auto; width: auto; margin: -56px 16px 0; transform: none; }
   .iwt__copy, .iwt__inner { min-width: 0; }
   .iwt__title { overflow-wrap: break-word; }
   .iwt--inset .iwt__copy { padding: 40px 24px 48px; }

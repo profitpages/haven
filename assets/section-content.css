@@ -53,3 +53,18 @@
 .accordion-list--bare { border-top: 0; }
 .accordion-list--bare .acc { border-color: color-mix(in srgb, var(--blush) 75%, transparent); }
 
+
+/* Material tabs — stack on tablet / mobile */
+@media (max-width: 989px) {
+  .ing--feature, .ing--panel { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .ing--feature .ing__media { grid-row: auto; }
+  .ing--panel .ing__copy { position: static; }
+  .ing__tabs, .ing__copy { min-width: 0; }
+  .ing__list { display: flex; overflow-x: auto; scrollbar-width: none; }
+  .ing__list::-webkit-scrollbar { display: none; }
+  .ing__tab { flex: 0 0 auto; white-space: nowrap; }
+}
+@media (max-width: 749px) {
+  .ing__card { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .ing__card-media { aspect-ratio: 4 / 3; border-left: 0; border-top: 1px solid color-mix(in srgb, var(--text) 10%, transparent); }
+}

@@ -30,13 +30,13 @@
       assign r = ''
   endcase
 -%}
-<section class="iwt iwt--{{ s.layout }} iwt--img-{{ s.image_side }} color-{{ s.section_scheme }}{% if s.layout != 'panel' %} section{% endif %}{% if s.layout == 'split' and s.tight %} section--tight{% endif %}">
-  <div class="iwt__wrap{% if s.layout != 'panel' %} page-width{% endif %}">
+<section class="iwt iwt--{{ s.layout }} iwt--img-{{ s.image_side }} color-{{ s.section_scheme }}{% unless s.layout == 'panel' or s.layout == 'card' %} section{% endunless %}{% if s.layout == 'split' and s.tight %} section--tight{% endif %}">
+  <div class="iwt__wrap{% unless s.layout == 'panel' or s.layout == 'card' %} page-width{% endunless %}">
     <div class="iwt__grid{% if s.layout == 'inset' %} color-{{ s.color_scheme }}{% endif %}" style="--min-h: {{ s.min_height }}px;">
       <div class="iwt__media{% if r == blank %} iwt__media--fill{% endif %}" style="{{ r }}">
         {%- render 'responsive-image', image: img, max: 1800, sizes: '(min-width: 750px) 50vw, 100vw', class: 'iwt__img', art: s.placeholder_art -%}
       </div>
-      <div class="iwt__copy{% if s.layout == 'panel' %} color-{{ s.color_scheme }}{% endif %}">
+      <div class="iwt__copy{% if s.layout == 'panel' or s.layout == 'card' %} color-{{ s.color_scheme }}{% endif %}">
         <div class="iwt__inner" data-reveal>
           {%- if s.kicker != blank -%}<p class="kicker{% if s.kicker_plain %} iwt__kicker--plain{% endif %}">{{ s.kicker | escape }}</p>{%- endif -%}
           {%- if s.heading != blank -%}<h2 class="h2 iwt__title">{{ s.heading | escape }}</h2>{%- endif -%}
@@ -69,6 +69,10 @@
         {
           "value": "split",
           "label": "Split on page background"
+        },
+        {
+          "value": "card",
+          "label": "Full-width image with a floating card"
         }
       ],
       "default": "panel"
@@ -282,6 +286,22 @@
         "text": "<p>Start with one piece you love, then let the room grow around it.</p>",
         "button_label": "Explore the collection",
         "placeholder_art": "chair"
+      }
+    },
+    {
+      "name": "Image with text — floating card",
+      "settings": {
+        "layout": "card",
+        "image_side": "left",
+        "min_height": 640,
+        "color_scheme": "scheme-2",
+        "kicker": "Made to order",
+        "kicker_plain": false,
+        "heading": "Your fabric, your size",
+        "text": "<p>Choose from over 40 fabrics and three depths. Every made-to-order piece is built for your room in 8–10 weeks.</p>",
+        "button_label": "Start your order",
+        "button_style": "solid",
+        "placeholder_art": "sofa"
       }
     }
   ]

@@ -1,5 +1,69 @@
 {
   "sections": {
+    "recently_viewed_recently_viewed": {
+      "type": "recently-viewed",
+      "settings": {}
+    },
+    "rich_text_rich_text": {
+      "type": "rich-text",
+      "settings": {},
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {}
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {}
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {}
+        },
+        "signature_4": {
+          "type": "signature",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3",
+        "signature_4"
+      ]
+    },
+    "ritual_steps_care_guide": {
+      "type": "ritual-steps",
+      "settings": {},
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Wear",
+            "text": "Dust weekly with a soft dry cloth."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Polish",
+            "text": "Blot spills straight away with a clean, damp cloth."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Store",
+            "text": "Keep wood and fabrics out of direct sunlight."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
     "ritual_steps_steps": {
       "type": "ritual-steps",
       "settings": {
@@ -43,6 +107,50 @@
         "step_3",
         "step_4"
       ]
+    },
+    "room_gallery_room_gallery": {
+      "type": "room-gallery",
+      "settings": {},
+      "blocks": {
+        "room_1": {
+          "type": "room",
+          "settings": {}
+        },
+        "room_2": {
+          "type": "room",
+          "settings": {
+            "label": "Bedroom",
+            "title": "Soft, slow mornings",
+            "text": "Linen layers and warm wood."
+          }
+        },
+        "room_3": {
+          "type": "room",
+          "settings": {
+            "label": "Dining",
+            "title": "Made for long dinners",
+            "text": "Oak, travertine and pendant light."
+          }
+        },
+        "room_4": {
+          "type": "room",
+          "settings": {
+            "label": "Home office",
+            "title": "Focus, beautifully",
+            "text": "A desk that disappears into the room."
+          }
+        }
+      },
+      "block_order": [
+        "room_1",
+        "room_2",
+        "room_3",
+        "room_4"
+      ]
+    },
+    "room_makeover_room_makeover": {
+      "type": "room-makeover",
+      "settings": {}
     },
     "routine_complete_the_room": {
       "type": "routine",
@@ -478,6 +586,95 @@
       "type": "statement-strip",
       "settings": {}
     },
+    "stats_band_by_the_numbers": {
+      "type": "stats-band",
+      "settings": {},
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {}
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": 1,
+            "suffix": "-year",
+            "label": "Warranty on every piece"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": 5,
+            "suffix": "",
+            "label": "Free fabric samples"
+          }
+        },
+        "stat_4": {
+          "type": "stat",
+          "settings": {
+            "value": 40,
+            "suffix": "+",
+            "label": "Fabrics to choose from"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3",
+        "stat_4"
+      ]
+    },
+    "swatch_band_fabric_swatches": {
+      "type": "swatch-band",
+      "settings": {},
+      "blocks": {
+        "swatch_1": {
+          "type": "swatch",
+          "settings": {}
+        },
+        "swatch_2": {
+          "type": "swatch",
+          "settings": {
+            "color": "#cfc3ae",
+            "name": "Oat linen",
+            "note": "Washable"
+          }
+        },
+        "swatch_3": {
+          "type": "swatch",
+          "settings": {
+            "color": "#9b8a73",
+            "name": "Mushroom",
+            "note": "Performance"
+          }
+        },
+        "swatch_4": {
+          "type": "swatch",
+          "settings": {
+            "color": "#6f725c",
+            "name": "Olive velvet",
+            "note": "Plush"
+          }
+        },
+        "swatch_5": {
+          "type": "swatch",
+          "settings": {
+            "color": "#3d3d39",
+            "name": "Charcoal",
+            "note": "Spill resistant"
+          }
+        }
+      },
+      "block_order": [
+        "swatch_1",
+        "swatch_2",
+        "swatch_3",
+        "swatch_4",
+        "swatch_5"
+      ]
+    },
     "testimonials_testimonials": {
       "type": "testimonials",
       "settings": {},
@@ -616,31 +813,31 @@
       "blocks": {
         "video_1": {
           "type": "video",
-          "settings": {
-            "quote": "The sofa everyone fights over."
-          }
+          "settings": {}
         },
         "video_2": {
           "type": "video",
           "settings": {
-            "quote": "The texture is unreal."
+            "quote": "The sofa everyone fights over."
           }
         },
         "video_3": {
           "type": "video",
           "settings": {
-            "quote": "Sat in every single day."
+            "quote": "The texture is unreal."
           }
         },
         "video_4": {
           "type": "video",
           "settings": {
-            "quote": "Our reading corner, finally."
+            "quote": "Sat in every single day."
           }
         },
         "video_5": {
           "type": "video",
-          "settings": {}
+          "settings": {
+            "quote": "Delivery team set it all up."
+          }
         }
       },
       "block_order": [
@@ -653,7 +850,12 @@
     }
   },
   "order": [
+    "recently_viewed_recently_viewed",
+    "rich_text_rich_text",
+    "ritual_steps_care_guide",
     "ritual_steps_steps",
+    "room_gallery_room_gallery",
+    "room_makeover_room_makeover",
     "routine_complete_the_room",
     "shop_by_concern_shop_by_style",
     "shop_by_concern_style_chips",
@@ -664,6 +866,8 @@
     "slideshow_slideshow",
     "social_gallery_social_gallery",
     "statement_strip_statement_strip",
+    "stats_band_by_the_numbers",
+    "swatch_band_fabric_swatches",
     "testimonials_testimonials",
     "testimonials_quote_band",
     "timeline_timeline",

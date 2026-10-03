@@ -1,0 +1,64 @@
+{%- comment -%} Fabric swatches — a band of fabric / finish circles with a free-sample call to action. {%- endcomment -%}
+{{ 'section-haven-more.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="swatches color-{{ s.color_scheme }}">
+  <div class="page-width swatches__inner">
+    <div class="swatches__copy">
+      {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+      {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+      {%- if s.text != blank -%}<div class="rte swatches__text">{{ s.text }}</div>{%- endif -%}
+      {%- render 'button', label: s.button_label, url: s.button_link, style: 'solid' -%}
+    </div>
+    <ul class="swatches__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        <li class="swatches__item" {{ block.shopify_attributes }}>
+          <span class="swatches__dot" style="--swatch: {{ b.color }};">
+            {%- if b.image != blank -%}{{ b.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '', width: 88, height: 88 }}{%- endif -%}
+          </span>
+          <span class="swatches__name">{{ b.name | escape }}</span>
+          {%- if b.note != blank -%}<span class="swatches__note">{{ b.note | escape }}</span>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Fabric swatches",
+  "class": "section-swatch-band",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Try before you buy" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Free fabric samples" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Feel the texture and see the colour in your own light. Choose up to five swatches — delivered free in 3–5 days.</p>" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Order free samples" },
+    { "type": "url", "id": "button_link", "label": "Button link", "info": "E.g. your sample product or a samples page." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-4" }
+  ],
+  "blocks": [
+    {
+      "type": "swatch", "name": "Swatch",
+      "settings": [
+        { "type": "color", "id": "color", "label": "Colour", "default": "#e8e1d4" },
+        { "type": "image_picker", "id": "image", "label": "Fabric close-up", "info": "Optional. Replaces the colour." },
+        { "type": "text", "id": "name", "label": "Name", "default": "Ivory bouclé" },
+        { "type": "text", "id": "note", "label": "Note", "default": "Soft loop" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fabric swatches",
+      "blocks": [
+        { "type": "swatch" },
+        { "type": "swatch", "settings": { "color": "#cfc3ae", "name": "Oat linen", "note": "Washable" } },
+        { "type": "swatch", "settings": { "color": "#9b8a73", "name": "Mushroom", "note": "Performance" } },
+        { "type": "swatch", "settings": { "color": "#6f725c", "name": "Olive velvet", "note": "Plush" } },
+        { "type": "swatch", "settings": { "color": "#3d3d39", "name": "Charcoal", "note": "Spill resistant" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

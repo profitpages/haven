@@ -1,0 +1,73 @@
+{%- comment -%}
+  Room makeover — before / after comparison with a draggable divider (keyboard accessible range input),
+  beside a short story and the pieces used.
+{%- endcomment -%}
+{{ 'section-haven-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign uid = 'Makeover-' | append: section.id
+-%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    <div class="makeover makeover--copy-{{ s.copy_side }}">
+      <before-after class="makeover__compare" style="--pos: {{ s.start }}%;">
+        <div class="makeover__layer makeover__layer--after">
+          {%- render 'responsive-image', image: s.after_image, max: 1800, sizes: '(min-width: 990px) 60vw, 100vw', class: 'makeover__img', art: 'room', alt: s.after_label -%}
+          <span class="makeover__tag makeover__tag--after">{{ s.after_label | escape }}</span>
+        </div>
+        <div class="makeover__layer makeover__layer--before" aria-hidden="true">
+          {%- render 'responsive-image', image: s.before_image, max: 1800, sizes: '(min-width: 990px) 60vw, 100vw', class: 'makeover__img', art: 'chair', alt: '' -%}
+          <span class="makeover__tag">{{ s.before_label | escape }}</span>
+        </div>
+        <span class="makeover__handle" aria-hidden="true">{% render 'icon', name: 'chevron-left', size: 14 %}{% render 'icon', name: 'chevron-right', size: 14 %}</span>
+        <label class="visually-hidden" for="{{ uid }}">{{ 'sections.compare_label' | t }}</label>
+        <input class="makeover__range" id="{{ uid }}" type="range" min="0" max="100" value="{{ s.start }}" data-ba-range>
+      </before-after>
+      <div class="makeover__copy" data-reveal>
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="rte makeover__text">{{ s.text }}</div>{%- endif -%}
+        {%- if s.products.size > 0 -%}
+          <ul class="makeover__products" role="list">
+            {%- for p in s.products limit: 4 -%}
+              <li>
+                <a class="makeover__product" href="{{ p.url }}">
+                  <span class="makeover__thumb">{%- if p.featured_media -%}{{ p.featured_media | image_url: width: 120 | image_tag: loading: 'lazy', alt: '', width: 56, height: 56 }}{%- endif -%}</span>
+                  <span class="makeover__pmeta"><span>{{ p.title | escape }}</span>{%- render 'price', product: p -%}</span>
+                </a>
+              </li>
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+        {%- render 'button', label: s.button_label, url: s.button_link, style: 'outline' -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Room makeover",
+  "class": "section-room-makeover",
+  "settings": [
+    { "type": "image_picker", "id": "before_image", "label": "Before image" },
+    { "type": "image_picker", "id": "after_image", "label": "After image", "info": "Use the same angle and size as the before image." },
+    { "type": "text", "id": "before_label", "label": "Before label", "default": "Before" },
+    { "type": "text", "id": "after_label", "label": "After label", "default": "After" },
+    { "type": "range", "id": "start", "label": "Divider start position", "min": 10, "max": 90, "step": 5, "unit": "%", "default": 50 },
+    {
+      "type": "select", "id": "copy_side", "label": "Text position",
+      "options": [{ "value": "right", "label": "Right" }, { "value": "left", "label": "Left" }],
+      "default": "right"
+    },
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Room makeover" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "One sofa, a whole new room" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Drag to see how a few considered pieces changed this living room — softer light, warmer textures and space to breathe.</p>" },
+    { "type": "product_list", "id": "products", "label": "Pieces in this room", "limit": 4 },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop this room" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "Room makeover" }]
+}
+{% endschema %}

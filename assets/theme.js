@@ -878,48 +878,145 @@
   /* ---------- Video reviews (short-form) ---------- */
   class VideoReviews extends HTMLElement {
     connectedCallback() {
-      this.screens = $$('[data-vrev-screen]', this).filter((s) => $('video', s));
-      this.screens.forEach((screen) => {
+      this.cards = $$('[data-vrev-screen]', this);
+      this.viewer = $('[data-vfeed]', this);
+      this.slides = $$('[data-vfeed-slide]', this);
+      const motionOk = !reduceMotion && document.body.classList.contains('has-motion');
+      this.cards.forEach((screen) => {
         const v = $('video', screen);
-        const mute = $('[data-vrev-mute]', screen);
-        screen.addEventListener('click', (e) => {
-          if (e.target.closest('[data-vrev-mute]')) return;
-          if (v.paused) this.play(screen); else v.pause();
-        });
-        mute?.addEventListener('click', () => {
-          const muted = !v.muted;
-          if (!muted) this.screens.forEach((o) => { if (o !== screen) this.setMuted(o, true); });
-          this.setMuted(screen, muted);
-          if (!muted) this.play(screen);
-        });
-        v.addEventListener('pause', () => screen.classList.remove('is-playing'));
-        v.addEventListener('play', () => screen.classList.add('is-playing'));
+        if (v) this.track(v, $('[data-vrev-progress]', screen));
+        $('[data-vrev-mute]', screen)?.addEventListener('click', (e) => { e.stopPropagation(); this.toggleMute(screen, '[data-vrev-mute]'); });
+        $('[data-vrev-open]', screen)?.addEventListener('click', () => this.open(Number(screen.closest('[data-vrev-card]').dataset.index)));
+        if (v) {
+          screen.addEventListener('mouseenter', () => { if (motionOk) this.play(v); });
+          screen.addEventListener('mouseleave', () => { if (!this.inView.has(v)) v.pause(); });
+        }
       });
-      if (this.dataset.autoplay === 'true' && !reduceMotion && 'IntersectionObserver' in window) {
-        this.io = new IntersectionObserver((entries) => {
-          entries.forEach((en) => {
-            if (en.isIntersecting && en.intersectionRatio > 0.6) this.play(en.target);
-            else { const v = $('video', en.target); if (v && !v.paused) v.pause(); }
-          });
-        }, { threshold: [0, 0.6, 1] });
-        this.screens.forEach((s) => this.io.observe(s));
+      this.inView = new Set();
+      if (this.dataset.autoplay === 'true' && motionOk && 'IntersectionObserver' in window) {
+        this.io = new IntersectionObserver((entries) => entries.forEach((en) => {
+          const v = $('video', en.target);
+          if (!v) return;
+          if (en.intersectionRatio > 0.6) { this.inView.add(v); this.play(v); } else { this.inView.delete(v); v.pause(); }
+        }), { threshold: [0, 0.6, 1] });
+        this.cards.forEach((c) => this.io.observe(c));
+      }
+      // Full-screen feed
+      if (this.viewer) {
+        this.list = $('[data-vfeed-list]', this.viewer);
+        this.slides.forEach((sl) => {
+          const v = $('video', sl);
+          if (v) { this.track(v, $('[data-vrev-progress]', sl)); sl.addEventListener('click', (e) => { if (e.target.closest('a, button')) return; v.paused ? this.play(v) : v.pause(); }); }
+          $('[data-vfeed-mute]', sl)?.addEventListener('click', () => this.toggleMute(sl, '[data-vfeed-mute]', true));
+        });
+        $('[data-vfeed-close]', this.viewer)?.addEventListener('click', () => this.viewer.close());
+        $('[data-vfeed-prev]', this.viewer)?.addEventListener('click', () => this.step(-1));
+        $('[data-vfeed-next]', this.viewer)?.addEventListener('click', () => this.step(1));
+        this.viewer.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowDown' || e.key === 'PageDown') { e.preventDefault(); this.step(1); }
+          if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); this.step(-1); }
+        });
+        this.viewer.addEventListener('close', () => { this.slides.forEach((sl) => $('video', sl)?.pause()); document.documentElement.style.overflow = ''; });
+        this.feedIO = new IntersectionObserver((entries) => entries.forEach((en) => {
+          const v = $('video', en.target);
+          if (!v) return;
+          if (en.isIntersecting && en.intersectionRatio > 0.7 && this.viewer.open) { this.current = this.slides.indexOf(en.target); this.play(v); } else v.pause();
+        }), { root: this.list, threshold: [0, 0.7, 1] });
+        this.slides.forEach((sl) => this.feedIO.observe(sl));
       }
     }
-    disconnectedCallback() { this.io?.disconnect(); }
-    setMuted(screen, muted) {
-      const v = $('video', screen);
-      const b = $('[data-vrev-mute]', screen);
-      if (v) v.muted = muted;
-      if (b) { b.setAttribute('aria-pressed', String(!muted)); b.setAttribute('aria-label', muted ? b.dataset.labelUnmute : b.dataset.labelMute); }
+    disconnectedCallback() { this.io?.disconnect(); this.feedIO?.disconnect(); }
+    track(v, bar) {
+      if (!bar) return;
+      v.addEventListener('timeupdate', () => { if (v.duration) bar.style.width = `${(v.currentTime / v.duration) * 100}%`; });
+      v.addEventListener('play', () => v.closest('[data-vrev-screen], [data-vfeed-slide]')?.classList.add('is-playing'));
+      v.addEventListener('pause', () => v.closest('[data-vrev-screen], [data-vfeed-slide]')?.classList.remove('is-playing'));
     }
-    play(screen) {
-      const v = $('video', screen);
+    play(v) { if (v.preload === 'none') v.preload = 'metadata'; v.play().catch(() => {}); }
+    toggleMute(scope, sel, feed) {
+      const v = $('video', scope);
       if (!v) return;
-      if (v.preload === 'none') v.preload = 'metadata';
-      v.play().catch(() => {});
+      const muted = !v.muted;
+      const all = feed ? this.slides : this.cards;
+      all.forEach((o) => { const ov = $('video', o); if (ov && ov !== v && !muted) { ov.muted = true; this.setMuteBtn(o, sel, true); } });
+      v.muted = muted;
+      this.setMuteBtn(scope, sel, muted);
+      if (!muted) this.play(v);
+    }
+    setMuteBtn(scope, sel, muted) {
+      const b = $(sel, scope);
+      if (!b) return;
+      b.setAttribute('aria-pressed', String(!muted));
+      b.setAttribute('aria-label', muted ? b.dataset.labelUnmute : b.dataset.labelMute);
+    }
+    open(i) {
+      if (!this.viewer) return;
+      this.cards.forEach((c) => $('video', c)?.pause());
+      this.viewer.showModal();
+      document.documentElement.style.overflow = 'hidden';
+      const target = this.slides[i];
+      requestAnimationFrame(() => { this.list.scrollTo({ top: target.offsetTop, behavior: 'auto' }); const v = $('video', target); if (v) this.play(v); });
+      this.current = i;
+      $('[data-vfeed-close]', this.viewer)?.focus();
+    }
+    step(dir) {
+      const n = this.slides.length;
+      const i = Math.max(0, Math.min(n - 1, (this.current || 0) + dir));
+      this.current = i;
+      this.list.scrollTo({ top: this.slides[i].offsetTop, behavior: reduceMotion ? 'auto' : 'smooth' });
     }
   }
   define('video-reviews', VideoReviews);
+
+  /* ---------- Haven: before / after (room makeover) ---------- */
+  class BeforeAfter extends HTMLElement {
+    connectedCallback() {
+      const range = $('[data-ba-range]', this);
+      range?.addEventListener('input', () => this.style.setProperty('--pos', `${range.value}%`));
+    }
+  }
+  define('before-after', BeforeAfter);
+
+  /* ---------- Haven: "Will it fit?" ---------- */
+  class FitChecker extends HTMLElement {
+    connectedCallback() {
+      const form = $('[data-fit-form]', this);
+      const out = $('[data-fit-result]', this);
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const w = Number(this.dataset.w), d = Number(this.dataset.d), h = Number(this.dataset.h);
+        const clear = Number(this.dataset.clearance) || 0;
+        const sw = parseFloat(form.space_w.value), sd = parseFloat(form.space_d.value), door = parseFloat(form.door.value);
+        if (!sw || !sd) { form.space_w.focus(); return; }
+        const fits = sw >= w && sd >= d;
+        const roomy = sw >= w + clear && sd >= d + clear;
+        let msg = fits ? (roomy ? out.dataset.ok : out.dataset.tight) : out.dataset.no;
+        let state = fits ? (roomy ? 'ok' : 'tight') : 'no';
+        if (door) {
+          const smallest = Math.min(w, d, h || Infinity);
+          msg += ' ' + (door >= smallest ? out.dataset.doorOk : out.dataset.doorNo);
+          if (door < smallest) state = 'no';
+        }
+        out.textContent = msg;
+        out.dataset.state = state;
+      });
+    }
+  }
+  define('fit-checker', FitChecker);
+
+  /* ---------- Haven: count-up figures (only with motion) ---------- */
+  const counters = $$('[data-count]');
+  if (counters.length && document.body.classList.contains('has-motion') && !reduceMotion && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      io.unobserve(en.target);
+      const el = en.target; const end = Number(el.dataset.count) || 0; const t0 = performance.now(); const dur = 1200;
+      const tick = (now) => { const p = Math.min(1, (now - t0) / dur); el.textContent = String(Math.round(end * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(tick); };
+      el.textContent = '0';
+      requestAnimationFrame(tick);
+    }), { threshold: 0.6 });
+    counters.forEach((c) => io.observe(c));
+  }
 
   /* ---------- Tabs (materials, steps) ---------- */
   class TabSet extends HTMLElement {

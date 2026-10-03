@@ -1,0 +1,66 @@
+{%- comment -%}
+  Will it fit? — shoppers enter their space and doorway; the section compares them with the piece's
+  dimensions. On product pages it reads custom.width / custom.depth / custom.height (number or dimension
+  metafields, in the unit chosen here); elsewhere it uses the sizes typed in the settings.
+{%- endcomment -%}
+{{ 'section-haven-more.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign pw = product.metafields.custom.width.value.value | default: product.metafields.custom.width.value | default: s.width
+  assign pd = product.metafields.custom.depth.value.value | default: product.metafields.custom.depth.value | default: s.depth
+  assign ph = product.metafields.custom.height.value.value | default: product.metafields.custom.height.value | default: s.height
+  assign uid = 'Fit-' | append: section.id
+-%}
+{%- if pw != blank and pd != blank -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    <fit-checker class="fit" data-w="{{ pw | plus: 0 }}" data-d="{{ pd | plus: 0 }}" data-h="{{ ph | plus: 0 }}" data-clearance="{{ s.clearance }}">
+      <div class="fit__copy">
+        {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        <p class="fit__piece">{{ 'sections.fit_piece' | t: w: pw, d: pd, h: ph, unit: s.unit }}</p>
+        {%- if s.text != blank -%}<div class="rte fit__text">{{ s.text }}</div>{%- endif -%}
+      </div>
+      <form class="fit__form" data-fit-form novalidate>
+        <div class="fit__fields">
+          <label class="fit__field"><span class="label">{{ 'sections.fit_space_width' | t }} ({{ s.unit }})</span><input class="input" type="number" min="0" step="0.5" inputmode="decimal" name="space_w" id="{{ uid }}-w" required></label>
+          <label class="fit__field"><span class="label">{{ 'sections.fit_space_depth' | t }} ({{ s.unit }})</span><input class="input" type="number" min="0" step="0.5" inputmode="decimal" name="space_d" id="{{ uid }}-d" required></label>
+          <label class="fit__field"><span class="label">{{ 'sections.fit_door' | t }} ({{ s.unit }})</span><input class="input" type="number" min="0" step="0.5" inputmode="decimal" name="door" id="{{ uid }}-door"></label>
+        </div>
+        <button class="btn btn--solid" type="submit">{{ s.button_label | escape }}</button>
+        <div class="fit__result" role="status" aria-live="polite" data-fit-result
+          data-ok="{{ 'sections.fit_ok' | t | escape }}" data-tight="{{ 'sections.fit_tight' | t | escape }}" data-no="{{ 'sections.fit_no' | t | escape }}"
+          data-door-ok="{{ 'sections.fit_door_ok' | t | escape }}" data-door-no="{{ 'sections.fit_door_no' | t | escape }}"></div>
+      </form>
+    </fit-checker>
+  </div>
+</section>
+{%- elsif request.design_mode -%}
+  <div class="page-width"><p class="setup-hint">{{ 'sections.fit_hint' | t }}</p></div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Will it fit?",
+  "class": "section-fit-checker",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Plan your space" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Will it fit?" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Measure the floor space and your narrowest doorway. We'll check them against this piece, leaving room to walk around it.</p>" },
+    {
+      "type": "select", "id": "unit", "label": "Unit",
+      "options": [{ "value": "cm", "label": "Centimetres" }, { "value": "in", "label": "Inches" }],
+      "default": "cm"
+    },
+    { "type": "range", "id": "clearance", "label": "Walkway clearance to suggest", "min": 0, "max": 100, "step": 5, "default": 60, "info": "In the unit above. Used to flag 'tight' fits." },
+    { "type": "header", "content": "Piece size (outside product pages)" },
+    { "type": "paragraph", "content": "On product pages the sizes come from the metafields custom.width, custom.depth and custom.height. The section hides when no width and depth are available." },
+    { "type": "number", "id": "width", "label": "Width" },
+    { "type": "number", "id": "depth", "label": "Depth" },
+    { "type": "number", "id": "height", "label": "Height" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Check the fit" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+  ],
+  "presets": [{ "name": "Will it fit?" }]
+}
+{% endschema %}
