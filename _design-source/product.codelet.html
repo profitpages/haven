@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+ <head><script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..IZ2_MQWJuNlUI9B_.egMIMBn-Gqo_rAm7TpERqOtqLHt91lBxsGuqYD8g60UGmS3eqZYLYq_eu-glNrJpOeQTCar88K3H3JFUpwr0JQKKOxfPWm9vnLhmeAJjaIoD8UOKvDdMnhvUYjG1H1hIzltwBe1gKKOuPtwL7BOIZG6c8hjSmmoLi3ShEGG499-dnZ4K7pgVaADu7meVtolK_zloOAU_uVmROH1QyOUXoKw2uxpxG6SPzWcaqQGNUg93HLINIKZZ4ZIJk6TBuaDK-aXQc9h4KMY614DK4F7VyNYyaNhqjlqNe7LzYEiQ6uAH8SqioorB2Zdau0DM0jXJw84dbWtYFhEE4p9SMMJ2XoQD_-bsJ6hh94zaLBQJ7la4nFOZAgwEAEgIWk0RBOkU_JOaDYC4qJ50N6nAqoF48fCyMWUM3CUTaMnrdD2W--6amajLPU3RjUMzQw0ZE9N5pIfOE-N9ShcJUEeczhnVNztkRNAMrRxuAQ.kVBzBMKHvn0ytUkqf0d5iQ/telemetry_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Bouclé Lounge Chair — HAVEN &amp; CO.</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#292522; --muted:#746d65; --line:#ded8cf; --cream:#f4f0e9; --paper:#fbfaf7; --sand:#d8cabb; --brown:#6c5544; --olive:#758067; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; width:100%; font-family:"DM Sans",sans-serif; color:var(--ink); background:var(--paper); }
+    .display { font-family:"Fraunces",serif; }
+    .editorial-shell { width:100%; overflow:hidden; }
+    .site-header { position:sticky; top:0; z-index:40; background:rgba(251,250,247,.94); backdrop-filter:blur(14px); border-bottom:1px solid transparent; transition:.25s; }
+    .site-header.scrolled { border-color:var(--line); }
+    .nav-link { font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:#4f4943; transition:color .2s; }
+    .nav-link:hover { color:var(--brown); }
+    .wordmark { font-family:"Fraunces",serif; font-size:23px; letter-spacing:.1em; white-space:nowrap; }
+    .icon-btn { width:38px; height:38px; display:inline-flex; align-items:center; justify-content:center; border:0; background:transparent; cursor:pointer; color:var(--ink); }
+    .icon-btn:hover { color:var(--brown); }
+    .icon-btn:focus-visible,.choice:focus-visible,.accord-trigger:focus-visible,.product-button:focus-visible { outline:2px solid var(--brown); outline-offset:3px; }
+    .section-pad { padding:clamp(4rem,8vw,8rem) 1.5rem; }
+    .page-width { max-width:1380px; margin:0 auto; }
+    .eyebrow { font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); font-weight:600; }
+    .product-stage { background:#eee9e1; position:relative; overflow:hidden; aspect-ratio:4/5; cursor:zoom-in; }
+    .product-stage img { width:100%; height:100%; object-fit:cover; transition:transform .65s cubic-bezier(.2,.8,.2,1); }
+    .product-stage.zoomed img { transform:scale(1.55); }
+    .product-stage img.hidden-media { display:none; }
+    .thumb { width:100%; aspect-ratio:1; overflow:hidden; border:1px solid transparent; background:#eee9e1; cursor:pointer; padding:0; }
+    .thumb img { width:100%; height:100%; object-fit:cover; }
+    .thumb.active { border-color:var(--ink); }
+    .choice { min-width:44px; min-height:44px; border:1px solid var(--line); background:transparent; cursor:pointer; font-size:12px; letter-spacing:.06em; transition:.2s; }
+    .choice.selected { border-color:var(--ink); background:var(--ink); color:#fff; }
+    .swatch { width:31px; height:31px; border-radius:50%; border:3px solid var(--paper); outline:1px solid transparent; cursor:pointer; }
+    .swatch.selected { outline-color:var(--ink); outline-offset:3px; }
+    .quantity { display:flex; align-items:center; justify-content:space-between; width:145px; height:51px; border:1px solid var(--line); }
+    .quantity button { width:42px; height:100%; border:0; background:none; cursor:pointer; font-size:21px; }
+    .product-button { min-height:52px; border:1px solid var(--ink); display:flex; justify-content:center; align-items:center; text-align:center; letter-spacing:.13em; font-size:11px; font-weight:700; cursor:pointer; transition:.2s; }
+    .product-button.primary { background:var(--ink); color:#fff; }
+    .product-button.primary:hover { background:var(--brown); border-color:var(--brown); }
+    .product-button.secondary { background:transparent; color:var(--ink); }
+    .product-button.secondary:hover { background:#eee9e1; }
+    .trust-row { display:flex; gap:15px; padding:17px 0; border-bottom:1px solid var(--line); }
+    .trust-row svg { width:18px; min-width:18px; color:var(--brown); }
+    .trust-row strong { font-size:10px; letter-spacing:.13em; display:block; }
+    .trust-row span { color:var(--muted); font-size:12px; display:block; margin-top:3px; }
+    .accordion { border-top:1px solid var(--line); }
+    .accord-trigger { width:100%; padding:20px 0; display:flex; justify-content:space-between; align-items:center; border:0; background:none; cursor:pointer; text-align:left; font-size:11px; font-weight:700; letter-spacing:.13em; }
+    .accord-content { display:grid; grid-template-rows:0fr; transition:grid-template-rows .3s ease; }
+    .accord-content > div { overflow:hidden; color:var(--muted); font-size:14px; line-height:1.75; }
+    .accordion.open .accord-content { grid-template-rows:1fr; }
+    .accordion.open .accord-content > div { padding-bottom:20px; }
+    .accordion.open .plus { transform:rotate(45deg); }
+    .plus { transition:transform .25s; font-size:20px; font-weight:400; }
+    .product-card-image { aspect-ratio:4/5; overflow:hidden; background:#eee9e1; position:relative; }
+    .product-card-image img { width:100%; height:100%; object-fit:cover; transition:transform .5s; }
+    .product-card:hover img { transform:scale(1.04); }
+    .wish { position:absolute; right:11px; top:11px; width:34px; height:34px; border:0; background:rgba(251,250,247,.9); display:grid; place-items:center; cursor:pointer; }
+    .wish.saved { color:#9e4e4b; }
+    .quick { width:100%; margin-top:12px; border:1px solid var(--line); background:transparent; min-height:42px; font-size:10px; letter-spacing:.13em; font-weight:700; cursor:pointer; }
+    .quick:hover { border-color:var(--ink); background:var(--ink); color:#fff; }
+    .hero-overlay { position:absolute; inset:0; display:flex; align-items:flex-end; padding:clamp(1.5rem,5vw,5rem); color:#fff; background:linear-gradient(90deg,rgba(25,21,18,.62),rgba(25,21,18,.05)); }
+    .drawer { transform:translateX(100%); transition:transform .35s cubic-bezier(.2,.8,.2,1); }
+    .drawer.open { transform:translateX(0); }
+    .mobile-menu { transform:translateX(-100%); transition:transform .35s cubic-bezier(.2,.8,.2,1); }
+    .mobile-menu.open { transform:translateX(0); }
+    .toast { opacity:0; transform:translateY(18px); pointer-events:none; transition:.3s; }
+    .toast.show { opacity:1; transform:translateY(0); }
+    .mobile-bar { display:none; }
+    @media(max-width:767px) {
+      .desktop-nav { display:none; }
+      .mobile-bar { display:flex; }
+      .product-layout { display:block; }
+      .gallery-grid { display:flex; overflow-x:auto; padding-bottom:10px; gap:9px; }
+      .gallery-grid .thumb { min-width:68px; }
+      .product-info { padding-top:2rem; }
+      .product-stage { aspect-ratio:1/1.15; }
+      .mobile-sticky { display:flex; }
+      .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem; }
+    }
+    @media(min-width:768px) {
+      .mobile-only { display:none; }
+      .product-info { position:sticky; top:88px; align-self:start; }
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..IZ2_MQWJuNlUI9B_.egMIMBn-Gqo_rAm7TpERqOtqLHt91lBxsGuqYD8g60UGmS3eqZYLYq_eu-glNrJpOeQTCar88K3H3JFUpwr0JQKKOxfPWm9vnLhmeAJjaIoD8UOKvDdMnhvUYjG1H1hIzltwBe1gKKOuPtwL7BOIZG6c8hjSmmoLi3ShEGG499-dnZ4K7pgVaADu7meVtolK_zloOAU_uVmROH1QyOUXoKw2uxpxG6SPzWcaqQGNUg93HLINIKZZ4ZIJk6TBuaDK-aXQc9h4KMY614DK4F7VyNYyaNhqjlqNe7LzYEiQ6uAH8SqioorB2Zdau0DM0jXJw84dbWtYFhEE4p9SMMJ2XoQD_-bsJ6hh94zaLBQJ7la4nFOZAgwEAEgIWk0RBOkU_JOaDYC4qJ50N6nAqoF48fCyMWUM3CUTaMnrdD2W--6amajLPU3RjUMzQw0ZE9N5pIfOE-N9ShcJUEeczhnVNztkRNAMrRxuAQ.kVBzBMKHvn0ytUkqf0d5iQ/data_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..IZ2_MQWJuNlUI9B_.egMIMBn-Gqo_rAm7TpERqOtqLHt91lBxsGuqYD8g60UGmS3eqZYLYq_eu-glNrJpOeQTCar88K3H3JFUpwr0JQKKOxfPWm9vnLhmeAJjaIoD8UOKvDdMnhvUYjG1H1hIzltwBe1gKKOuPtwL7BOIZG6c8hjSmmoLi3ShEGG499-dnZ4K7pgVaADu7meVtolK_zloOAU_uVmROH1QyOUXoKw2uxpxG6SPzWcaqQGNUg93HLINIKZZ4ZIJk6TBuaDK-aXQc9h4KMY614DK4F7VyNYyaNhqjlqNe7LzYEiQ6uAH8SqioorB2Zdau0DM0jXJw84dbWtYFhEE4p9SMMJ2XoQD_-bsJ6hh94zaLBQJ7la4nFOZAgwEAEgIWk0RBOkU_JOaDYC4qJ50N6nAqoF48fCyMWUM3CUTaMnrdD2W--6amajLPU3RjUMzQw0ZE9N5pIfOE-N9ShcJUEeczhnVNztkRNAMrRxuAQ.kVBzBMKHvn0ytUkqf0d5iQ/editing_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..IZ2_MQWJuNlUI9B_.egMIMBn-Gqo_rAm7TpERqOtqLHt91lBxsGuqYD8g60UGmS3eqZYLYq_eu-glNrJpOeQTCar88K3H3JFUpwr0JQKKOxfPWm9vnLhmeAJjaIoD8UOKvDdMnhvUYjG1H1hIzltwBe1gKKOuPtwL7BOIZG6c8hjSmmoLi3ShEGG499-dnZ4K7pgVaADu7meVtolK_zloOAU_uVmROH1QyOUXoKw2uxpxG6SPzWcaqQGNUg93HLINIKZZ4ZIJk6TBuaDK-aXQc9h4KMY614DK4F7VyNYyaNhqjlqNe7LzYEiQ6uAH8SqioorB2Zdau0DM0jXJw84dbWtYFhEE4p9SMMJ2XoQD_-bsJ6hh94zaLBQJ7la4nFOZAgwEAEgIWk0RBOkU_JOaDYC4qJ50N6nAqoF48fCyMWUM3CUTaMnrdD2W--6amajLPU3RjUMzQw0ZE9N5pIfOE-N9ShcJUEeczhnVNztkRNAMrRxuAQ.kVBzBMKHvn0ytUkqf0d5iQ/resizing_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9" type="text/javascript"></script>
+ </head>
+ <body data-template-id="__page-root">
+  <div class="editorial-shell">
+   <header class="site-header" id="header">
+    <div class="page-width px-5 md:px-8 h-[76px] flex items-center justify-between">
+     <nav class="desktop-nav flex items-center gap-7 w-1/3" aria-label="Primary"><a href="#shop" class="nav-link">Shop</a><a href="#furniture" class="nav-link">Furniture</a><a href="#decor" class="nav-link">Decor</a><a href="#lighting" class="nav-link">Lighting</a><a href="#collections" class="nav-link">Collections</a>
+     </nav><button class="mobile-only icon-btn" id="menuOpen" aria-label="Open menu"><i data-lucide="menu"></i></button> <a href="#" class="wordmark">HAVEN &amp; CO.</a>
+     <div class="flex items-center justify-end gap-1 w-1/3"><button class="icon-btn" aria-label="Search"><i data-lucide="search"></i></button> <button class="icon-btn desktop-nav" aria-label="Account"><i data-lucide="user-round"></i></button> <button class="icon-btn desktop-nav" aria-label="Wishlist"><i data-lucide="heart"></i></button> <button class="icon-btn relative" id="cartOpen" aria-label="Open cart"><i data-lucide="shopping-bag"></i><span id="cartCount" class="absolute top-1 right-0 text-[9px] bg-[#292522] text-white rounded-full min-w-[16px] h-4 flex justify-center items-center">0</span></button>
+     </div>
+    </div>
+   </header>
+   <aside id="mobileMenu" class="mobile-menu fixed inset-y-0 left-0 z-50 w-[86%] max-w-sm bg-[#fbfaf7] border-r border-[#ded8cf] p-7 md:hidden" aria-label="Mobile navigation">
+    <div class="flex justify-between items-center border-b border-[#ded8cf] pb-6">
+     <span class="wordmark text-lg">HAVEN &amp; CO.</span><button id="menuClose" class="icon-btn" aria-label="Close menu"><i data-lucide="x"></i></button>
+    </div>
+    <nav class="mt-8 flex flex-col gap-6" aria-label="Mobile primary"><a href="#shop" class="display text-3xl">Shop</a><a href="#furniture" class="display text-3xl">Furniture</a><a href="#decor" class="display text-3xl">Decor</a><a href="#lighting" class="display text-3xl">Lighting</a><a href="#collections" class="display text-3xl">Collections</a>
+    </nav>
+   </aside>
+   <main>
+    <div class="page-width px-5 md:px-8 py-6">
+     <nav aria-label="Breadcrumb" class="text-[11px] text-[#746d65] tracking-wide">
+      <a href="#">Home</a> <span class="mx-2">/</span><a href="#">Furniture</a><span class="mx-2">/</span><a href="#">Chairs</a><span class="mx-2">/</span><span>Modern Bouclé Lounge Chair</span>
+     </nav>
+    </div>
+    <section class="page-width px-5 md:px-8 pb-20 product-layout grid grid-cols-1 md:grid-cols-[1.18fr_.82fr] gap-10 lg:gap-20">
+     <div>
+      <div class="product-stage" id="productStage" tabindex="0" role="button" aria-label="Zoom product image"><img data-template-id="gallery-main-image" class="canva-image" loading="lazy"> <img data-template-id="gallery-room-image" class="canva-image hidden-media" loading="lazy"> <img data-template-id="gallery-side-image" class="canva-image hidden-media" loading="lazy"> <img data-template-id="gallery-texture-image" class="canva-image hidden-media" loading="lazy"> <img data-template-id="gallery-rear-image" class="canva-image hidden-media" loading="lazy"> <img data-template-id="gallery-lifestyle-image" class="canva-image hidden-media" loading="lazy"> <span class="absolute right-5 bottom-5 bg-[#fbfaf7e6] px-3 py-2 text-[10px] tracking-[.14em]">CLICK TO ZOOM</span>
+      </div>
+      <div class="gallery-grid grid grid-cols-6 gap-2 mt-3" aria-label="Product images"><button class="thumb active" data-gallery="0" aria-label="View product"><img data-template-id="gallery-thumb-1" class="canva-image" loading="lazy"></button> <button class="thumb" data-gallery="1" aria-label="View chair in room"><img data-template-id="gallery-thumb-2" class="canva-image" loading="lazy"></button> <button class="thumb" data-gallery="2" aria-label="View chair angle"><img data-template-id="gallery-thumb-3" class="canva-image" loading="lazy"></button> <button class="thumb" data-gallery="3" aria-label="View fabric texture"><img data-template-id="gallery-thumb-4" class="canva-image" loading="lazy"></button> <button class="thumb" data-gallery="4" aria-label="View chair rear"><img data-template-id="gallery-thumb-5" class="canva-image" loading="lazy"></button> <button class="thumb" data-gallery="5" aria-label="View lifestyle"><img data-template-id="gallery-thumb-6" class="canva-image" loading="lazy"></button>
+      </div>
+     </div>
+     <div class="product-info">
+      <p data-template-id="product-category" class="canva-text eyebrow"></p>
+      <h1 data-template-id="product-title" class="canva-text display text-[clamp(2.35rem,4vw,4.4rem)] leading-[.98] mt-4 max-w-xl"></h1>
+      <div class="flex items-center gap-3 mt-5">
+       <span class="text-[#916f45] tracking-[.12em] text-sm">★★★★★</span><a href="#reviews" class="text-[12px] underline underline-offset-4">4.9 (128 Reviews)</a>
+      </div>
+      <div class="flex items-end gap-3 mt-7">
+       <span data-template-id="product-price" class="canva-text display text-3xl"></span><span data-template-id="compare-price" class="canva-text text-[#827a72] line-through mb-1"></span><span data-template-id="discount-label" class="canva-tag text-[10px] tracking-[.1em] mb-1 text-[#745943]"></span>
+      </div>
+      <p data-template-id="product-description" class="canva-text mt-7 text-[15px] leading-7 text-[#5f5952] max-w-xl"></p>
+      <div class="mt-9 border-t border-[#ded8cf] pt-7">
+       <div class="flex justify-between items-center">
+        <span class="eyebrow">Color</span><span id="colorText" class="text-[12px]">Cream</span>
+       </div>
+       <div class="flex gap-4 mt-4" role="radiogroup" aria-label="Color"><button class="swatch" style="background:#bda98f" data-choice="Natural" aria-label="Natural"></button> <button class="swatch selected" style="background:#ece3d2" data-choice="Cream" aria-label="Cream" aria-pressed="true"></button> <button class="swatch" style="background:#3d3d39" data-choice="Charcoal" aria-label="Charcoal"></button> <button class="swatch" style="background:#78806b" data-choice="Olive" aria-label="Olive"></button>
+       </div>
+      </div>
+      <div class="mt-7">
+       <span class="eyebrow">Material</span>
+       <div class="flex gap-2 mt-4" role="radiogroup">
+        <button class="choice selected" data-group="material" aria-pressed="true">Bouclé</button><button class="choice" data-group="material">Linen</button><button class="choice" data-group="material">Velvet</button>
+       </div>
+      </div>
+      <div class="mt-7">
+       <span class="eyebrow">Size</span>
+       <div class="flex gap-2 mt-4" role="radiogroup">
+        <button class="choice" data-group="size">Small</button><button class="choice selected" data-group="size" aria-pressed="true">Medium</button><button class="choice" data-group="size">Large</button>
+       </div>
+      </div>
+      <div class="flex gap-3 mt-9">
+       <div class="quantity">
+        <button id="qtyMinus" aria-label="Decrease quantity">−</button><span id="qtyValue">1</span><button id="qtyPlus" aria-label="Increase quantity">+</button>
+       </div><button data-template-id="add-cart-button" id="addCart" class="canva-button product-button primary flex-1"></button>
+      </div><button data-template-id="buy-now-button" id="buyNow" class="canva-button product-button secondary mt-3 w-full"></button>
+      <div id="buyIntent" class="hidden mt-4 p-4 bg-[#eee9e1] text-[13px] text-[#5f5952]" aria-live="polite">
+       Your selected chair is ready for checkout. Continue through the cart to complete your order.
+      </div>
+      <div class="mt-8">
+       <div class="trust-row">
+        <i data-lucide="truck"></i>
+        <div>
+         <strong>FREE SHIPPING</strong><span>On orders over $150</span>
+        </div>
+       </div>
+       <div class="trust-row">
+        <i data-lucide="clock-3"></i>
+        <div>
+         <strong>DELIVERY</strong><span>Estimated delivery: 3–7 business days</span>
+        </div>
+       </div>
+       <div class="trust-row">
+        <i data-lucide="rotate-ccw"></i>
+        <div>
+         <strong>RETURNS</strong><span>30-day easy returns</span>
+        </div>
+       </div>
+      </div>
+      <div class="flex items-center justify-between gap-4 pt-6">
+       <span class="text-[11px] text-[#746d65]">Secure checkout</span>
+       <div class="flex gap-2 text-[9px] font-bold text-[#746d65]">
+        <span>VISA</span><span>MC</span><span>AMEX</span><span>PayPal</span><span>Pay</span>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="section-pad bg-[#f0ece5]">
+     <div class="page-width">
+      <p data-template-id="highlights-eyebrow" class="canva-text eyebrow text-center"></p>
+      <h2 data-template-id="highlights-title" class="canva-text display text-center text-[clamp(2rem,4vw,3.4rem)] mt-4"></h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mt-14">
+       <div>
+        <i data-lucide="sparkles" class="w-5 h-5 mb-5"></i>
+        <h3 data-template-id="feature-1-title" class="canva-text font-semibold text-sm"></h3>
+        <p data-template-id="feature-1-copy" class="canva-text text-sm leading-6 text-[#746d65] mt-2"></p>
+       </div>
+       <div>
+        <i data-lucide="trees" class="w-5 h-5 mb-5"></i>
+        <h3 data-template-id="feature-2-title" class="canva-text font-semibold text-sm"></h3>
+        <p data-template-id="feature-2-copy" class="canva-text text-sm leading-6 text-[#746d65] mt-2"></p>
+       </div>
+       <div>
+        <i data-lucide="armchair" class="w-5 h-5 mb-5"></i>
+        <h3 data-template-id="feature-3-title" class="canva-text font-semibold text-sm"></h3>
+        <p data-template-id="feature-3-copy" class="canva-text text-sm leading-6 text-[#746d65] mt-2"></p>
+       </div>
+       <div>
+        <i data-lucide="infinity" class="w-5 h-5 mb-5"></i>
+        <h3 data-template-id="feature-4-title" class="canva-text font-semibold text-sm"></h3>
+        <p data-template-id="feature-4-copy" class="canva-text text-sm leading-6 text-[#746d65] mt-2"></p>
+       </div>
+       <div>
+        <i data-lucide="heart-handshake" class="w-5 h-5 mb-5"></i>
+        <h3 data-template-id="feature-5-title" class="canva-text font-semibold text-sm"></h3>
+        <p data-template-id="feature-5-copy" class="canva-text text-sm leading-6 text-[#746d65] mt-2"></p>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="section-pad page-width grid grid-cols-1 lg:grid-cols-[.8fr_1.2fr] gap-14">
+     <div>
+      <p class="eyebrow">The finer points</p>
+      <h2 data-template-id="details-title" class="canva-text display text-5xl mt-4 leading-tight"></h2>
+     </div>
+     <div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">DESCRIPTION <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         A sculptural and generously proportioned chair that gives a room softness without sacrificing structure. The curved silhouette is equally at home in a reading corner or paired with a sofa.
+        </div>
+       </div>
+      </div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">MATERIALS &amp; CARE <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Solid wood frame, high-density foam and tailored bouclé upholstery. Vacuum gently using an upholstery attachment and blot spills immediately with a clean, damp cloth.
+        </div>
+       </div>
+      </div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">DIMENSIONS <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Height 31 in · Width 29 in · Depth 30 in · Seat height 17 in · Weight 28 lbs.
+        </div>
+       </div>
+      </div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">SHIPPING &amp; DELIVERY <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Your chair is carefully packed and delivered within 3–7 business days. Tracking details are shared as soon as it leaves our studio.
+        </div>
+       </div>
+      </div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">RETURNS <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Return unused items in original packaging within 30 days for an easy, thoughtful return experience.
+        </div>
+       </div>
+      </div>
+      <div class="accordion border-b border-[#ded8cf]">
+       <button class="accord-trigger" aria-expanded="false">WARRANTY <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Every HAVEN &amp; CO. piece includes a one-year limited warranty against manufacturing defects.
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="section-pad bg-[#e8dfd3]">
+     <div class="page-width grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div>
+       <p class="eyebrow">Considered proportions</p>
+       <h2 data-template-id="dimensions-title" class="canva-text display text-5xl mt-4"></h2>
+       <div class="mt-9 border-y border-[#cfc2b3] py-6 grid grid-cols-2 gap-y-6 text-sm">
+        <span class="text-[#746d65]">Overall</span><span>H 31" · W 29" · D 30"</span><span class="text-[#746d65]">Seat height</span><span>17 inches</span><span class="text-[#746d65]">Weight</span><span>28 lbs</span><span class="text-[#746d65]">Materials</span><span>Solid wood, bouclé fabric, high-density foam</span>
+       </div>
+      </div>
+      <div class="border border-[#cfc2b3] p-8 md:p-14 aspect-square flex items-center justify-center">
+       <svg viewbox="0 0 440 340" class="w-full h-full" aria-label="Technical line diagram of lounge chair"><g fill="none" stroke="#6c5544" stroke-width="2">
+         <path d="M105 255 L125 145 Q160 95 220 104 Q300 102 326 170 L338 255" />
+         <path d="M125 145 Q116 207 128 254 M326 170 Q322 216 338 255" />
+         <path d="M128 254 H338" />
+         <path d="M92 280 H360 M92 273 V288 M360 273 V288" />
+         <path d="M370 105 V255 M363 105 H378 M363 255 H378" />
+         <path d="M125 133 H326" />
+         <path d="M125 126 V140 M326 126 V140" />
+        </g> <g fill="#6c5544" font-family="DM Sans" font-size="13">
+         <text x="195" y="120">
+          29"
+         </text>
+         <text x="382" y="184">
+          31"
+         </text>
+         <text x="205" y="302">
+          30"
+         </text>
+        </g>
+       </svg>
+      </div>
+     </div>
+    </section>
+    <section class="grid grid-cols-1 md:grid-cols-2"><img data-template-id="craft-image" class="canva-image w-full h-[480px] md:h-[650px] object-cover" loading="lazy">
+     <div data-template-id="craft-panel" class="canva-panel bg-[#3b332d] text-white px-8 py-20 md:p-20 flex flex-col justify-center">
+      <p class="eyebrow text-[#d8cabb]">Craftsmanship</p>
+      <h2 data-template-id="craft-title" class="canva-text display text-5xl mt-5"></h2>
+      <p data-template-id="craft-copy" class="canva-text text-[#eee9e1] leading-7 mt-7 max-w-md"></p><a data-template-id="craft-link" href="#collections" class="canva-link mt-10 text-[11px] tracking-[.15em] font-bold underline underline-offset-8"></a>
+     </div>
+    </section>
+    <section class="relative h-[580px] md:h-[720px]"><img data-template-id="lifestyle-banner-image" class="canva-image w-full h-full object-cover" loading="lazy">
+     <div class="hero-overlay">
+      <div>
+       <p class="eyebrow text-[#eee9e1]">Everyday, elevated</p>
+       <h2 data-template-id="lifestyle-title" class="canva-text display text-[clamp(2.6rem,5vw,5rem)] leading-[.98] max-w-xl mt-5"></h2>
+       <p data-template-id="lifestyle-copy" class="canva-text mt-5 text-lg max-w-md"></p>
+      </div>
+     </div>
+    </section>
+    <section class="section-pad page-width" id="shop">
+     <div class="flex justify-between gap-4 items-end">
+      <div>
+       <p class="eyebrow">Curated companions</p>
+       <h2 data-template-id="complete-title" class="canva-text display text-4xl md:text-5xl mt-4"></h2>
+      </div><a data-template-id="shop-look-link" class="canva-link hidden md:block text-[11px] tracking-[.14em] underline underline-offset-8" href="#collections"></a>
+     </div>
+     <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 md:gap-x-6 gap-y-10 mt-12">
+      <article class="product-card">
+       <div class="product-card-image">
+        <img data-template-id="cross-1-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Forma Oak Coffee Table"><i data-lucide="heart" class="w-4"></i></button>
+       </div>
+       <h3 data-template-id="cross-1-name" class="canva-text display text-xl mt-4"></h3>
+       <p data-template-id="cross-1-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Forma Oak Coffee Table">QUICK ADD</button>
+      </article>
+      <article class="product-card">
+       <div class="product-card-image">
+        <img data-template-id="cross-2-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Arco Floor Lamp"><i data-lucide="heart" class="w-4"></i></button>
+       </div>
+       <h3 data-template-id="cross-2-name" class="canva-text display text-xl mt-4"></h3>
+       <p data-template-id="cross-2-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Arco Floor Lamp">QUICK ADD</button>
+      </article>
+      <article class="product-card">
+       <div class="product-card-image">
+        <img data-template-id="cross-3-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Linea Textured Area Rug"><i data-lucide="heart" class="w-4"></i></button>
+       </div>
+       <h3 data-template-id="cross-3-name" class="canva-text display text-xl mt-4"></h3>
+       <p data-template-id="cross-3-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Linea Textured Area Rug">QUICK ADD</button>
+      </article>
+      <article class="product-card">
+       <div class="product-card-image">
+        <img data-template-id="cross-4-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Sol Ceramic Vase"><i data-lucide="heart" class="w-4"></i></button>
+       </div>
+       <h3 data-template-id="cross-4-name" class="canva-text display text-xl mt-4"></h3>
+       <p data-template-id="cross-4-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Sol Ceramic Vase">QUICK ADD</button>
+      </article>
+     </div>
+    </section>
+    <section id="reviews" class="section-pad bg-[#f0ece5]">
+     <div class="page-width">
+      <div class="grid md:grid-cols-[.8fr_1.2fr] gap-14 border-b border-[#ded8cf] pb-14">
+       <div>
+        <p class="eyebrow">In their homes</p>
+        <h2 data-template-id="reviews-title" class="canva-text display text-5xl mt-4"></h2>
+        <div class="text-[#916f45] tracking-[.15em] mt-8">
+         ★★★★★
+        </div>
+        <p class="display text-3xl mt-3">4.9 out of 5</p>
+        <p class="text-sm text-[#746d65] mt-2">Based on 128 reviews</p><button data-template-id="write-review-button" class="canva-button product-button secondary mt-8 w-48"></button>
+       </div>
+       <div class="grid gap-9">
+        <figure>
+         <blockquote data-template-id="review-1" class="canva-text display text-2xl leading-snug"></blockquote>
+         <figcaption data-template-id="review-1-author" class="canva-text text-[11px] tracking-[.12em] mt-4 text-[#746d65]"></figcaption>
+        </figure>
+        <figure>
+         <blockquote data-template-id="review-2" class="canva-text display text-2xl leading-snug"></blockquote>
+         <figcaption data-template-id="review-2-author" class="canva-text text-[11px] tracking-[.12em] mt-4 text-[#746d65]"></figcaption>
+        </figure>
+        <figure>
+         <blockquote data-template-id="review-3" class="canva-text display text-2xl leading-snug"></blockquote>
+         <figcaption data-template-id="review-3-author" class="canva-text text-[11px] tracking-[.12em] mt-4 text-[#746d65]"></figcaption>
+        </figure>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="section-pad page-width">
+     <p class="eyebrow">Helpful details</p>
+     <h2 data-template-id="faq-title" class="canva-text display text-5xl mt-4 mb-12"></h2>
+     <div class="max-w-4xl">
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">HOW LONG DOES DELIVERY TAKE? <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Most in-stock pieces arrive within 3–7 business days.
+        </div>
+       </div>
+      </div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">IS ASSEMBLY REQUIRED? <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         No assembly is required. Your chair arrives ready to settle into your space.
+        </div>
+       </div>
+      </div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">HOW SHOULD I CARE FOR THE FABRIC? <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Vacuum lightly and blot spills immediately. Avoid harsh chemical cleaners.
+        </div>
+       </div>
+      </div>
+      <div class="accordion">
+       <button class="accord-trigger" aria-expanded="false">CAN I RETURN THE PRODUCT? <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Yes. We offer easy returns within 30 days of delivery.
+        </div>
+       </div>
+      </div>
+      <div class="accordion border-b border-[#ded8cf]">
+       <button class="accord-trigger" aria-expanded="false">DOES THE PRODUCT COME WITH A WARRANTY? <span class="plus">+</span></button>
+       <div class="accord-content">
+        <div>
+         Yes, each chair includes a one-year limited manufacturing warranty.
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="section-pad bg-[#eee9e1]">
+     <div class="page-width">
+      <p class="eyebrow">Keep exploring</p>
+      <h2 data-template-id="recommend-title" class="canva-text display text-4xl md:text-5xl mt-4"></h2>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 md:gap-x-6 gap-y-10 mt-12">
+       <article class="product-card">
+        <div class="product-card-image">
+         <img data-template-id="rec-1-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Sculptural Side Table"><i data-lucide="heart" class="w-4"></i></button>
+        </div>
+        <h3 data-template-id="rec-1-name" class="canva-text display text-xl mt-4"></h3>
+        <p data-template-id="rec-1-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Sculptural Side Table">QUICK ADD</button>
+       </article>
+       <article class="product-card">
+        <div class="product-card-image">
+         <img data-template-id="rec-2-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Linen Floor Lamp"><i data-lucide="heart" class="w-4"></i></button>
+        </div>
+        <h3 data-template-id="rec-2-name" class="canva-text display text-xl mt-4"></h3>
+        <p data-template-id="rec-2-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Linen Floor Lamp">QUICK ADD</button>
+       </article>
+       <article class="product-card">
+        <div class="product-card-image">
+         <img data-template-id="rec-3-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Natural Wool Rug"><i data-lucide="heart" class="w-4"></i></button>
+        </div>
+        <h3 data-template-id="rec-3-name" class="canva-text display text-xl mt-4"></h3>
+        <p data-template-id="rec-3-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Natural Wool Rug">QUICK ADD</button>
+       </article>
+       <article class="product-card">
+        <div class="product-card-image">
+         <img data-template-id="rec-4-image" class="canva-image" loading="lazy"><button class="wish" aria-label="Save Ceramic Accent Vase"><i data-lucide="heart" class="w-4"></i></button>
+        </div>
+        <h3 data-template-id="rec-4-name" class="canva-text display text-xl mt-4"></h3>
+        <p data-template-id="rec-4-price" class="canva-text text-sm mt-1"></p><button class="quick" data-item="Ceramic Accent Vase">QUICK ADD</button>
+       </article>
+      </div>
+     </div>
+    </section>
+    <section class="relative h-[560px] md:h-[700px]">
+     <img data-template-id="final-cta-image" class="canva-image w-full h-full object-cover" loading="lazy">
+     <div class="hero-overlay">
+      <div>
+       <h2 data-template-id="final-title" class="canva-text display text-[clamp(2.6rem,5vw,5.3rem)] max-w-3xl leading-[.98]"></h2>
+       <p data-template-id="final-copy" class="canva-text mt-6 max-w-lg text-lg"></p><a data-template-id="final-link" class="canva-link inline-block border-b border-white pb-2 mt-9 text-[11px] tracking-[.15em]" href="#collections"></a>
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer data-template-id="footer-panel" class="canva-footer bg-[#292522] text-[#f4f0e9] px-5 md:px-8 pt-20 pb-8">
+    <div class="page-width">
+     <div class="grid grid-cols-1 lg:grid-cols-[1.4fr_2fr] gap-16 pb-16 border-b border-[#5b5149]">
+      <div>
+       <div class="wordmark">
+        HAVEN &amp; CO.
+       </div>
+       <p data-template-id="footer-statement" class="canva-text text-[#d8cabb] mt-7 max-w-xs leading-7"></p>
+       <div class="flex gap-4 mt-8">
+        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="Pinterest"><i data-lucide="pin"></i></a><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a><a href="#" aria-label="TikTok" class="text-sm">TikTok</a>
+       </div>
+      </div>
+      <div class="footer-grid grid grid-cols-2 sm:grid-cols-4 gap-8 text-sm">
+       <div>
+        <h3 class="text-[10px] tracking-[.16em]">SHOP</h3>
+        <div class="flex flex-col gap-3 mt-5 text-[#cfc7bd]">
+         <a href="#">New Arrivals</a><a href="#">Best Sellers</a><a href="#">Furniture</a><a href="#">Decor</a><a href="#">Lighting</a><a href="#">Collections</a>
+        </div>
+       </div>
+       <div>
+        <h3 class="text-[10px] tracking-[.16em]">ROOMS</h3>
+        <div class="flex flex-col gap-3 mt-5 text-[#cfc7bd]">
+         <a href="#">Living Room</a><a href="#">Bedroom</a><a href="#">Dining</a><a href="#">Home Office</a>
+        </div>
+       </div>
+       <div>
+        <h3 class="text-[10px] tracking-[.16em]">ABOUT</h3>
+        <div class="flex flex-col gap-3 mt-5 text-[#cfc7bd]">
+         <a href="#">Our Story</a><a href="#">Journal</a><a href="#">Design Philosophy</a><a href="#">Craftsmanship</a><a href="#">Contact</a>
+        </div>
+       </div>
+       <div>
+        <h3 class="text-[10px] tracking-[.16em]">HELP</h3>
+        <div class="flex flex-col gap-3 mt-5 text-[#cfc7bd]">
+         <a href="#">Shipping</a><a href="#">Returns</a><a href="#">FAQ</a><a href="#">Care Guide</a><a href="#">Track Order</a>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="flex flex-col md:flex-row gap-6 justify-between py-7 text-[11px] text-[#cfc7bd]">
+      <div class="flex gap-4">
+       <button class="border-b border-[#746d65] pb-1">India / English</button><button class="border-b border-[#746d65] pb-1">USD $</button>
+      </div>
+      <div class="flex gap-4">
+       <a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Refund Policy</a>
+      </div>
+      <div class="font-semibold tracking-wider">
+       VISA &nbsp; MC &nbsp; AMEX &nbsp; PayPal &nbsp; Pay
+      </div>
+     </div>
+    </div>
+   </footer>
+   <div id="cartDrawer" class="drawer fixed top-0 right-0 bottom-0 z-50 bg-[#fbfaf7] w-full max-w-md p-6 md:p-8 shadow-2xl" aria-label="Shopping cart">
+    <div class="flex justify-between items-center border-b border-[#ded8cf] pb-6">
+     <h2 class="display text-3xl">Your cart</h2><button id="cartClose" class="icon-btn" aria-label="Close cart"><i data-lucide="x"></i></button>
+    </div>
+    <div class="py-7 border-b border-[#ded8cf]">
+     <div class="flex gap-4">
+      <div class="w-20 h-24 bg-[#eee9e1]">
+       <img data-template-id="cart-image" class="canva-image w-full h-full object-cover" loading="lazy">
+      </div>
+      <div class="flex-1">
+       <p id="cartItemName" class="display text-lg">Your selected pieces</p>
+       <p id="cartItemMeta" class="text-xs text-[#746d65] mt-2">Quantity: 0</p>
+       <p id="cartItemPrice" class="text-sm mt-2">$0</p>
+      </div>
+     </div>
+    </div>
+    <div class="flex justify-between mt-6 text-sm">
+     <span>Subtotal</span><strong id="cartSubtotal">$0</strong>
+    </div><button class="product-button primary w-full mt-7">CHECKOUT</button>
+    <p class="text-center text-xs text-[#746d65] mt-4">Shipping and taxes calculated at checkout.</p>
+   </div>
+   <div id="toast" class="toast fixed left-1/2 -translate-x-1/2 bottom-8 z-[60] bg-[#292522] text-white px-5 py-4 shadow-xl text-sm" aria-live="polite">
+    Added to your cart
+   </div>
+   <div class="mobile-sticky fixed bottom-0 left-0 right-0 z-30 bg-[#fbfaf7] border-t border-[#ded8cf] p-3 gap-3 md:hidden">
+    <span class="display text-xl flex items-center">$499</span><button id="mobileAdd" class="product-button primary flex-1">ADD TO CART</button>
+   </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      const header=document.getElementById('header'), menu=document.getElementById('mobileMenu'), drawer=document.getElementById('cartDrawer');
+      window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>8));
+      document.getElementById('menuOpen').onclick=()=>menu.classList.add('open'); document.getElementById('menuClose').onclick=()=>menu.classList.remove('open');
+      document.getElementById('cartOpen').onclick=()=>drawer.classList.add('open'); document.getElementById('cartClose').onclick=()=>drawer.classList.remove('open');
+      const media=[...document.querySelectorAll('.product-stage img')]; document.querySelectorAll('.thumb').forEach((button,index)=>button.addEventListener('click',()=>{media.forEach((img,i)=>img.classList.toggle('hidden-media',i!==index));document.querySelectorAll('.thumb').forEach(t=>t.classList.remove('active'));button.classList.add('active');document.getElementById('productStage').classList.remove('zoomed');}));
+      const stage=document.getElementById('productStage'); stage.onclick=()=>stage.classList.toggle('zoomed'); stage.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();stage.classList.toggle('zoomed');}};
+      let quantity=1, cartCount=0, subtotal=0; const q=document.getElementById('qtyValue');
+      document.getElementById('qtyMinus').onclick=()=>{quantity=Math.max(1,quantity-1);q.textContent=quantity}; document.getElementById('qtyPlus').onclick=()=>{quantity++;q.textContent=quantity};
+      document.querySelectorAll('.swatch').forEach(el=>el.onclick=()=>{document.querySelectorAll('.swatch').forEach(s=>{s.classList.remove('selected');s.setAttribute('aria-pressed','false')});el.classList.add('selected');el.setAttribute('aria-pressed','true');document.getElementById('colorText').textContent=el.dataset.choice;});
+      document.querySelectorAll('.choice').forEach(el=>el.onclick=()=>{document.querySelectorAll(`[data-group="${el.dataset.group}"]`).forEach(x=>{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});el.classList.add('selected');el.setAttribute('aria-pressed','true');});
+      function toast(message){const t=document.getElementById('toast');t.textContent=message;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500);}
+      function add(name='Modern Bouclé Lounge Chair',amount=499,amountQty=quantity){cartCount+=amountQty;subtotal+=amount*amountQty;document.getElementById('cartCount').textContent=cartCount;document.getElementById('cartItemName').textContent=name;document.getElementById('cartItemMeta').textContent='Quantity: '+amountQty;document.getElementById('cartItemPrice').textContent='$'+amount;document.getElementById('cartSubtotal').textContent='$'+subtotal;toast(name+' added to your cart');}
+      document.getElementById('addCart').onclick=()=>add();document.getElementById('mobileAdd').onclick=()=>add();document.querySelectorAll('.quick').forEach(button=>button.onclick=()=>add(button.dataset.item,89,1));
+      document.getElementById('buyNow').onclick=()=>{document.getElementById('buyIntent').classList.remove('hidden');};
+      document.querySelectorAll('.wish').forEach(button=>button.onclick=()=>button.classList.toggle('saved'));
+      document.querySelectorAll('.accord-trigger').forEach(button=>button.onclick=()=>{const parent=button.parentElement, open=parent.classList.toggle('open');button.setAttribute('aria-expanded',open);});
+    });
+  </script>
+ </body>
+</html>

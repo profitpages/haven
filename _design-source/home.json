@@ -1,0 +1,362 @@
+{
+ "announcement": {
+  "text": "FREE SHIPPING ON ORDERS OVER $150  •  EASY 30-DAY RETURNS  •  DESIGNED FOR BETTER LIVING"
+ },
+ "v": {
+  "color": "#292622"
+ },
+ "best-1-add": {
+  "text": "QUICK ADD"
+ },
+ "best-1-category": {
+  "text": "Lounge chairs"
+ },
+ "best-1-name": {
+  "text": "Luna Bouclé Lounge Chair"
+ },
+ "best-1-price": {
+  "text": "$399"
+ },
+ "best-1-rating": {
+  "text": "★ 4.9  ·  128 reviews"
+ },
+ "best-2-add": {
+  "text": "QUICK ADD"
+ },
+ "best-2-category": {
+  "text": "Coffee tables"
+ },
+ "best-2-name": {
+  "text": "Forma Oak Coffee Table"
+ },
+ "best-2-price": {
+  "text": "$489"
+ },
+ "best-2-rating": {
+  "text": "★ 4.8  ·  96 reviews"
+ },
+ "best-3-add": {
+  "text": "QUICK ADD"
+ },
+ "best-3-badge": {
+  "text": "SALE"
+ },
+ "best-3-category": {
+  "text": "Lighting"
+ },
+ "best-3-name": {
+  "text": "Arco Ceramic Table Lamp"
+ },
+ "best-3-price": {
+  "text": "$129  $159"
+ },
+ "best-3-rating": {
+  "text": "★ 4.7  ·  74 reviews"
+ },
+ "best-4-add": {
+  "text": "QUICK ADD"
+ },
+ "best-4-category": {
+  "text": "Rugs"
+ },
+ "best-4-name": {
+  "text": "Linea Textured Area Rug"
+ },
+ "best-4-price": {
+  "text": "$299"
+ },
+ "best-4-rating": {
+  "text": "★ 4.9  ·  112 reviews"
+ },
+ "best-copy": {
+  "text": "The pieces our customers love most."
+ },
+ "best-link": {
+  "text": "SHOP ALL BEST SELLERS →"
+ },
+ "best-title": {
+  "text": "BEST SELLERS"
+ },
+ "footer-about-title": {
+  "text": "ABOUT"
+ },
+ "footer-help-title": {
+  "text": "HELP"
+ },
+ "footer-rooms-title": {
+  "text": "ROOMS"
+ },
+ "footer-shop-title": {
+  "text": "SHOP"
+ },
+ "footer-statement": {
+  "text": "Thoughtfully designed pieces for better everyday living."
+ },
+ "footer-wordmark": {
+  "text": "HAVEN & CO."
+ },
+ "hero-copy": {
+  "text": "Thoughtfully designed furniture and objects for a home that feels like you."
+ },
+ "hero-eyebrow": {
+  "text": "Designed for better living"
+ },
+ "hero-heading": {
+  "text": "MAKE SPACE FOR BEAUTIFUL LIVING"
+ },
+ "hero-primary": {
+  "text": "SHOP THE COLLECTION"
+ },
+ "hero-secondary": {
+  "text": "EXPLORE NEW ARRIVALS"
+ },
+ "look-copy": {
+  "text": "Layer sculptural forms, tactile finishes, and low-lit warmth for an interior that feels effortlessly composed."
+ },
+ "look-eyebrow": {
+  "text": "A room to return to"
+ },
+ "look-link": {
+  "text": "SHOP THE LOOK"
+ },
+ "look-title": {
+  "text": "SHOP THE LOOK"
+ },
+ "natural-copy": {
+  "text": "Warm woods, organic textures, and timeless forms inspired by nature."
+ },
+ "natural-eyebrow": {
+  "text": "A considered edit"
+ },
+ "natural-link": {
+  "text": "EXPLORE THE COLLECTION"
+ },
+ "natural-title": {
+  "text": "THE NATURAL COLLECTION"
+ },
+ "new-1-add": {
+  "text": "QUICK ADD"
+ },
+ "new-1-name": {
+  "text": "Mira Linen Bedside Table"
+ },
+ "new-1-price": {
+  "text": "$249"
+ },
+ "new-2-add": {
+  "text": "QUICK ADD"
+ },
+ "new-2-name": {
+  "text": "Noma Sculptural Vase"
+ },
+ "new-2-price": {
+  "text": "$59"
+ },
+ "new-3-add": {
+  "text": "QUICK ADD"
+ },
+ "new-3-name": {
+  "text": "Sora Bouclé Cushion"
+ },
+ "new-3-price": {
+  "text": "$69"
+ },
+ "new-4-add": {
+  "text": "QUICK ADD"
+ },
+ "new-4-name": {
+  "text": "Ellis Travertine Side Table"
+ },
+ "new-4-price": {
+  "text": "$329"
+ },
+ "new-badge": {
+  "text": "NEW"
+ },
+ "new-badge-2": {
+  "text": "NEW"
+ },
+ "new-badge-3": {
+  "text": "NEW"
+ },
+ "new-badge-4": {
+  "text": "NEW"
+ },
+ "new-copy": {
+  "text": "Fresh pieces for spaces that keep evolving."
+ },
+ "new-link": {
+  "text": "SHOP NEW ARRIVALS →"
+ },
+ "new-title": {
+  "text": "NEW ARRIVALS"
+ },
+ "newsletter-button": {
+  "text": "JOIN US"
+ },
+ "newsletter-copy": {
+  "text": "Join our community for new collections, interior inspiration, styling ideas, and exclusive offers."
+ },
+ "newsletter-input": {
+  "text": "Your email address"
+ },
+ "newsletter-title": {
+  "text": "MAKE YOUR HOME A LITTLE MORE BEAUTIFUL."
+ },
+ "promo-copy": {
+  "text": "Discover the finishing touches that transform a room."
+ },
+ "promo-link": {
+  "text": "SHOP HOME ACCESSORIES"
+ },
+ "promo-title": {
+  "text": "SMALL DETAILS. BIG DIFFERENCE."
+ },
+ "quote-1-name": {
+  "text": "MAYA L.  ·  VERIFIED BUYER"
+ },
+ "quote-1-stars": {
+  "text": "★★★★★"
+ },
+ "quote-1-text": {
+  "text": "“Everything feels beautifully considered. The quality and design completely transformed our living room.”"
+ },
+ "quote-2-name": {
+  "text": "ELENA R.  ·  VERIFIED BUYER"
+ },
+ "quote-2-stars": {
+  "text": "★★★★★"
+ },
+ "quote-2-text": {
+  "text": "“The lamp is even more beautiful in person. It gives the whole room a softer, warmer feeling.”"
+ },
+ "quote-3-name": {
+  "text": "JAMES A.  ·  VERIFIED BUYER"
+ },
+ "quote-3-stars": {
+  "text": "★★★★★"
+ },
+ "quote-3-text": {
+  "text": "“Beautiful materials, quick delivery and pieces that feel made to stay.”"
+ },
+ "room-bedroom-copy": {
+  "text": "A softer place to unwind"
+ },
+ "room-bedroom-link": {
+  "text": "EXPLORE →"
+ },
+ "room-bedroom-title": {
+  "text": "BEDROOM"
+ },
+ "room-dining-copy": {
+  "text": "Made for gathering"
+ },
+ "room-dining-link": {
+  "text": "EXPLORE →"
+ },
+ "room-dining-title": {
+  "text": "DINING"
+ },
+ "room-living-copy": {
+  "text": "Comfort meets character"
+ },
+ "room-living-link": {
+  "text": "EXPLORE →"
+ },
+ "room-living-title": {
+  "text": "LIVING ROOM"
+ },
+ "room-office-copy": {
+  "text": "Work beautifully"
+ },
+ "room-office-link": {
+  "text": "EXPLORE →"
+ },
+ "room-office-title": {
+  "text": "HOME OFFICE"
+ },
+ "rooms-copy": {
+  "text": "Create spaces that feel unmistakably yours."
+ },
+ "rooms-title": {
+  "text": "SHOP BY ROOM"
+ },
+ "slow-copy": {
+  "text": "Create a home that gives you room to breathe. Discover timeless pieces, natural textures, and thoughtful details designed for everyday living."
+ },
+ "slow-eyebrow": {
+  "text": "Our point of view"
+ },
+ "slow-link": {
+  "text": "DISCOVER OUR PHILOSOPHY"
+ },
+ "slow-title": {
+  "text": "THE ART OF SLOW LIVING"
+ },
+ "social-copy": {
+  "text": "See how our community styles their spaces."
+ },
+ "social-link": {
+  "text": "@HAVENANDCO  ·  FOLLOW ALONG →"
+ },
+ "social-title": {
+  "text": "HOME, YOUR WAY"
+ },
+ "style-1-copy": {
+  "text": "Clean lines. Quiet luxury."
+ },
+ "style-1-title": {
+  "text": "MINIMAL"
+ },
+ "style-2-copy": {
+  "text": "Natural textures. Earthy tones."
+ },
+ "style-2-title": {
+  "text": "ORGANIC"
+ },
+ "style-3-copy": {
+  "text": "Bold forms. Contemporary living."
+ },
+ "style-3-title": {
+  "text": "MODERN"
+ },
+ "style-4-copy": {
+  "text": "Pieces made to last."
+ },
+ "style-4-title": {
+  "text": "TIMELESS"
+ },
+ "styles-title": {
+  "text": "FIND YOUR STYLE"
+ },
+ "testimonials-title": {
+  "text": "MADE FOR REAL HOMES"
+ },
+ "trust-1-copy": {
+  "text": "On orders over $150"
+ },
+ "trust-1-title": {
+  "text": "FREE SHIPPING"
+ },
+ "trust-2-copy": {
+  "text": "30-day returns"
+ },
+ "trust-2-title": {
+  "text": "EASY RETURNS"
+ },
+ "trust-3-copy": {
+  "text": "Made with care"
+ },
+ "trust-3-title": {
+  "text": "QUALITY CRAFT"
+ },
+ "trust-4-copy": {
+  "text": "Shop with confidence"
+ },
+ "trust-4-title": {
+  "text": "SECURE CHECKOUT"
+ },
+ "wordmark": {
+  "text": "HAVEN & CO."
+ }
+}

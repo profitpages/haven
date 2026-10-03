@@ -1,0 +1,410 @@
+{
+ "account-label": {
+  "text": "ACCOUNT"
+ },
+ "v": {
+  "color": "#292621"
+ },
+ "anchor-banner": {
+  "bg": "#e7ded2"
+ },
+ "anchor-copy": {
+  "text": "Begin with the silhouettes that make everything else feel possible."
+ },
+ "anchor-cta": {
+  "text": "EXPLORE LIVING ROOM"
+ },
+ "anchor-kicker": {
+  "text": "LIVING, CONSIDERED"
+ },
+ "anchor-title": {
+  "text": "THE PIECES THAT ANCHOR A ROOM"
+ },
+ "announcement-bar": {
+  "text": "FREE SHIPPING ON ORDERS OVER $150  •  EASY 30-DAY RETURNS  •  DESIGNED FOR BETTER LIVING"
+ },
+ "apply-filter-button": {
+  "text": "APPLY FILTERS"
+ },
+ "arco-name": {
+  "text": "Arco Ceramic Table Lamp"
+ },
+ "arco-price": {
+  "text": "$129"
+ },
+ "arlo-category": {
+  "text": "LOUNGE CHAIRS"
+ },
+ "arlo-name": {
+  "text": "Arlo Linen Armchair"
+ },
+ "arlo-price": {
+  "text": "$699"
+ },
+ "arlo-rating": {
+  "text": "★ 4.8 (42)"
+ },
+ "breadcrumb-current": {
+  "text": "Furniture"
+ },
+ "breadcrumb-home": {
+  "text": "Home"
+ },
+ "cart-label": {
+  "text": "CART"
+ },
+ "cart-title": {
+  "text": "Your Cart"
+ },
+ "category-all": {
+  "text": "All Furniture"
+ },
+ "category-chairs": {
+  "text": "Lounge Chairs"
+ },
+ "category-coffee": {
+  "text": "Coffee Tables"
+ },
+ "category-dining": {
+  "text": "Dining Tables"
+ },
+ "category-side": {
+  "text": "Side Tables"
+ },
+ "category-sofas": {
+  "text": "Sofas"
+ },
+ "category-storage": {
+  "text": "Storage"
+ },
+ "checkout-button": {
+  "text": "CHECKOUT"
+ },
+ "collection-intro": {
+  "text": "Thoughtfully designed pieces for rooms that feel considered, comfortable, and unmistakably yours."
+ },
+ "collection-title": {
+  "text": "FURNITURE"
+ },
+ "complete-kicker": {
+  "text": "THE FINISHING LAYER"
+ },
+ "complete-link": {
+  "text": "SHOP DECOR"
+ },
+ "complete-title": {
+  "text": "COMPLETE THE ROOM"
+ },
+ "cove-badge": {
+  "text": "NEW"
+ },
+ "cove-category": {
+  "text": "SOFAS"
+ },
+ "cove-name": {
+  "text": "Cove Modular Sofa"
+ },
+ "cove-price": {
+  "text": "$1,899"
+ },
+ "cove-rating": {
+  "text": "★ 4.9 (64)"
+ },
+ "ellis-badge": {
+  "text": "NEW"
+ },
+ "ellis-category": {
+  "text": "SIDE TABLES"
+ },
+ "ellis-name": {
+  "text": "Ellis Travertine Side Table"
+ },
+ "ellis-price": {
+  "text": "$329"
+ },
+ "ellis-rating": {
+  "text": "★ 4.7 (31)"
+ },
+ "filter-availability-label": {
+  "text": "AVAILABILITY"
+ },
+ "filter-button": {
+  "text": "FILTER"
+ },
+ "filter-category-label": {
+  "text": "CATEGORY"
+ },
+ "filter-colour-label": {
+  "text": "COLOUR"
+ },
+ "filter-material-label": {
+  "text": "MATERIAL"
+ },
+ "filter-price-label": {
+  "text": "PRICE RANGE"
+ },
+ "filter-title": {
+  "text": "Filter"
+ },
+ "footer-about-heading": {
+  "text": "ABOUT"
+ },
+ "footer-help-heading": {
+  "text": "HELP"
+ },
+ "footer-rooms-heading": {
+  "text": "ROOMS"
+ },
+ "footer-section": {
+  "bg": "#292621"
+ },
+ "footer-shop-heading": {
+  "text": "SHOP"
+ },
+ "footer-statement": {
+  "text": "Thoughtfully designed pieces for better everyday living."
+ },
+ "footer-wordmark": {
+  "text": "HAVEN & CO."
+ },
+ "forma-category": {
+  "text": "COFFEE TABLES"
+ },
+ "forma-name": {
+  "text": "Forma Oak Coffee Table"
+ },
+ "forma-price": {
+  "text": "$489"
+ },
+ "forma-rating": {
+  "text": "★ 4.8 (96)"
+ },
+ "guidance-copy": {
+  "text": "Start with one piece you love, then let the room grow around it. Our furniture is designed to layer easily, age beautifully and feel at home from the very first day."
+ },
+ "guidance-cta": {
+  "text": "READ OUR DESIGN PHILOSOPHY"
+ },
+ "guidance-kicker": {
+  "text": "OUR APPROACH"
+ },
+ "guidance-section": {
+  "bg": "#f7f3ec"
+ },
+ "guidance-title": {
+  "text": "A MORE CONSIDERED WAY TO FURNISH"
+ },
+ "header-section": {
+  "bg": "#fcfaf6"
+ },
+ "hero-cta": {
+  "text": "SHOP THE COLLECTION"
+ },
+ "hero-kicker": {
+  "text": "THE HAVEN COLLECTION"
+ },
+ "hero-support": {
+  "text": "Designed for everyday living."
+ },
+ "linea-name": {
+  "text": "Linea Textured Area Rug"
+ },
+ "linea-price": {
+  "text": "$299"
+ },
+ "luna-category": {
+  "text": "LOUNGE CHAIRS"
+ },
+ "luna-name": {
+  "text": "Luna Bouclé Lounge Chair"
+ },
+ "luna-price": {
+  "text": "$399"
+ },
+ "luna-rating": {
+  "text": "★ 4.9 (128)"
+ },
+ "materials-banner": {
+  "bg": "#d9d2c3"
+ },
+ "materials-copy": {
+  "text": "Warm woods, tactile fabrics and enduring forms, chosen to become part of your everyday."
+ },
+ "materials-cta": {
+  "text": "DISCOVER OUR MATERIALS"
+ },
+ "materials-kicker": {
+  "text": "MATERIALS, WITH MEANING"
+ },
+ "materials-title": {
+  "text": "DESIGNED TO LIVE WITH"
+ },
+ "milo-category": {
+  "text": "BENCHES"
+ },
+ "milo-name": {
+  "text": "Milo Sculptural Bench"
+ },
+ "milo-price": {
+  "text": "$549"
+ },
+ "milo-rating": {
+  "text": "★ 4.8 (27)"
+ },
+ "nav-collections": {
+  "text": "Collections"
+ },
+ "nav-decor": {
+  "text": "Decor"
+ },
+ "nav-furniture": {
+  "text": "Furniture"
+ },
+ "nav-lighting": {
+  "text": "Lighting"
+ },
+ "nav-shop": {
+  "text": "Shop"
+ },
+ "nera-category": {
+  "text": "DINING TABLES"
+ },
+ "nera-name": {
+  "text": "Nera Oak Dining Table"
+ },
+ "nera-price": {
+  "text": "$1,249"
+ },
+ "nera-rating": {
+  "text": "★ 4.9 (55)"
+ },
+ "newsletter-button": {
+  "text": "JOIN US"
+ },
+ "newsletter-copy": {
+  "text": "Join our community for new collections, interior inspiration, styling ideas, and exclusive offers."
+ },
+ "newsletter-input": {
+  "text": "Your email address"
+ },
+ "newsletter-section": {
+  "bg": "#6f725c"
+ },
+ "newsletter-title": {
+  "text": "MAKE YOUR HOME A LITTLE MORE BEAUTIFUL."
+ },
+ "noma-name": {
+  "text": "Noma Sculptural Mirror"
+ },
+ "noma-price": {
+  "text": "$249"
+ },
+ "orin-category": {
+  "text": "DINING TABLES"
+ },
+ "orin-name": {
+  "text": "Orin Round Dining Table"
+ },
+ "orin-price": {
+  "text": "$999"
+ },
+ "orin-rating": {
+  "text": "★ 4.7 (44)"
+ },
+ "preview-add-button": {
+  "text": "ADD TO CART"
+ },
+ "preview-copy": {
+  "text": "A thoughtfully proportioned piece made to bring ease, warmth, and lasting character to everyday rooms."
+ },
+ "remy-category": {
+  "text": "OTTOMANS"
+ },
+ "remy-name": {
+  "text": "Remy Bouclé Ottoman"
+ },
+ "remy-price": {
+  "text": "$299"
+ },
+ "remy-rating": {
+  "text": "★ 4.8 (19)"
+ },
+ "search-label": {
+  "text": "WHAT ARE YOU LOOKING FOR?"
+ },
+ "search-suggestions": {
+  "text": "TRY: SOFAS · DINING TABLES · LOUNGE CHAIRS · STORAGE"
+ },
+ "search-title": {
+  "text": "Search HAVEN & CO."
+ },
+ "social-facebook": {
+  "text": "FACEBOOK"
+ },
+ "social-instagram": {
+  "text": "INSTAGRAM"
+ },
+ "social-pinterest": {
+  "text": "PINTEREST"
+ },
+ "social-tiktok": {
+  "text": "TIKTOK"
+ },
+ "sol-name": {
+  "text": "Sol Ceramic Vase"
+ },
+ "sol-price": {
+  "text": "$59"
+ },
+ "soren-badge": {
+  "text": "20% OFF"
+ },
+ "soren-category": {
+  "text": "SOFAS"
+ },
+ "soren-name": {
+  "text": "Soren Lounge Sofa"
+ },
+ "soren-price": {
+  "text": "$1,599  $1,799"
+ },
+ "soren-rating": {
+  "text": "★ 4.8 (88)"
+ },
+ "sort-button": {
+  "text": "SORT BY"
+ },
+ "sort-title": {
+  "text": "Sort By"
+ },
+ "subtotal-label": {
+  "text": "Subtotal"
+ },
+ "theo-category": {
+  "text": "STORAGE"
+ },
+ "theo-name": {
+  "text": "Theo Walnut Sideboard"
+ },
+ "theo-price": {
+  "text": "$1,099"
+ },
+ "theo-rating": {
+  "text": "★ 4.9 (38)"
+ },
+ "vale-category": {
+  "text": "STORAGE"
+ },
+ "vale-name": {
+  "text": "Vale Cane Console"
+ },
+ "vale-price": {
+  "text": "$799"
+ },
+ "vale-rating": {
+  "text": "★ 4.7 (23)"
+ },
+ "wordmark": {
+  "text": "HAVEN & CO."
+ }
+}

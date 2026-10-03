@@ -1,0 +1,189 @@
+{
+ "add-cart-button": {
+  "text": "ADD TO CART"
+ },
+ "v": {
+  "color": "#292522",
+  "bg": "#f0ece5"
+ },
+ "buy-now-button": {
+  "text": "BUY IT NOW"
+ },
+ "compare-price": {
+  "text": "$599"
+ },
+ "complete-title": {
+  "text": "COMPLETE THE LOOK"
+ },
+ "craft-copy": {
+  "text": "From the texture beneath your fingertips to the way it settles into a room, every detail is thoughtfully considered."
+ },
+ "craft-link": {
+  "text": "DISCOVER OUR CRAFT"
+ },
+ "craft-panel": {
+  "bg": "#3b332d"
+ },
+ "craft-title": {
+  "text": "MADE TO BE FELT"
+ },
+ "cross-1-name": {
+  "text": "Forma Oak Coffee Table"
+ },
+ "cross-1-price": {
+  "text": "$349"
+ },
+ "cross-2-name": {
+  "text": "Arco Floor Lamp"
+ },
+ "cross-2-price": {
+  "text": "$289"
+ },
+ "cross-3-name": {
+  "text": "Linea Textured Area Rug"
+ },
+ "cross-3-price": {
+  "text": "$425"
+ },
+ "cross-4-name": {
+  "text": "Sol Ceramic Vase"
+ },
+ "cross-4-price": {
+  "text": "$78"
+ },
+ "details-title": {
+  "text": "Details, made simple."
+ },
+ "dimensions-title": {
+  "text": "DETAILS & DIMENSIONS"
+ },
+ "discount-label": {
+  "text": "20% OFF"
+ },
+ "faq-title": {
+  "text": "QUESTIONS, ANSWERED"
+ },
+ "feature-1-copy": {
+  "text": "Comfortable, tactile texture."
+ },
+ "feature-1-title": {
+  "text": "Soft Bouclé Fabric"
+ },
+ "feature-2-copy": {
+  "text": "Built for everyday durability."
+ },
+ "feature-2-title": {
+  "text": "Solid Wood Frame"
+ },
+ "feature-3-copy": {
+  "text": "Designed for relaxed lounging."
+ },
+ "feature-3-title": {
+  "text": "Ergonomic Design"
+ },
+ "feature-4-copy": {
+  "text": "Works across modern interiors."
+ },
+ "feature-4-title": {
+  "text": "Timeless Silhouette"
+ },
+ "feature-5-copy": {
+  "text": "Designed for everyday living."
+ },
+ "feature-5-title": {
+  "text": "Easy Care"
+ },
+ "final-copy": {
+  "text": "Discover thoughtfully designed pieces made for beautiful everyday living."
+ },
+ "final-link": {
+  "text": "EXPLORE THE COLLECTION"
+ },
+ "final-title": {
+  "text": "CREATE A HOME YOU LOVE COMING HOME TO."
+ },
+ "footer-panel": {
+  "bg": "#292522"
+ },
+ "footer-statement": {
+  "text": "Thoughtfully designed pieces for better everyday living."
+ },
+ "highlights-eyebrow": {
+  "text": "Thoughtful by design"
+ },
+ "highlights-title": {
+  "text": "WHY YOU\\'LL LOVE IT"
+ },
+ "lifestyle-copy": {
+  "text": "A timeless piece that works effortlessly with the way you live."
+ },
+ "lifestyle-title": {
+  "text": "DESIGNED FOR REAL LIFE"
+ },
+ "product-category": {
+  "text": "Furniture"
+ },
+ "product-description": {
+  "text": "A sculptural lounge chair wrapped in soft bouclé fabric, designed to bring warmth, comfort, and understated character to your living space."
+ },
+ "product-price": {
+  "text": "$499"
+ },
+ "product-title": {
+  "text": "Modern Bouclé Lounge Chair"
+ },
+ "rec-1-name": {
+  "text": "Sculptural Side Table"
+ },
+ "rec-1-price": {
+  "text": "$229"
+ },
+ "rec-2-name": {
+  "text": "Linen Floor Lamp"
+ },
+ "rec-2-price": {
+  "text": "$269"
+ },
+ "rec-3-name": {
+  "text": "Natural Wool Rug"
+ },
+ "rec-3-price": {
+  "text": "$395"
+ },
+ "rec-4-name": {
+  "text": "Ceramic Accent Vase"
+ },
+ "rec-4-price": {
+  "text": "$68"
+ },
+ "recommend-title": {
+  "text": "YOU MAY ALSO LIKE"
+ },
+ "review-1": {
+  "text": "“The chair completely changed the feel of our living room. Beautiful quality and incredibly comfortable.”"
+ },
+ "review-1-author": {
+  "text": "MAYA R. — VERIFIED BUYER"
+ },
+ "review-2": {
+  "text": "“The texture is even more beautiful in person. It gives the whole room a softer, warmer feeling.”"
+ },
+ "review-2-author": {
+  "text": "EMMA S. — VERIFIED BUYER"
+ },
+ "review-3": {
+  "text": "“Beautiful materials, quick delivery and a piece that feels made to stay.”"
+ },
+ "review-3-author": {
+  "text": "OLIVIA P. — VERIFIED BUYER"
+ },
+ "reviews-title": {
+  "text": "WHAT OUR CUSTOMERS SAY"
+ },
+ "shop-look-link": {
+  "text": "SHOP THE LOOK"
+ },
+ "write-review-button": {
+  "text": "WRITE A REVIEW"
+ }
+}

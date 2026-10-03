@@ -1,0 +1,589 @@
+{
+  "sections": {
+    "benefits_benefits": {
+      "type": "benefits",
+      "settings": {},
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Hand finished",
+            "text": "<p>Finished by hand, inspected twice before it leaves the workshop.</p>"
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "drop",
+            "title": "Built to last",
+            "text": "<p>Solid wood frames and tailored upholstery made for daily use.</p>"
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "sun",
+            "title": "Easy care",
+            "text": "<p>Performance fabrics that stand up to children, pets and long evenings.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3"
+      ]
+    },
+    "benefits_key_benefits": {
+      "type": "benefits",
+      "settings": {
+        "kicker": "Why you’ll love it",
+        "heading": "Key benefits",
+        "style": "pills",
+        "columns": 5,
+        "section_scheme": "scheme-1"
+      },
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "drop",
+            "title": "Spill resistant",
+            "text": ""
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "sun",
+            "title": "Considered",
+            "text": ""
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "flower",
+            "title": "Delivered with care",
+            "text": ""
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Lightweight",
+            "text": ""
+          }
+        },
+        "benefit_5": {
+          "type": "benefit",
+          "settings": {
+            "icon": "clock",
+            "title": "Long-lasting",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4",
+        "benefit_5"
+      ]
+    },
+    "bespoke_process_bespoke_process": {
+      "type": "bespoke-process",
+      "settings": {},
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {}
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Choose",
+            "text": "Choose your fabric, finish and size from samples we send to your door."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Make",
+            "text": "Your piece is built by hand in our partner workshop over 8–10 weeks."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Deliver",
+            "text": "White-glove delivery to the room of your choice, packaging removed."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "blog_posts_blog_posts": {
+      "type": "blog-posts",
+      "settings": {}
+    },
+    "boutiques_showrooms": {
+      "type": "boutiques",
+      "settings": {},
+      "blocks": {
+        "store_1": {
+          "type": "store",
+          "settings": {}
+        },
+        "store_2": {
+          "type": "store",
+          "settings": {
+            "city": "Paris",
+            "address": "8 Rue Exemple\n75003 Paris"
+          }
+        },
+        "store_3": {
+          "type": "store",
+          "settings": {
+            "city": "New York",
+            "address": "100 Example Avenue\nNew York, NY"
+          }
+        }
+      },
+      "block_order": [
+        "store_1",
+        "store_2",
+        "store_3"
+      ]
+    },
+    "collage_editorial_collage": {
+      "type": "collage",
+      "settings": {},
+      "blocks": {
+        "image_1": {
+          "type": "image",
+          "settings": {}
+        },
+        "product_2": {
+          "type": "product",
+          "settings": {}
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "title": "Decor"
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "product_2",
+        "collection_3"
+      ]
+    },
+    "collection_grid_collection_grid": {
+      "type": "collection-grid",
+      "settings": {},
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "title": "Sofas"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "title": "Lounge chairs"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "title": "Tables"
+          }
+        },
+        "collection_4": {
+          "type": "collection",
+          "settings": {
+            "title": "Lighting"
+          }
+        },
+        "collection_5": {
+          "type": "collection",
+          "settings": {
+            "title": "Rugs"
+          }
+        },
+        "collection_6": {
+          "type": "collection",
+          "settings": {
+            "title": "Decor"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_4",
+        "collection_5",
+        "collection_6"
+      ]
+    },
+    "collection_hero_collection_banner": {
+      "type": "collection-hero",
+      "settings": {}
+    },
+    "collection_spotlight_collection_spotligh": {
+      "type": "collection-spotlight",
+      "settings": {}
+    },
+    "collection_tabs_collection_tabs": {
+      "type": "collection-tabs",
+      "settings": {},
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "label": "All"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "label": "Makeup"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "label": "Body"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3"
+      ]
+    },
+    "comparison_table_comparison_table": {
+      "type": "comparison-table",
+      "settings": {},
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "title": "Bouclé",
+            "values": "Soft, looped\nLiving rooms\nHigh\nno\nyes\nno"
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "title": "Linen",
+            "values": "Crisp, breathable\nBedrooms\nMedium\nyes\nno\nyes",
+            "highlight": true
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "title": "Velvet",
+            "values": "Plush, rich\nEvening rooms\nHigh\nno\nyes\nno"
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ]
+    },
+    "complete_the_look_complete_the_look": {
+      "type": "complete-the-look",
+      "settings": {}
+    },
+    "consultation_consultation_atelier": {
+      "type": "consultation",
+      "settings": {},
+      "blocks": {
+        "detail_1": {
+          "type": "detail",
+          "settings": {}
+        },
+        "detail_2": {
+          "type": "detail",
+          "settings": {
+            "icon": "user",
+            "label": "The atelier",
+            "value": "<p>Add your studio address here</p>"
+          }
+        },
+        "detail_3": {
+          "type": "detail",
+          "settings": {
+            "icon": "mail",
+            "label": "Questions",
+            "value": "<p>hello@yourstore.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "detail_1",
+        "detail_2",
+        "detail_3"
+      ]
+    },
+    "contact_form_contact_form": {
+      "type": "contact-form",
+      "settings": {}
+    },
+    "countdown_countdown_banner": {
+      "type": "countdown",
+      "settings": {}
+    },
+    "custom_liquid_custom_liquid": {
+      "type": "custom-liquid",
+      "settings": {}
+    },
+    "editorial_cards_editorial_cards": {
+      "type": "editorial-cards",
+      "settings": {},
+      "blocks": {
+        "card_1": {
+          "type": "card",
+          "settings": {
+            "title": "Living room",
+            "text": "Comfort meets character",
+            "link_label": "Explore →"
+          }
+        },
+        "card_2": {
+          "type": "card",
+          "settings": {
+            "title": "Bedroom",
+            "text": "A softer place to unwind",
+            "link_label": "Explore →"
+          }
+        },
+        "card_3": {
+          "type": "card",
+          "settings": {
+            "title": "Dining",
+            "text": "Made for gathering",
+            "link_label": "Explore →"
+          }
+        },
+        "card_4": {
+          "type": "card",
+          "settings": {
+            "title": "Home office",
+            "text": "Work beautifully",
+            "link_label": "Explore →"
+          }
+        }
+      },
+      "block_order": [
+        "card_1",
+        "card_2",
+        "card_3",
+        "card_4"
+      ]
+    },
+    "faq_faq": {
+      "type": "faq",
+      "settings": {},
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "When will my order ship?",
+            "answer": "<p>Orders are prepared within one business day and usually arrive in 2–5 days.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "What is your returns approach?",
+            "answer": "<p>Return unused items in original packaging within 30 days of delivery for a full refund. Made-to-order pieces are final sale.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "How should I care for the fabric?",
+            "answer": "<p>Store pieces separately in their pouch, keep them away from perfume and water, and polish gently with a soft cloth.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Is assembly required?",
+            "answer": "<p>Most pieces are nickel-free and hypoallergenic. Each product page lists its materials.</p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "question": "Where are your pieces made?",
+            "answer": "<p>Add details about your materials, sourcing and certifications here.</p>"
+          }
+        },
+        "question_6": {
+          "type": "question",
+          "settings": {
+            "question": "How can I get order support?",
+            "answer": "<p>Write to us any time — we reply within one business day.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5",
+        "question_6"
+      ]
+    },
+    "faq_product_details_faq": {
+      "type": "faq",
+      "settings": {
+        "layout": "side",
+        "style": "plus",
+        "kicker": "Good to know",
+        "heading": "Every last detail.",
+        "schema_markup": false
+      },
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Materials",
+            "answer": "<p>Connect this to the product's material metafield with the dynamic-source button.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Size & fit",
+            "answer": "<p>Share dimensions, weight and how the piece sits when worn.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Packaging",
+            "answer": "<p>Share packaging and gift-wrap details.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3"
+      ]
+    },
+    "featured_product_featured_product": {
+      "type": "featured-product",
+      "settings": {}
+    },
+    "featured_products_featured_products": {
+      "type": "featured-products",
+      "settings": {}
+    },
+    "featured_products_decor": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "A little something lovely",
+        "heading": "Gift sets & limited editions",
+        "link_label": "",
+        "limit": 3,
+        "card_style": "bordered",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "featured_products_bestseller_carousel": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Cult favourites",
+        "heading": "Bestsellers, on repeat.",
+        "link_label": "",
+        "layout": "carousel",
+        "limit": 8
+      }
+    },
+    "founder_note_founder_s_note": {
+      "type": "founder-note",
+      "settings": {}
+    },
+    "gift_guide_gift_guide": {
+      "type": "gift-guide",
+      "settings": {},
+      "blocks": {
+        "tier_1": {
+          "type": "tier",
+          "settings": {}
+        },
+        "tier_2": {
+          "type": "tier",
+          "settings": {
+            "label": "Under $500",
+            "title": "Everyday essentials",
+            "text": "Side tables, lamps and mirrors."
+          }
+        },
+        "tier_3": {
+          "type": "tier",
+          "settings": {
+            "label": "Statement",
+            "title": "Statement pieces",
+            "text": "Sofas, dining tables and sideboards."
+          }
+        }
+      },
+      "block_order": [
+        "tier_1",
+        "tier_2",
+        "tier_3"
+      ]
+    }
+  },
+  "order": [
+    "benefits_benefits",
+    "benefits_key_benefits",
+    "bespoke_process_bespoke_process",
+    "blog_posts_blog_posts",
+    "boutiques_showrooms",
+    "collage_editorial_collage",
+    "collection_grid_collection_grid",
+    "collection_hero_collection_banner",
+    "collection_spotlight_collection_spotligh",
+    "collection_tabs_collection_tabs",
+    "comparison_table_comparison_table",
+    "complete_the_look_complete_the_look",
+    "consultation_consultation_atelier",
+    "contact_form_contact_form",
+    "countdown_countdown_banner",
+    "custom_liquid_custom_liquid",
+    "editorial_cards_editorial_cards",
+    "faq_faq",
+    "faq_product_details_faq",
+    "featured_product_featured_product",
+    "featured_products_featured_products",
+    "featured_products_decor",
+    "featured_products_bestseller_carousel",
+    "founder_note_founder_s_note",
+    "gift_guide_gift_guide"
+  ]
+}

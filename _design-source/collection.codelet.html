@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+ <head><script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..aaMIKfDpiUjoNYNK.Zy8mZWzTfBUIsaTk60K1htioawoY4i8pxEg82qnhE8HEGQufJ38qamODAhr5xrRDklSYVzACVSXPiNMHe4sz36J3NvyQjW-vcDk4-2mKiPb4ycGmJt2a8ElnvRtOLqqO6QDyQj7wtHGeTttTRT2dbUOsZf6YhR9XuHUEGgNC4Egy49CjnqJuHlyGVpUy4K2NA0hM-ICAUDTgguOE16kSabCNMfmRYKfvef5hmwXC8FmAWijHTMXfnu-rP8bzUUfnDIfnXp6yZW4MMtk9l0_sKeC4b9AgKJ7bQXBGpTzyi8_g-h8NNGy3sOS9-AhXHwi9ieM-a2n1rxbsiLRrnYf3PoaabeUzVa3WFOJ24WCaFOS53eYyj9fGlidvjN-KnqEZ2yC1ZwFuhN9Zqn2GqfA6S55A-2ZNvYQQ6AlLOUp_IYjea4gCNB1YdI1FFPwHe1LwCUlZbVVJolw98zEf8rFcVACaSxMmk-D4-g.25fAfEzZaJTWNXZyU5Ve0A/telemetry_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furniture Collection — HAVEN &amp; CO.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#292621;--brown:#5d4939;--olive:#6f725c;--line:#d9d1c6;--paper:#f6f1e9;--cream:#fcfaf6;--sand:#e9dfd0;--muted:#756f67}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:var(--ink);font-family:"Work Sans",sans-serif;background:var(--paper)} button,input,select{font:inherit}
+    .serif{font-family:"Fraunces",serif}.shell{width:100%;max-width:1440px;margin:auto;padding-inline:clamp(18px,4vw,64px)}
+    .announcement{font-size:10px;letter-spacing:.14em}.site-header{position:sticky;top:0;z-index:40;transition:.25s ease}.site-header.scrolled{box-shadow:0 3px 18px rgba(60,45,30,.07)}
+    .nav-link,.link-rule{font-size:11px;letter-spacing:.1em;text-transform:uppercase}.nav-link{position:relative}.nav-link:after,.link-rule:after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1px;background:currentColor;transition:.25s}.nav-link:hover:after,.link-rule:hover:after{width:100%}
+    .hero{min-height:520px}.hero img,.image-wrap img{transition:transform .7s ease}.hero:hover img,.product-card:hover .image-wrap img{transform:scale(1.035)}
+    .hero-copy{background:rgba(252,250,246,.92);backdrop-filter:blur(6px)}
+    .category-scroll::-webkit-scrollbar{display:none}.category-scroll{scrollbar-width:none}
+    .toolbar-btn,.icon-btn{border:1px solid var(--line);transition:.2s}.toolbar-btn:hover,.icon-btn:hover{background:#ece4d8}
+    .product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2vw,30px)}.product-grid.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.product-grid.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .product-card{min-width:0}.image-wrap{background:#ebe4da;overflow:hidden;position:relative;aspect-ratio:4/4.75}.image-wrap img{width:100%;height:100%;object-fit:cover}.quick-add{transform:translateY(8px);opacity:0;transition:.25s}.product-card:hover .quick-add,.product-card:focus-within .quick-add{transform:none;opacity:1}
+    .heart.active{background:#5d4939;color:#fff;border-color:#5d4939}.drawer{transform:translateX(105%);transition:transform .35s ease}.drawer.open{transform:none}.overlay{opacity:0;visibility:hidden;transition:.25s}.overlay.open{opacity:1;visibility:visible}.modal{opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}.modal.open{opacity:1;visibility:visible;transform:none}
+    .toast{opacity:0;transform:translateY(15px);pointer-events:none;transition:.25s}.toast.show{opacity:1;transform:none}.hidden-product{display:none!important}
+    .editorial{display:grid;grid-template-columns:1.1fr .9fr}.editorial.reverse{grid-template-columns:.9fr 1.1fr}.footer-grid{display:grid;grid-template-columns:1.7fr repeat(4,1fr);gap:28px}
+    @media(max-width:900px){.desktop-nav{display:none}.mobile-only{display:flex}.hero{min-height:430px}.product-grid,.product-grid.grid-3,.product-grid.grid-2{grid-template-columns:repeat(3,minmax(0,1fr))}.editorial,.editorial.reverse{grid-template-columns:1fr}.footer-grid{grid-template-columns:repeat(3,1fr)}.footer-brand{grid-column:span 3}}
+    @media(max-width:620px){.announcement{font-size:8px}.hero{min-height:430px}.hero-copy{left:16px!important;right:16px;bottom:16px!important;padding:22px!important}.product-grid,.product-grid.grid-3,.product-grid.grid-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.product-meta{font-size:10px}.quick-add{opacity:1;transform:none;font-size:9px;padding:10px}.editorial img{min-height:260px}.footer-grid{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:span 2}.desktop-grid-controls{display:none}.product-title{font-size:13px}.price{font-size:13px}}
+    @media(min-width:901px){.mobile-only{display:none}}
+    :focus-visible{outline:2px solid var(--olive);outline-offset:3px}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..aaMIKfDpiUjoNYNK.Zy8mZWzTfBUIsaTk60K1htioawoY4i8pxEg82qnhE8HEGQufJ38qamODAhr5xrRDklSYVzACVSXPiNMHe4sz36J3NvyQjW-vcDk4-2mKiPb4ycGmJt2a8ElnvRtOLqqO6QDyQj7wtHGeTttTRT2dbUOsZf6YhR9XuHUEGgNC4Egy49CjnqJuHlyGVpUy4K2NA0hM-ICAUDTgguOE16kSabCNMfmRYKfvef5hmwXC8FmAWijHTMXfnu-rP8bzUUfnDIfnXp6yZW4MMtk9l0_sKeC4b9AgKJ7bQXBGpTzyi8_g-h8NNGy3sOS9-AhXHwi9ieM-a2n1rxbsiLRrnYf3PoaabeUzVa3WFOJ24WCaFOS53eYyj9fGlidvjN-KnqEZ2yC1ZwFuhN9Zqn2GqfA6S55A-2ZNvYQQ6AlLOUp_IYjea4gCNB1YdI1FFPwHe1LwCUlZbVVJolw98zEf8rFcVACaSxMmk-D4-g.25fAfEzZaJTWNXZyU5Ve0A/data_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..aaMIKfDpiUjoNYNK.Zy8mZWzTfBUIsaTk60K1htioawoY4i8pxEg82qnhE8HEGQufJ38qamODAhr5xrRDklSYVzACVSXPiNMHe4sz36J3NvyQjW-vcDk4-2mKiPb4ycGmJt2a8ElnvRtOLqqO6QDyQj7wtHGeTttTRT2dbUOsZf6YhR9XuHUEGgNC4Egy49CjnqJuHlyGVpUy4K2NA0hM-ICAUDTgguOE16kSabCNMfmRYKfvef5hmwXC8FmAWijHTMXfnu-rP8bzUUfnDIfnXp6yZW4MMtk9l0_sKeC4b9AgKJ7bQXBGpTzyi8_g-h8NNGy3sOS9-AhXHwi9ieM-a2n1rxbsiLRrnYf3PoaabeUzVa3WFOJ24WCaFOS53eYyj9fGlidvjN-KnqEZ2yC1ZwFuhN9Zqn2GqfA6S55A-2ZNvYQQ6AlLOUp_IYjea4gCNB1YdI1FFPwHe1LwCUlZbVVJolw98zEf8rFcVACaSxMmk-D4-g.25fAfEzZaJTWNXZyU5Ve0A/editing_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..aaMIKfDpiUjoNYNK.Zy8mZWzTfBUIsaTk60K1htioawoY4i8pxEg82qnhE8HEGQufJ38qamODAhr5xrRDklSYVzACVSXPiNMHe4sz36J3NvyQjW-vcDk4-2mKiPb4ycGmJt2a8ElnvRtOLqqO6QDyQj7wtHGeTttTRT2dbUOsZf6YhR9XuHUEGgNC4Egy49CjnqJuHlyGVpUy4K2NA0hM-ICAUDTgguOE16kSabCNMfmRYKfvef5hmwXC8FmAWijHTMXfnu-rP8bzUUfnDIfnXp6yZW4MMtk9l0_sKeC4b9AgKJ7bQXBGpTzyi8_g-h8NNGy3sOS9-AhXHwi9ieM-a2n1rxbsiLRrnYf3PoaabeUzVa3WFOJ24WCaFOS53eYyj9fGlidvjN-KnqEZ2yC1ZwFuhN9Zqn2GqfA6S55A-2ZNvYQQ6AlLOUp_IYjea4gCNB1YdI1FFPwHe1LwCUlZbVVJolw98zEf8rFcVACaSxMmk-D4-g.25fAfEzZaJTWNXZyU5Ve0A/resizing_sdk.js?pin_id=d5b20520c5483db398725bfda6d6eaa9" type="text/javascript"></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full">
+  <div data-template-id="announcement-bar" class="canva-banner announcement bg-[#5d4939] text-[#fcfaf6] text-center py-3 px-4"></div>
+  <header data-template-id="header-section" class="canva-header site-header bg-[#fcfaf6]/95 border-b border-[#d9d1c6]">
+   <div class="shell h-[76px] flex items-center justify-between gap-5"><button id="menu-open" type="button" aria-label="Open menu" class="mobile-only icon-btn h-10 w-10 items-center justify-center"><i data-lucide="menu" class="w-4 h-4"></i></button>
+    <nav aria-label="Primary navigation" class="desktop-nav flex items-center gap-7 flex-1"><a href="#collection-grid" data-template-id="nav-shop" class="canva-link nav-link"></a> <a href="#collection-grid" data-template-id="nav-furniture" class="canva-link nav-link"></a> <a href="#complete-room" data-template-id="nav-decor" class="canva-link nav-link"></a> <a href="#complete-room" data-template-id="nav-lighting" class="canva-link nav-link"></a> <a href="#collection-grid" data-template-id="nav-collections" class="canva-link nav-link"></a>
+    </nav><a href="#" data-template-id="wordmark" class="canva-link serif text-xl tracking-[.16em] whitespace-nowrap"></a>
+    <div class="flex items-center gap-3 md:gap-5 flex-1 justify-end"><button id="search-open" type="button" aria-label="Search collection" class="icon-btn border-0 p-1"><i data-lucide="search" class="w-[18px] h-[18px]"></i><span class="hidden md:inline ml-1 text-[10px] tracking-[.1em]">SEARCH</span></button> <button type="button" class="desktop-nav icon-btn border-0 p-1"><i data-lucide="user-round" class="w-[17px] h-[17px]"></i><span data-template-id="account-label" class="canva-text ml-1 text-[10px] tracking-[.1em]"></span></button> <button id="wishlist-button" type="button" aria-label="Wishlist" class="icon-btn border-0 p-1 relative"><i data-lucide="heart" class="w-[17px] h-[17px]"></i><span id="wishlist-count" class="absolute -top-2 -right-2 text-[9px]">0</span></button> <button id="cart-open" type="button" aria-label="Open cart" class="icon-btn border-0 p-1 relative"><i data-lucide="shopping-bag" class="w-[17px] h-[17px]"></i><span id="cart-count" class="absolute -top-2 -right-2 text-[9px]">0</span><span data-template-id="cart-label" class="canva-text desktop-nav ml-1 text-[10px] tracking-[.1em]"></span></button>
+    </div>
+   </div>
+  </header>
+  <main>
+   <div class="shell pt-5">
+    <nav aria-label="Breadcrumb" class="text-[11px] text-[#756f67] flex gap-2">
+     <a href="#" data-template-id="breadcrumb-home" class="canva-link"></a><span>/</span><span data-template-id="breadcrumb-current" class="canva-text"></span>
+    </nav>
+   </div>
+   <section class="shell pt-5">
+    <div class="hero relative overflow-hidden bg-[#dfd5c7]"><img data-template-id="collection-hero-image" loading="lazy" class="canva-image absolute inset-0 w-full h-full object-cover">
+     <div class="hero-copy absolute bottom-8 left-8 max-w-[490px] p-9">
+      <p data-template-id="hero-kicker" class="canva-text text-[10px] tracking-[.18em] mb-4"></p>
+      <h1 data-template-id="collection-title" class="canva-text serif text-5xl md:text-6xl leading-none mb-5"></h1>
+      <p data-template-id="collection-intro" class="canva-text text-[15px] leading-6 text-[#514b43] max-w-md"></p>
+      <p data-template-id="hero-support" class="canva-text text-[11px] tracking-[.1em] uppercase mt-6 text-[#756f67]"></p><a href="#collection-grid" data-template-id="hero-cta" class="canva-link link-rule relative inline-block text-[11px] tracking-[.14em] mt-7"></a>
+     </div>
+    </div>
+   </section>
+   <section class="shell pt-8">
+    <nav aria-label="Furniture categories" class="category-scroll flex overflow-x-auto gap-7 border-y border-[#d9d1c6] py-4 whitespace-nowrap"><a href="#collection-grid" data-template-id="category-all" class="canva-link text-[11px] tracking-[.1em] border-b border-[#292621] pb-1"></a> <a href="#collection-grid" data-template-id="category-sofas" class="canva-link text-[11px] tracking-[.1em] text-[#756f67]"></a> <a href="#collection-grid" data-template-id="category-chairs" class="canva-link text-[11px] tracking-[.1em] text-[#756f67]"></a> <a href="#collection-grid" data-template-id="category-coffee" class="canva-link text-[11px] tracking-[.1em] text-[#756f67]"></a> <a href="#collection-grid" data-template-id="category-dining" class="canva-link text-[11px] tracking-[.1em] text-[#756f67]"></a> <a href="#collection-grid" data-template-id="category-side" class="canva-link text-[11px] tracking-[.1em] text-[#756f67]"></a> <a href="#collection-grid" data-template-id="category-storage" class="canva-link text-[11px] tracking-[.1em] text-[#756f67]"></a>
+    </nav>
+   </section>
+   <section class="shell py-8">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+     <p id="result-count" class="text-[11px] tracking-[.1em]">24 PRODUCTS</p>
+     <div class="flex items-center gap-2"><button id="filter-open" type="button" data-template-id="filter-button" class="canva-button toolbar-btn px-4 py-3 text-[10px] tracking-[.13em]"></button> <button id="sort-open" type="button" data-template-id="sort-button" class="canva-button toolbar-btn px-4 py-3 text-[10px] tracking-[.13em]"></button>
+      <div class="desktop-grid-controls flex border border-[#d9d1c6]"><button type="button" class="grid-choice px-3 py-3 text-[10px]" data-grid="grid-2" aria-label="Two column grid">2</button> <button type="button" class="grid-choice px-3 py-3 text-[10px]" data-grid="grid-3" aria-label="Three column grid">3</button> <button type="button" class="grid-choice px-3 py-3 text-[10px] bg-[#e9dfd0]" data-grid="" aria-label="Four column grid">4</button>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="shell pb-10">
+    <div data-template-id="anchor-banner" class="canva-section editorial bg-[#e7ded2]"><img data-template-id="anchor-image" loading="lazy" class="canva-image w-full h-full min-h-[330px] object-cover">
+     <div class="p-9 md:p-14 flex flex-col justify-center">
+      <p data-template-id="anchor-kicker" class="canva-text text-[10px] tracking-[.17em] mb-4 text-[#6f725c]"></p>
+      <h2 data-template-id="anchor-title" class="canva-text serif text-3xl md:text-4xl leading-tight max-w-sm"></h2>
+      <p data-template-id="anchor-copy" class="canva-text mt-5 leading-6 text-sm max-w-sm"></p><a href="#collection-grid" data-template-id="anchor-cta" class="canva-link link-rule relative mt-8 text-[11px] tracking-[.14em] self-start"></a>
+     </div>
+    </div>
+   </section>
+   <section id="collection-grid" class="shell pb-12">
+    <div id="products" class="product-grid">
+     <article class="product-card" data-id="luna" data-name="luna bouclé lounge chair" data-category="Lounge Chairs" data-price="399" data-order="1">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full text-left" aria-label="Preview Luna Bouclé Lounge Chair"><img data-template-id="luna-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Add Luna Bouclé Lounge Chair to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Luna Bouclé Lounge Chair" data-price="399">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="luna-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="luna-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="luna-price" class="canva-text price text-sm"></p>
+        <p data-template-id="luna-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="forma" data-name="forma oak coffee table" data-category="Coffee Tables" data-price="489" data-order="2">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="forma-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Add Forma Oak Coffee Table to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Forma Oak Coffee Table" data-price="489">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="forma-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="forma-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="forma-price" class="canva-text price text-sm"></p>
+        <p data-template-id="forma-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="cove" data-name="cove modular sofa" data-category="Sofas" data-price="1899" data-order="3">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="cove-image" loading="lazy" class="canva-image"></button><span data-template-id="cove-badge" class="canva-tag absolute top-3 left-3 bg-[#6f725c] text-white text-[9px] tracking-[.1em] px-2 py-1"></span><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Add Cove Modular Sofa to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Cove Modular Sofa" data-price="1899">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="cove-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="cove-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="cove-price" class="canva-text price text-sm"></p>
+        <p data-template-id="cove-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="arlo" data-name="arlo linen armchair" data-category="Lounge Chairs" data-price="699" data-order="4">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="arlo-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Add Arlo Linen Armchair to wishlist"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Arlo Linen Armchair" data-price="699">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="arlo-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="arlo-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="arlo-price" class="canva-text price text-sm"></p>
+        <p data-template-id="arlo-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+    </div>
+    <div data-template-id="materials-banner" class="canva-section editorial reverse bg-[#d9d2c3] my-12">
+     <div class="p-9 md:p-14 flex flex-col justify-center order-2 md:order-1">
+      <p data-template-id="materials-kicker" class="canva-text text-[10px] tracking-[.17em] mb-4 text-[#6f725c]"></p>
+      <h2 data-template-id="materials-title" class="canva-text serif text-3xl md:text-4xl"></h2>
+      <p data-template-id="materials-copy" class="canva-text mt-5 leading-6 text-sm max-w-md"></p><a href="#guidance" data-template-id="materials-cta" class="canva-link link-rule relative mt-8 text-[11px] tracking-[.14em] self-start"></a>
+     </div><img data-template-id="materials-image" loading="lazy" class="canva-image w-full h-full min-h-[330px] object-cover order-1 md:order-2">
+    </div>
+    <div id="products-more" class="product-grid">
+     <article class="product-card" data-id="ellis" data-name="ellis travertine side table" data-category="Side Tables" data-price="329" data-order="5">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="ellis-image" loading="lazy" class="canva-image"></button><span data-template-id="ellis-badge" class="canva-tag absolute top-3 left-3 bg-[#6f725c] text-white text-[9px] tracking-[.1em] px-2 py-1"></span><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Ellis Travertine Side Table"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Ellis Travertine Side Table" data-price="329">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="ellis-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="ellis-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="ellis-price" class="canva-text price text-sm"></p>
+        <p data-template-id="ellis-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="nera" data-name="nera oak dining table" data-category="Dining Tables" data-price="1249" data-order="6">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="nera-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Nera Oak Dining Table"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Nera Oak Dining Table" data-price="1249">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="nera-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="nera-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="nera-price" class="canva-text price text-sm"></p>
+        <p data-template-id="nera-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="milo" data-name="milo sculptural bench" data-category="Benches" data-price="549" data-order="7">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="milo-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Milo Sculptural Bench"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Milo Sculptural Bench" data-price="549">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="milo-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="milo-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="milo-price" class="canva-text price text-sm"></p>
+        <p data-template-id="milo-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="soren" data-name="soren lounge sofa" data-category="Sofas" data-price="1599" data-order="8">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="soren-image" loading="lazy" class="canva-image"></button><span data-template-id="soren-badge" class="canva-tag absolute top-3 left-3 bg-[#5d4939] text-white text-[9px] tracking-[.1em] px-2 py-1"></span><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Soren Lounge Sofa"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Soren Lounge Sofa" data-price="1599">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="soren-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="soren-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="soren-price" class="canva-text price text-sm"></p>
+        <p data-template-id="soren-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="vale" data-name="vale cane console" data-category="Storage" data-price="799" data-order="9">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="vale-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Vale Cane Console"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Vale Cane Console" data-price="799">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="vale-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="vale-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="vale-price" class="canva-text price text-sm"></p>
+        <p data-template-id="vale-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="theo" data-name="theo walnut sideboard" data-category="Storage" data-price="1099" data-order="10">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="theo-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Theo Walnut Sideboard"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Theo Walnut Sideboard" data-price="1099">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="theo-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="theo-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="theo-price" class="canva-text price text-sm"></p>
+        <p data-template-id="theo-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="remy" data-name="remy bouclé ottoman" data-category="Ottomans" data-price="299" data-order="11">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="remy-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Remy Bouclé Ottoman"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Remy Bouclé Ottoman" data-price="299">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="remy-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="remy-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="remy-price" class="canva-text price text-sm"></p>
+        <p data-template-id="remy-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+     <article class="product-card" data-id="orin" data-name="orin round dining table" data-category="Dining Tables" data-price="999" data-order="12">
+      <div class="image-wrap">
+       <button type="button" class="preview-open w-full h-full"><img data-template-id="orin-image" loading="lazy" class="canva-image"></button><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Orin Round Dining Table"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Orin Round Dining Table" data-price="999">QUICK ADD</button>
+      </div>
+      <div class="pt-4 product-meta">
+       <p data-template-id="orin-category" class="canva-text text-[10px] tracking-[.1em] text-[#756f67] mb-2"></p><button type="button" data-template-id="orin-name" class="canva-button preview-open product-title serif text-left"></button>
+       <div class="flex justify-between gap-2 mt-2">
+        <p data-template-id="orin-price" class="canva-text price text-sm"></p>
+        <p data-template-id="orin-rating" class="canva-text text-[10px] text-[#756f67]"></p>
+       </div>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section id="complete-room" class="bg-[#ebe3d7] py-14">
+    <div class="shell">
+     <div class="flex justify-between items-end mb-8">
+      <div>
+       <p data-template-id="complete-kicker" class="canva-text text-[10px] tracking-[.17em] text-[#6f725c] mb-3"></p>
+       <h2 data-template-id="complete-title" class="canva-text serif text-3xl"></h2>
+      </div><a href="#collection-grid" data-template-id="complete-link" class="canva-link link-rule relative text-[10px] tracking-[.12em]"></a>
+     </div>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-7">
+      <article>
+       <div class="image-wrap">
+        <img data-template-id="arco-image" loading="lazy" class="canva-image"><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Arco Ceramic Table Lamp"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Arco Ceramic Table Lamp" data-price="129">QUICK ADD</button>
+       </div>
+       <p data-template-id="arco-name" class="canva-text serif text-sm mt-3"></p>
+       <p data-template-id="arco-price" class="canva-text text-xs mt-1"></p>
+      </article>
+      <article>
+       <div class="image-wrap">
+        <img data-template-id="linea-image" loading="lazy" class="canva-image"><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Linea Textured Area Rug"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Linea Textured Area Rug" data-price="299">QUICK ADD</button>
+       </div>
+       <p data-template-id="linea-name" class="canva-text serif text-sm mt-3"></p>
+       <p data-template-id="linea-price" class="canva-text text-xs mt-1"></p>
+      </article>
+      <article>
+       <div class="image-wrap">
+        <img data-template-id="sol-image" loading="lazy" class="canva-image"><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Sol Ceramic Vase"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Sol Ceramic Vase" data-price="59">QUICK ADD</button>
+       </div>
+       <p data-template-id="sol-name" class="canva-text serif text-sm mt-3"></p>
+       <p data-template-id="sol-price" class="canva-text text-xs mt-1"></p>
+      </article>
+      <article>
+       <div class="image-wrap">
+        <img data-template-id="noma-image" loading="lazy" class="canva-image"><button type="button" class="heart icon-btn absolute top-3 right-3 h-9 w-9 flex items-center justify-center" aria-label="Wishlist Noma Sculptural Mirror"><i data-lucide="heart" class="w-4 h-4"></i></button><button type="button" class="quick-add absolute bottom-3 left-3 right-3 bg-[#fcfaf6] py-3 text-[10px] tracking-[.13em]" data-product="Noma Sculptural Mirror" data-price="249">QUICK ADD</button>
+       </div>
+       <p data-template-id="noma-name" class="canva-text serif text-sm mt-3"></p>
+       <p data-template-id="noma-price" class="canva-text text-xs mt-1"></p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="guidance" data-template-id="guidance-section" class="canva-section bg-[#f7f3ec]">
+    <div class="shell py-20 text-center max-w-4xl">
+     <p data-template-id="guidance-kicker" class="canva-text text-[10px] tracking-[.18em] text-[#6f725c] mb-5"></p>
+     <h2 data-template-id="guidance-title" class="canva-text serif text-4xl md:text-5xl leading-tight"></h2>
+     <p data-template-id="guidance-copy" class="canva-text max-w-2xl mx-auto mt-6 leading-7 text-[15px]"></p><a href="#guidance" data-template-id="guidance-cta" class="canva-link link-rule relative mt-8 inline-block text-[11px] tracking-[.14em]"></a>
+    </div>
+   </section>
+   <section data-template-id="newsletter-section" class="canva-section bg-[#6f725c] text-[#fcfaf6]">
+    <div class="shell py-16 grid md:grid-cols-2 gap-8 items-end">
+     <div>
+      <h2 data-template-id="newsletter-title" class="canva-text serif text-3xl md:text-4xl max-w-md"></h2>
+      <p data-template-id="newsletter-copy" class="canva-text mt-4 text-sm leading-6 max-w-md text-[#f0ece4]"></p>
+     </div>
+     <form id="newsletter-form" class="border-b border-[#d5d6c9] flex gap-3 pb-2">
+      <label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" data-template-id="newsletter-input" class="canva-input min-w-0 flex-1 bg-transparent outline-none placeholder:text-[#e4e2d8] text-sm"><button type="submit" data-template-id="newsletter-button" class="canva-button text-[11px] tracking-[.14em] whitespace-nowrap"></button>
+     </form>
+     <p id="newsletter-message" class="hidden md:col-span-2 text-sm text-[#fcfaf6]" aria-live="polite"></p>
+    </div>
+   </section>
+  </main>
+  <footer data-template-id="footer-section" class="canva-footer bg-[#292621] text-[#f5f0e7]">
+   <div class="shell py-14 footer-grid">
+    <div class="footer-brand">
+     <p data-template-id="footer-wordmark" class="canva-text serif text-xl tracking-[.16em]"></p>
+     <p data-template-id="footer-statement" class="canva-text mt-5 text-sm leading-6 max-w-[220px] text-[#d9d1c6]"></p>
+     <div class="flex gap-4 mt-7">
+      <a href="#" data-template-id="social-instagram" class="canva-link text-[10px] tracking-[.1em]"></a><a href="#" data-template-id="social-pinterest" class="canva-link text-[10px] tracking-[.1em]"></a><a href="#" data-template-id="social-facebook" class="canva-link text-[10px] tracking-[.1em]"></a><a href="#" data-template-id="social-tiktok" class="canva-link text-[10px] tracking-[.1em]"></a>
+     </div>
+    </div>
+    <div>
+     <h3 data-template-id="footer-shop-heading" class="canva-text text-[10px] tracking-[.15em] mb-5"></h3>
+     <div class="space-y-3 text-xs text-[#d9d1c6]">
+      <a href="#collection-grid">New Arrivals</a><a href="#collection-grid" class="block">Best Sellers</a><a href="#collection-grid" class="block">Furniture</a><a href="#complete-room" class="block">Decor</a><a href="#complete-room" class="block">Lighting</a><a href="#collection-grid" class="block">Collections</a>
+     </div>
+    </div>
+    <div>
+     <h3 data-template-id="footer-rooms-heading" class="canva-text text-[10px] tracking-[.15em] mb-5"></h3>
+     <div class="space-y-3 text-xs text-[#d9d1c6]">
+      <a href="#collection-grid">Living Room</a><a href="#collection-grid" class="block">Bedroom</a><a href="#collection-grid" class="block">Dining</a><a href="#collection-grid" class="block">Home Office</a><a href="#collection-grid" class="block">Outdoor</a>
+     </div>
+    </div>
+    <div>
+     <h3 data-template-id="footer-about-heading" class="canva-text text-[10px] tracking-[.15em] mb-5"></h3>
+     <div class="space-y-3 text-xs text-[#d9d1c6]">
+      <a href="#guidance">Our Story</a><a href="#guidance" class="block">Journal</a><a href="#guidance" class="block">Design Philosophy</a><a href="#guidance" class="block">Craftsmanship</a><a href="#guidance" class="block">Contact</a>
+     </div>
+    </div>
+    <div>
+     <h3 data-template-id="footer-help-heading" class="canva-text text-[10px] tracking-[.15em] mb-5"></h3>
+     <div class="space-y-3 text-xs text-[#d9d1c6]">
+      <a href="#footer">Shipping</a><a href="#footer" class="block">Returns</a><a href="#footer" class="block">FAQ</a><a href="#footer" class="block">Care Guide</a><a href="#footer" class="block">Track Order</a>
+     </div>
+    </div>
+   </div>
+   <div id="footer" class="shell border-t border-[#514b43] py-5 flex flex-wrap gap-4 justify-between text-[10px] tracking-[.08em] text-[#bdb5ab]">
+    <div class="flex gap-4">
+     <button type="button">INDIA / IN</button><button type="button">USD $</button><span>VISA · MC · AMEX · PAYPAL</span>
+    </div>
+    <div class="flex gap-4">
+     <a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Refund Policy</a>
+    </div>
+   </div>
+  </footer>
+  <div id="overlay" class="overlay fixed inset-0 bg-[#292621]/40 z-50"></div>
+  <aside id="cart-drawer" aria-label="Shopping cart" class="drawer fixed right-0 top-0 bottom-0 z-[60] w-full max-w-[410px] bg-[#fcfaf6] p-6 flex flex-col">
+   <div class="flex justify-between items-center border-b border-[#d9d1c6] pb-5">
+    <h2 data-template-id="cart-title" class="canva-text serif text-2xl"></h2><button type="button" class="panel-close icon-btn h-9 w-9" aria-label="Close cart"><i data-lucide="x" class="w-4 h-4"></i></button>
+   </div>
+   <div id="cart-items" class="flex-1 py-5 text-sm text-[#756f67]"></div>
+   <div class="border-t border-[#d9d1c6] pt-5">
+    <div class="flex justify-between serif mb-4">
+     <span data-template-id="subtotal-label" class="canva-text"></span><span id="subtotal">$0</span>
+    </div><button type="button" data-template-id="checkout-button" class="canva-button w-full bg-[#5d4939] text-white py-4 text-[11px] tracking-[.14em]"></button>
+   </div>
+  </aside>
+  <aside id="filter-drawer" aria-label="Filter products" class="drawer fixed right-0 top-0 bottom-0 z-[60] w-full max-w-[410px] bg-[#fcfaf6] p-6 overflow-y-auto">
+   <div class="flex justify-between items-center border-b border-[#d9d1c6] pb-5">
+    <h2 data-template-id="filter-title" class="canva-text serif text-2xl"></h2><button type="button" class="panel-close icon-btn h-9 w-9" aria-label="Close filters"><i data-lucide="x" class="w-4 h-4"></i></button>
+   </div>
+   <form id="filter-form" class="py-6 space-y-7 text-sm">
+    <fieldset>
+     <legend data-template-id="filter-category-label" class="canva-text text-[10px] tracking-[.14em] mb-3"></legend><select id="category-filter" class="w-full bg-[#f3eee6] border border-[#d9d1c6] p-3"><option value="">All furniture</option><option>Sofas</option><option>Lounge Chairs</option><option>Coffee Tables</option><option>Dining Tables</option><option>Side Tables</option><option>Storage</option></select>
+    </fieldset>
+    <fieldset>
+     <legend data-template-id="filter-price-label" class="canva-text text-[10px] tracking-[.14em] mb-3"></legend><select id="price-filter" class="w-full bg-[#f3eee6] border border-[#d9d1c6] p-3"><option value="">Any price</option><option value="500">Under $500</option><option value="1000">Under $1,000</option><option value="2000">Under $2,000</option></select>
+    </fieldset>
+    <fieldset>
+     <legend data-template-id="filter-colour-label" class="canva-text text-[10px] tracking-[.14em] mb-3"></legend>
+     <div class="flex gap-2">
+      <button type="button" class="h-7 w-7 rounded-full bg-[#e4d7c6] border border-[#bdb1a0]" aria-label="Natural colour"></button><button type="button" class="h-7 w-7 rounded-full bg-[#7c6250]" aria-label="Walnut colour"></button><button type="button" class="h-7 w-7 rounded-full bg-[#6f725c]" aria-label="Olive colour"></button>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend data-template-id="filter-material-label" class="canva-text text-[10px] tracking-[.14em] mb-3"></legend>
+     <div class="space-y-2">
+      <label class="block"><input type="checkbox"> Oak</label><label class="block"><input type="checkbox"> Bouclé</label><label class="block"><input type="checkbox"> Linen</label><label class="block"><input type="checkbox"> Travertine</label>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend data-template-id="filter-availability-label" class="canva-text text-[10px] tracking-[.14em] mb-3"></legend><label><input id="in-stock-filter" type="checkbox"> In stock</label>
+    </fieldset><button type="submit" data-template-id="apply-filter-button" class="canva-button w-full bg-[#5d4939] text-white py-4 text-[11px] tracking-[.14em]"></button>
+   </form>
+  </aside>
+  <div id="search-modal" class="modal fixed inset-0 z-[70] bg-[#fcfaf6] p-6 md:p-16" role="dialog" aria-modal="true" aria-label="Search">
+   <div class="max-w-3xl mx-auto">
+    <div class="flex justify-between mb-12">
+     <p data-template-id="search-title" class="canva-text serif text-3xl"></p><button type="button" class="panel-close icon-btn h-9 w-9" aria-label="Close search"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div><label for="search-input" data-template-id="search-label" class="canva-text text-[10px] tracking-[.14em]"></label>
+    <div class="border-b border-[#292621] flex mt-3">
+     <input id="search-input" type="search" class="flex-1 bg-transparent py-4 outline-none text-lg" placeholder="Search furniture"><i data-lucide="search" class="mt-4"></i>
+    </div>
+    <p data-template-id="search-suggestions" class="canva-text mt-8 text-[11px] tracking-[.11em] text-[#756f67]"></p>
+   </div>
+  </div>
+  <div id="sort-modal" class="modal fixed inset-0 z-[70] bg-[#292621]/40 flex items-end md:items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Sort products">
+   <div class="bg-[#fcfaf6] w-full max-w-md p-6">
+    <div class="flex justify-between border-b border-[#d9d1c6] pb-4">
+     <h2 data-template-id="sort-title" class="canva-text serif text-2xl"></h2><button type="button" class="panel-close icon-btn h-9 w-9"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+    <div id="sort-options" class="py-3">
+     <button data-sort="featured" class="sort-option w-full text-left p-3">Featured</button><button data-sort="price-low" class="sort-option w-full text-left p-3">Price: low to high</button><button data-sort="price-high" class="sort-option w-full text-left p-3">Price: high to low</button><button data-sort="newest" class="sort-option w-full text-left p-3">Newest</button>
+    </div>
+   </div>
+  </div>
+  <div id="preview-modal" class="modal fixed inset-0 z-[70] bg-[#292621]/45 flex items-end md:items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Product preview">
+   <div class="bg-[#fcfaf6] w-full max-w-3xl grid md:grid-cols-2 relative">
+    <button type="button" class="panel-close icon-btn absolute right-3 top-3 z-10 h-9 w-9 bg-[#fcfaf6]" aria-label="Close preview"><i data-lucide="x" class="w-4 h-4"></i></button>
+    <div id="preview-image" class="bg-[#e9dfd0] min-h-[280px]"></div>
+    <div class="p-8 flex flex-col justify-center">
+     <p id="preview-category" class="text-[10px] tracking-[.14em] text-[#756f67]"></p>
+     <h2 id="preview-name" class="serif text-3xl mt-3"></h2>
+     <p id="preview-price" class="mt-4"></p>
+     <p data-template-id="preview-copy" class="canva-text text-sm leading-6 text-[#756f67] mt-6"></p><button id="preview-add" type="button" data-template-id="preview-add-button" class="canva-button bg-[#5d4939] text-white py-4 text-[11px] tracking-[.14em] mt-8"></button>
+    </div>
+   </div>
+  </div>
+  <div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 z-[80] bg-[#292621] text-white px-5 py-4 text-[11px] tracking-[.1em]" role="status" aria-live="polite">
+   ADDED TO YOUR CART
+  </div>
+  <script>
+    const overlay=document.getElementById('overlay'), drawers=[document.getElementById('cart-drawer'),document.getElementById('filter-drawer')], modals=[document.getElementById('search-modal'),document.getElementById('sort-modal'),document.getElementById('preview-modal')];
+    const products=[...document.querySelectorAll('.product-card')], cart=[], cartCount=document.getElementById('cart-count'), subtotal=document.getElementById('subtotal');
+    function closePanels(){overlay.classList.remove('open');drawers.forEach(d=>d.classList.remove('open'));modals.forEach(m=>m.classList.remove('open'))}
+    function openDrawer(id){closePanels();overlay.classList.add('open');document.getElementById(id).classList.add('open')}
+    document.getElementById('cart-open').onclick=()=>openDrawer('cart-drawer');document.getElementById('filter-open').onclick=()=>openDrawer('filter-drawer');
+    document.getElementById('search-open').onclick=()=>{closePanels();document.getElementById('search-modal').classList.add('open');setTimeout(()=>document.getElementById('search-input').focus(),100)};
+    document.getElementById('sort-open').onclick=()=>{closePanels();document.getElementById('sort-modal').classList.add('open')};
+    document.querySelectorAll('.panel-close').forEach(b=>b.onclick=closePanels);overlay.onclick=closePanels;
+    document.getElementById('menu-open').onclick=()=>openDrawer('filter-drawer');
+    window.addEventListener('keydown',e=>{if(e.key==='Escape')closePanels()});window.addEventListener('scroll',()=>document.querySelector('.site-header').classList.toggle('scrolled',scrollY>12));
+    function addCart(name,price){cart.push({name,price:Number(price)});cartCount.textContent=cart.length;subtotal.textContent='$'+cart.reduce((s,i)=>s+i.price,0).toLocaleString();document.getElementById('cart-items').innerHTML=cart.map((i,n)=>`<div class="flex justify-between py-3 border-b border-[#e3ddd4]"><span>${i.name}<br><small>Quantity 1</small></span><b>$${i.price.toLocaleString()}</b></div>`).join('');const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}
+    document.querySelectorAll('.quick-add').forEach(b=>b.onclick=e=>{e.stopPropagation();addCart(b.dataset.product,b.dataset.price)});
+    let wishlist=0;document.querySelectorAll('.heart').forEach(b=>b.onclick=()=>{const active=b.classList.toggle('active');wishlist+=active?1:-1;document.getElementById('wishlist-count').textContent=wishlist});
+    document.querySelectorAll('.grid-choice').forEach(b=>b.onclick=()=>{const grids=document.querySelectorAll('.product-grid');grids.forEach(g=>{g.classList.remove('grid-2','grid-3');if(b.dataset.grid)g.classList.add(b.dataset.grid)});document.querySelectorAll('.grid-choice').forEach(x=>x.classList.remove('bg-[#e9dfd0]'));b.classList.add('bg-[#e9dfd0]')});
+    function applyFilters(){const category=document.getElementById('category-filter').value, max=Number(document.getElementById('price-filter').value||999999);let count=0;products.forEach(p=>{const show=(!category||p.dataset.category===category)&&Number(p.dataset.price)<=max;p.classList.toggle('hidden-product',!show);if(show)count++});document.getElementById('result-count').textContent=count+' PRODUCTS';closePanels()}
+    document.getElementById('filter-form').onsubmit=e=>{e.preventDefault();applyFilters()};
+    document.getElementById('search-input').oninput=e=>{const q=e.target.value.toLowerCase();products.forEach(p=>p.classList.toggle('hidden-product',q&&!p.dataset.name.includes(q)&&!p.dataset.category.toLowerCase().includes(q)));document.getElementById('result-count').textContent=[...products].filter(p=>!p.classList.contains('hidden-product')).length+' PRODUCTS'};
+    document.querySelectorAll('.sort-option').forEach(b=>b.onclick=()=>{const type=b.dataset.sort, all=[...products];all.sort((a,c)=>type==='price-low'?a.dataset.price-c.dataset.price:type==='price-high'?c.dataset.price-a.dataset.price:type==='newest'?c.dataset.order-a.dataset.order:a.dataset.order-c.dataset.order);const first=document.getElementById('products'), second=document.getElementById('products-more');all.forEach((p,i)=>(i<4?first:second).appendChild(p));closePanels()});
+    document.querySelectorAll('.preview-open').forEach(b=>b.onclick=()=>{const card=b.closest('.product-card'), img=card.querySelector('img'), name=card.dataset.name, price=card.dataset.price;document.getElementById('preview-name').textContent=name.replace(/\b\w/g,x=>x.toUpperCase());document.getElementById('preview-category').textContent=card.dataset.category;document.getElementById('preview-price').textContent='$'+Number(price).toLocaleString();document.getElementById('preview-image').innerHTML=`<img src="${img.src}" alt="" class="w-full h-full object-cover">`;document.getElementById('preview-add').onclick=()=>{addCart(name.replace(/\b\w/g,x=>x.toUpperCase()),price);closePanels()};closePanels();document.getElementById('preview-modal').classList.add('open')});
+    document.getElementById('newsletter-form').onsubmit=e=>{e.preventDefault();const input=document.getElementById('newsletter-email'),msg=document.getElementById('newsletter-message');if(input.validity.valid&&input.value){msg.textContent='Thank you — you are on the HAVEN & CO. list.';msg.classList.remove('hidden');input.value=''}else{input.focus();msg.textContent='Please enter a valid email address.';msg.classList.remove('hidden')}};
+    lucide.createIcons();
+  </script>
+ </body>
+</html>

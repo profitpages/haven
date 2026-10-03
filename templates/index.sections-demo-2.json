@@ -1,0 +1,642 @@
+{
+  "sections": {
+    "hero_hero": {
+      "type": "hero",
+      "settings": {}
+    },
+    "hero_image_banner": {
+      "type": "hero",
+      "settings": {
+        "height": "md",
+        "content_x": "left",
+        "content_y": "center",
+        "overlay": 45,
+        "placeholder_art": "chair",
+        "title_as_h1": false,
+        "kicker": "A considered edit",
+        "heading": "The natural collection",
+        "text": "<p>Warm woods, organic textures, and timeless forms inspired by nature.</p>",
+        "button_label": "Explore the collection",
+        "button_style": "link",
+        "button2_label": ""
+      }
+    },
+    "hero_image_banner_centered": {
+      "type": "hero",
+      "settings": {
+        "height": "md",
+        "content_x": "center",
+        "content_y": "center",
+        "overlay": 55,
+        "placeholder_art": "sofa",
+        "title_as_h1": false,
+        "kicker": "A considered edit",
+        "heading": "Small details. Big difference.",
+        "text": "<p>Discover the finishing touches that transform a room.</p>",
+        "button_label": "Shop home accessories",
+        "button_style": "light",
+        "button2_label": ""
+      }
+    },
+    "icon_columns_icon_columns": {
+      "type": "icon-columns",
+      "settings": {},
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Soft Bouclé Fabric",
+            "text": "Comfortable, tactile texture."
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "icon": "leaf",
+            "title": "Solid Wood Frame",
+            "text": "Built for everyday durability."
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "icon": "gift",
+            "title": "Delivered with care",
+            "text": "Designed for everyday living."
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ]
+    },
+    "image_with_text_image_with_text": {
+      "type": "image-with-text",
+      "settings": {}
+    },
+    "image_with_text_image_with_text_dark_blo": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "inset",
+        "color_scheme": "scheme-7",
+        "kicker": "Living, considered",
+        "kicker_plain": false,
+        "heading": "The pieces that anchor a room",
+        "text": "<p>Begin with the silhouettes that make everything else feel possible.</p>",
+        "button_label": "Explore living room",
+        "placeholder_art": "sofa"
+      }
+    },
+    "image_with_text_image_with_text_split": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "split",
+        "image_ratio": "landscape",
+        "kicker": "Our approach",
+        "heading": "A more considered way to furnish",
+        "text": "<p>Start with one piece you love, then let the room grow around it.</p>",
+        "button_label": "Explore the collection",
+        "placeholder_art": "chair"
+      }
+    },
+    "ingredients_material_tabs": {
+      "type": "ingredients",
+      "settings": {},
+      "blocks": {
+        "ingredient_1": {
+          "type": "ingredient",
+          "settings": {}
+        },
+        "ingredient_2": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Bouclé",
+            "benefit": "Warm grain",
+            "text": "<p>A soft, looped wool-blend fabric that adds texture and warmth.</p>"
+          }
+        },
+        "ingredient_3": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Travertine",
+            "benefit": "Natural stone",
+            "text": "<p>Natural stone with a gently pitted surface — no two pieces are alike.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3"
+      ]
+    },
+    "ingredients_material_tabs_panel": {
+      "type": "ingredients",
+      "settings": {
+        "layout": "panel",
+        "kicker": "The materials",
+        "heading": "Made to be felt.",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "ingredient_1": {
+          "type": "ingredient",
+          "settings": {
+            "text": "<p>Kiln-dried solid oak, joined by hand and finished with natural oil.</p>"
+          }
+        },
+        "ingredient_2": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Bouclé",
+            "benefit": "Warm grain",
+            "text": "<p>A soft, looped wool-blend fabric that adds texture and warmth.</p>"
+          }
+        },
+        "ingredient_3": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Travertine",
+            "benefit": "Natural stone",
+            "text": "<p>Natural stone with a gently pitted surface — no two pieces are alike.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3"
+      ]
+    },
+    "logo_list_press_logos": {
+      "type": "logo-list",
+      "settings": {},
+      "blocks": {
+        "logo_1": {
+          "type": "logo",
+          "settings": {
+            "name": "Living Journal",
+            "quote": "The armchair we keep coming back to."
+          }
+        },
+        "logo_2": {
+          "type": "logo",
+          "settings": {
+            "name": "Home Weekly",
+            "quote": "Quietly brilliant."
+          }
+        },
+        "logo_3": {
+          "type": "logo",
+          "settings": {
+            "name": "The Edit",
+            "quote": "Quietly beautiful."
+          }
+        },
+        "logo_4": {
+          "type": "logo",
+          "settings": {
+            "name": "Design Daily",
+            "quote": "A modern classic."
+          }
+        }
+      },
+      "block_order": [
+        "logo_1",
+        "logo_2",
+        "logo_3",
+        "logo_4"
+      ]
+    },
+    "marquee_scrolling_text": {
+      "type": "marquee",
+      "settings": {},
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "text": "Easy care"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "text": "Easy care"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "text": "Free fabric samples"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "text": "Free shipping over $100"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "text": "Gift-ready packaging"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5"
+      ]
+    },
+    "material_guide_material_guide": {
+      "type": "material-guide",
+      "settings": {},
+      "blocks": {
+        "metal_1": {
+          "type": "metal",
+          "settings": {}
+        },
+        "metal_2": {
+          "type": "metal",
+          "settings": {
+            "color": "#cfc3ae",
+            "title": "Linen",
+            "text": "Crisp, breathable and relaxed as it wears in.",
+            "facts": "Stonewashed linen blend\nRemovable, washable covers\nBest for bedrooms",
+            "link_label": "Shop linen"
+          }
+        },
+        "metal_3": {
+          "type": "metal",
+          "settings": {
+            "color": "#6f725c",
+            "title": "Velvet",
+            "text": "Plush and rich, with a soft sheen in low light.",
+            "facts": "Performance velvet\nSpill resistant\nBest for evening rooms",
+            "link_label": "Shop velvet"
+          }
+        }
+      },
+      "block_order": [
+        "metal_1",
+        "metal_2",
+        "metal_3"
+      ]
+    },
+    "multicolumn_multicolumn": {
+      "type": "multicolumn",
+      "settings": {},
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {}
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "title": "Evening",
+            "text": "<p>Low-lit warmth for the evening.</p>",
+            "link_label": "Shop evening"
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "title": "Living room",
+            "text": "<p>Delicate hoops and studs for every day.</p>",
+            "link_label": "Shop everyday"
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ]
+    },
+    "multicolumn_multicolumn_icons": {
+      "type": "multicolumn",
+      "settings": {
+        "style": "icon",
+        "kicker": "The Haven promise",
+        "heading": "Small details, carefully kept.",
+        "columns": 4,
+        "text_align": "center",
+        "heading_align": "center",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "icon": "truck",
+            "title": "Complimentary shipping",
+            "text": "<p>On every order over $100.</p>",
+            "link_label": ""
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "icon": "gift",
+            "title": "Free fabric samples",
+            "text": "<p>On every upholstered piece.</p>",
+            "link_label": ""
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "icon": "recycle",
+            "title": "Responsibly sourced wood",
+            "text": "<p>Made to be kept.</p>",
+            "link_label": ""
+          }
+        },
+        "column_4": {
+          "type": "column",
+          "settings": {
+            "icon": "rabbit",
+            "title": "Easy care",
+            "text": "<p>Always, everywhere.</p>",
+            "link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3",
+        "column_4"
+      ]
+    },
+    "multicolumn_multicolumn_numbered": {
+      "type": "multicolumn",
+      "settings": {
+        "style": "numbered",
+        "kicker": "How it works",
+        "heading": "Your room, in three steps.",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "title": "Choose your piece",
+            "text": "<p>Browse or book a styling appointment.</p>",
+            "link_label": ""
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "title": "Personalise it",
+            "text": "<p>Gift-wrapped and delivered in two to five days.</p>",
+            "link_label": ""
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "title": "Wear it every day",
+            "text": "<p>Free resizing within 30 days.</p>",
+            "link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ]
+    },
+    "multirow_multirow": {
+      "type": "multirow",
+      "settings": {},
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "caption": "Light on the planet, made to last.",
+            "button_label": "Discover the collection"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "frame": "arch",
+            "kicker": "Craft",
+            "heading": "Finished by hand.",
+            "text": "<p>Each piece is built, upholstered and finished by hand, then checked twice before it leaves the workshop.</p>",
+            "show_dot": true,
+            "button_label": "Explore the craft"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "frame": "offset",
+            "kicker": "Packaging",
+            "heading": "Packaging, rethought.",
+            "text": "<p>Plastic-free, recyclable packaging — and we take it away on white-glove deliveries.</p>",
+            "button_label": "Our commitments"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3"
+      ]
+    },
+    "newsletter_newsletter": {
+      "type": "newsletter",
+      "settings": {}
+    },
+    "newsletter_newsletter_olive_band": {
+      "type": "newsletter",
+      "settings": {
+        "color_scheme": "scheme-8",
+        "layout": "split",
+        "field_style": "line"
+      }
+    },
+    "product_dimensions_details_dimensions": {
+      "type": "product-dimensions",
+      "settings": {}
+    },
+    "promise_band_promise_band": {
+      "type": "promise-band",
+      "settings": {},
+      "blocks": {
+        "promise_1": {
+          "type": "promise",
+          "settings": {}
+        },
+        "promise_2": {
+          "type": "promise",
+          "settings": {
+            "icon": "ring",
+            "title": "Free fabric samples",
+            "text": "Order up to five free samples before you decide."
+          }
+        },
+        "promise_3": {
+          "type": "promise",
+          "settings": {
+            "icon": "sparkle",
+            "title": "30-day returns",
+            "text": "Return unused items within 30 days, no questions asked."
+          }
+        }
+      },
+      "block_order": [
+        "promise_1",
+        "promise_2",
+        "promise_3"
+      ]
+    },
+    "promo_banner_promotional_cards": {
+      "type": "promo-banner",
+      "settings": {},
+      "blocks": {
+        "promo_1": {
+          "type": "promo",
+          "settings": {}
+        },
+        "promo_2": {
+          "type": "promo",
+          "settings": {
+            "kicker": "After dark",
+            "heading": "Small details. Big difference.",
+            "link_label": "Shop evening",
+            "color_scheme": "scheme-3"
+          }
+        }
+      },
+      "block_order": [
+        "promo_1",
+        "promo_2"
+      ]
+    },
+    "promo_banner_editorial_banner": {
+      "type": "promo-banner",
+      "settings": {
+        "kicker": "",
+        "heading": ""
+      },
+      "blocks": {
+        "promo_1": {
+          "type": "promo",
+          "settings": {
+            "kicker": "Our material philosophy",
+            "heading": "Natural, considered materials.",
+            "text": "<p>Every piece begins with responsibly sourced wood, natural fibres and a focus on lasting comfort.</p>",
+            "link_label": "Meet the materials",
+            "color_scheme": "scheme-8"
+          }
+        }
+      },
+      "block_order": [
+        "promo_1"
+      ]
+    },
+    "recently_viewed_recently_viewed": {
+      "type": "recently-viewed",
+      "settings": {}
+    },
+    "rich_text_rich_text": {
+      "type": "rich-text",
+      "settings": {},
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {}
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {}
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {}
+        },
+        "signature_4": {
+          "type": "signature",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3",
+        "signature_4"
+      ]
+    },
+    "ritual_steps_care_guide": {
+      "type": "ritual-steps",
+      "settings": {},
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Wear",
+            "text": "Dust weekly with a soft dry cloth."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Polish",
+            "text": "Blot spills straight away with a clean, damp cloth."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Store",
+            "text": "Keep wood and fabrics out of direct sunlight."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    }
+  },
+  "order": [
+    "hero_hero",
+    "hero_image_banner",
+    "hero_image_banner_centered",
+    "icon_columns_icon_columns",
+    "image_with_text_image_with_text",
+    "image_with_text_image_with_text_dark_blo",
+    "image_with_text_image_with_text_split",
+    "ingredients_material_tabs",
+    "ingredients_material_tabs_panel",
+    "logo_list_press_logos",
+    "marquee_scrolling_text",
+    "material_guide_material_guide",
+    "multicolumn_multicolumn",
+    "multicolumn_multicolumn_icons",
+    "multicolumn_multicolumn_numbered",
+    "multirow_multirow",
+    "newsletter_newsletter",
+    "newsletter_newsletter_olive_band",
+    "product_dimensions_details_dimensions",
+    "promise_band_promise_band",
+    "promo_banner_promotional_cards",
+    "promo_banner_editorial_banner",
+    "recently_viewed_recently_viewed",
+    "rich_text_rich_text",
+    "ritual_steps_care_guide"
+  ]
+}
