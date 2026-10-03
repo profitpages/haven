@@ -67,6 +67,18 @@
         "payment_11": {
           "type": "payment",
           "settings": {}
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "Buy more, save more"
+          }
+        },
+        "bundle": {
+          "type": "bundle",
+          "settings": {
+            "heading": "Pairs well with"
+          }
         }
       },
       "block_order": [
@@ -77,7 +89,9 @@
         "description_5",
         "variant_picker_6",
         "dimensions_7",
+        "quantity_breaks",
         "buy_buttons_8",
+        "bundle",
         "sample_9",
         "delivery_10",
         "payment_11"

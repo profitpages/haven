@@ -312,6 +312,16 @@
                 </dialog>
               {%- endif -%}
 
+            {%- when 'quantity_breaks' -%}
+              <div class="pdp__qb" {{ block.shopify_attributes }}>
+                {%- render 'pp-quantity-breaks', product: product, variant: current_variant, form_id: form_id, heading: block.settings.heading, uid: section.id -%}
+              </div>
+
+            {%- when 'bundle' -%}
+              <div class="pdp__bundle" {{ block.shopify_attributes }}>
+                {%- render 'pp-bundle', product: product, variant: current_variant, heading: block.settings.heading -%}
+              </div>
+
             {%- when 'buy_buttons' -%}
               <div class="pdp__buy" {{ block.shopify_attributes }}>
                 {%- assign qty_note = block.settings.qty_note -%}
@@ -663,6 +673,40 @@
           "id": "size_guide_text",
           "label": "Guide content",
           "default": "<p>Measure the inside diameter of a ring that fits comfortably, then compare it below. Between sizes? We recommend choosing the larger size.</p><p>US 5 — 15.7 mm · US 6 — 16.5 mm · US 7 — 17.3 mm · US 8 — 18.2 mm · US 9 — 19.0 mm</p>"
+        }
+      ]
+    },
+    {
+      "type": "quantity_breaks",
+      "name": "Quantity breaks",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Buy more, save more"
+        },
+        {
+          "type": "paragraph",
+          "content": "Shows the tiers you set up in Profit Pages → Bundle Offers → Quantity breaks. Hidden on products without a rule."
+        }
+      ]
+    },
+    {
+      "type": "bundle",
+      "name": "Bought together",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Pairs well with"
+        },
+        {
+          "type": "paragraph",
+          "content": "Shows the bundle you set up in Profit Pages → Bundle Offers → Bought together. Hidden on products without one."
         }
       ]
     },
