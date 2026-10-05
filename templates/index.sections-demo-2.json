@@ -153,75 +153,6 @@
         "placeholder_art": "sofa"
       }
     },
-    "ingredients_material_tabs": {
-      "type": "ingredients",
-      "settings": {},
-      "blocks": {
-        "ingredient_1": {
-          "type": "ingredient",
-          "settings": {}
-        },
-        "ingredient_2": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Bouclé",
-            "benefit": "Warm grain",
-            "text": "<p>A soft, looped wool-blend fabric that adds texture and warmth.</p>"
-          }
-        },
-        "ingredient_3": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Travertine",
-            "benefit": "Natural stone",
-            "text": "<p>Natural stone with a gently pitted surface — no two pieces are alike.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "ingredient_1",
-        "ingredient_2",
-        "ingredient_3"
-      ]
-    },
-    "ingredients_material_tabs_panel": {
-      "type": "ingredients",
-      "settings": {
-        "layout": "panel",
-        "kicker": "The materials",
-        "heading": "Made to be felt.",
-        "color_scheme": "scheme-1"
-      },
-      "blocks": {
-        "ingredient_1": {
-          "type": "ingredient",
-          "settings": {
-            "text": "<p>Kiln-dried solid oak, joined by hand and finished with natural oil.</p>"
-          }
-        },
-        "ingredient_2": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Bouclé",
-            "benefit": "Warm grain",
-            "text": "<p>A soft, looped wool-blend fabric that adds texture and warmth.</p>"
-          }
-        },
-        "ingredient_3": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Travertine",
-            "benefit": "Natural stone",
-            "text": "<p>Natural stone with a gently pitted surface — no two pieces are alike.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "ingredient_1",
-        "ingredient_2",
-        "ingredient_3"
-      ]
-    },
     "logo_list_press_logos": {
       "type": "logo-list",
       "settings": {},
@@ -602,8 +533,6 @@
     "image_with_text_image_with_text_dark_blo",
     "image_with_text_image_with_text_split",
     "image_with_text_image_with_text_floating",
-    "ingredients_material_tabs",
-    "ingredients_material_tabs_panel",
     "logo_list_press_logos",
     "marquee_scrolling_text",
     "material_guide_material_guide",
