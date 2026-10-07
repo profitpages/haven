@@ -1,0 +1,3 @@
+
+/* Testimonials: one column on phones (must follow the base .quotes rule above) */
+@media (max-width: 749px) { .quotes { grid-template-columns: minmax(0, 1fr); } }
