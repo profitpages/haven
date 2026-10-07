@@ -187,3 +187,6 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
   .buy__note { max-width: 150px; }
   .sticky-buy { bottom: 0; width: 100%; border-width: 1px 0 0; }
 }
+
+/* sticky bar: desktop off (must come after the base rule) */
+@media (min-width: 990px) { .sticky-buy { display: none; } }
