@@ -39,38 +39,119 @@
 
 {% schema %}
 {
-  "name": "Room gallery",
+  "name": "t:sections.room-gallery.name",
   "class": "section-room-gallery",
   "max_blocks": 10,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Room inspiration" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Rooms we love" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Styled spaces to borrow ideas from — every piece is shoppable.</p>" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.room-gallery.settings.kicker.label",
+      "default": "Room inspiration"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.room-gallery.settings.heading.label",
+      "default": "Rooms we love"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.room-gallery.settings.text.label",
+      "default": "<p>Styled spaces to borrow ideas from — every piece is shoppable.</p>"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.room-gallery.settings.color_scheme.label",
+      "default": "scheme-3"
+    }
   ],
   "blocks": [
     {
-      "type": "room", "name": "Room",
+      "type": "room",
+      "name": "t:sections.room-gallery.blocks.room.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Room image" },
-        { "type": "text", "id": "label", "label": "Label", "default": "Living room" },
-        { "type": "text", "id": "title", "label": "Title", "default": "A calm, layered lounge" },
-        { "type": "text", "id": "text", "label": "Text", "default": "Bouclé, oak and low-lit warmth." },
-        { "type": "product_list", "id": "products", "label": "Products in this room", "limit": 3 },
-        { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop this room" },
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.room-gallery.blocks.room.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.room-gallery.blocks.room.settings.label.label",
+          "default": "Living room"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.room-gallery.blocks.room.settings.title.label",
+          "default": "A calm, layered lounge"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.room-gallery.blocks.room.settings.text.label",
+          "default": "Bouclé, oak and low-lit warmth."
+        },
+        {
+          "type": "product_list",
+          "id": "products",
+          "label": "t:sections.room-gallery.blocks.room.settings.products.label",
+          "limit": 3
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "t:sections.room-gallery.blocks.room.settings.link_label.label",
+          "default": "Shop this room"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.room-gallery.blocks.room.settings.collection.label"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.room-gallery.blocks.room.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Room gallery",
+      "name": "t:sections.room-gallery.presets.presets__1.name",
       "blocks": [
-        { "type": "room" },
-        { "type": "room", "settings": { "label": "Bedroom", "title": "Soft, slow mornings", "text": "Linen layers and warm wood." } },
-        { "type": "room", "settings": { "label": "Dining", "title": "Made for long dinners", "text": "Oak, travertine and pendant light." } },
-        { "type": "room", "settings": { "label": "Home office", "title": "Focus, beautifully", "text": "A desk that disappears into the room." } }
+        {
+          "type": "room"
+        },
+        {
+          "type": "room",
+          "settings": {
+            "label": "Bedroom",
+            "title": "Soft, slow mornings",
+            "text": "Linen layers and warm wood."
+          }
+        },
+        {
+          "type": "room",
+          "settings": {
+            "label": "Dining",
+            "title": "Made for long dinners",
+            "text": "Oak, travertine and pendant light."
+          }
+        },
+        {
+          "type": "room",
+          "settings": {
+            "label": "Home office",
+            "title": "Focus, beautifully",
+            "text": "A desk that disappears into the room."
+          }
+        }
       ]
     }
   ]

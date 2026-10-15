@@ -54,88 +54,343 @@
 
 {% schema %}
 {
-  "name": "Multicolumn",
+  "name": "t:sections.multicolumn.name",
   "class": "section-multicolumn",
   "max_blocks": 8,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Pieces for every room" },
-    { "type": "richtext", "id": "text", "label": "Text" },
     {
-      "type": "select", "id": "heading_align", "label": "Heading alignment",
-      "options": [{ "value": "center", "label": "Center" }, { "value": "left", "label": "Left" }],
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.multicolumn.settings.kicker.label"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.multicolumn.settings.heading.label",
+      "default": "Pieces for every room"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.multicolumn.settings.text.label"
+    },
+    {
+      "type": "select",
+      "id": "heading_align",
+      "label": "t:sections.multicolumn.settings.heading_align.label",
+      "options": [
+        {
+          "value": "center",
+          "label": "t:sections.multicolumn.settings.heading_align.options__1.label"
+        },
+        {
+          "value": "left",
+          "label": "t:sections.multicolumn.settings.heading_align.options__2.label"
+        }
+      ],
       "default": "center"
     },
-    { "type": "text", "id": "link_label", "label": "Heading link label" },
-    { "type": "url", "id": "link", "label": "Heading link" },
     {
-      "type": "select", "id": "style", "label": "Column style",
-      "options": [{ "value": "image", "label": "Image cards" }, { "value": "icon", "label": "Line icons" }, { "value": "numbered", "label": "Numbered steps" }, { "value": "text", "label": "Text only" }],
+      "type": "text",
+      "id": "link_label",
+      "label": "t:sections.multicolumn.settings.link_label.label"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "t:sections.multicolumn.settings.link.label"
+    },
+    {
+      "type": "select",
+      "id": "style",
+      "label": "t:sections.multicolumn.settings.style.label",
+      "options": [
+        {
+          "value": "image",
+          "label": "t:sections.multicolumn.settings.style.options__1.label"
+        },
+        {
+          "value": "icon",
+          "label": "t:sections.multicolumn.settings.style.options__2.label"
+        },
+        {
+          "value": "numbered",
+          "label": "t:sections.multicolumn.settings.style.options__3.label"
+        },
+        {
+          "value": "text",
+          "label": "t:sections.multicolumn.settings.style.options__4.label"
+        }
+      ],
       "default": "image"
     },
     {
-      "type": "select", "id": "image_ratio", "label": "Image shape",
-      "options": [{ "value": "portrait", "label": "Portrait 4:5" }, { "value": "landscape", "label": "Landscape 4:3" }, { "value": "square", "label": "Square" }],
+      "type": "select",
+      "id": "image_ratio",
+      "label": "t:sections.multicolumn.settings.image_ratio.label",
+      "options": [
+        {
+          "value": "portrait",
+          "label": "t:sections.multicolumn.settings.image_ratio.options__1.label"
+        },
+        {
+          "value": "landscape",
+          "label": "t:sections.multicolumn.settings.image_ratio.options__2.label"
+        },
+        {
+          "value": "square",
+          "label": "t:sections.multicolumn.settings.image_ratio.options__3.label"
+        }
+      ],
       "default": "portrait"
     },
-    { "type": "range", "id": "columns", "label": "Columns (desktop)", "min": 2, "max": 5, "step": 1, "default": 3 },
     {
-      "type": "select", "id": "align", "label": "Text alignment",
-      "options": [{ "value": "left", "label": "Left" }, { "value": "center", "label": "Center" }],
+      "type": "range",
+      "id": "columns",
+      "label": "t:sections.multicolumn.settings.columns.label",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "select",
+      "id": "align",
+      "label": "t:sections.multicolumn.settings.align.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.multicolumn.settings.align.options__1.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.multicolumn.settings.align.options__2.label"
+        }
+      ],
       "default": "left"
     },
-    { "type": "checkbox", "id": "mobile_swipe", "label": "Swipe on mobile", "default": true },
-    { "type": "text", "id": "button_label", "label": "Button under the columns" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "checkbox",
+      "id": "mobile_swipe",
+      "label": "t:sections.multicolumn.settings.mobile_swipe.label",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.multicolumn.settings.button_label.label"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.multicolumn.settings.button_link.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.multicolumn.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "column", "name": "Column",
+      "type": "column",
+      "name": "t:sections.multicolumn.blocks.column.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Image", "info": "Image cards, or a custom icon for the icon style." },
         {
-          "type": "select", "id": "icon", "label": "Icon (line icon style)",
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.multicolumn.blocks.column.settings.image.label",
+          "info": "t:sections.multicolumn.blocks.column.settings.image.info"
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "t:sections.multicolumn.blocks.column.settings.icon.label",
           "options": [
-            { "value": "truck", "label": "Delivery" }, { "value": "return", "label": "Returns" }, { "value": "shield-check", "label": "Secure" }, { "value": "armchair", "label": "Armchair" },
-            { "value": "tree", "label": "Wood" }, { "value": "swatch", "label": "Fabric swatch" }, { "value": "ruler", "label": "Measure" }, { "value": "hammer", "label": "Craft" },
-            { "value": "leaf", "label": "Sustainable" }, { "value": "handshake", "label": "Care" }, { "value": "lamp", "label": "Lighting" }, { "value": "gift", "label": "Gift" }
+            {
+              "value": "truck",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__1.label"
+            },
+            {
+              "value": "return",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__2.label"
+            },
+            {
+              "value": "shield-check",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__3.label"
+            },
+            {
+              "value": "armchair",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__4.label"
+            },
+            {
+              "value": "tree",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__5.label"
+            },
+            {
+              "value": "swatch",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__6.label"
+            },
+            {
+              "value": "ruler",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__7.label"
+            },
+            {
+              "value": "hammer",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__8.label"
+            },
+            {
+              "value": "leaf",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__9.label"
+            },
+            {
+              "value": "handshake",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__10.label"
+            },
+            {
+              "value": "lamp",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__11.label"
+            },
+            {
+              "value": "gift",
+              "label": "t:sections.multicolumn.blocks.column.settings.icon.options__12.label"
+            }
           ],
           "default": "armchair"
         },
-        { "type": "text", "id": "title", "label": "Title", "default": "Living room" },
-        { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Sofas, armchairs and coffee tables made for long evenings.</p>" },
-        { "type": "text", "id": "link_label", "label": "Link label", "default": "Explore" },
-        { "type": "url", "id": "link", "label": "Link" }
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.multicolumn.blocks.column.settings.title.label",
+          "default": "Living room"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "t:sections.multicolumn.blocks.column.settings.text.label",
+          "default": "<p>Sofas, armchairs and coffee tables made for long evenings.</p>"
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "t:sections.multicolumn.blocks.column.settings.link_label.label",
+          "default": "Explore"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.multicolumn.blocks.column.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Multicolumn",
+      "name": "t:sections.multicolumn.presets.presets__1.name",
       "blocks": [
-        { "type": "column" },
-        { "type": "column", "settings": { "title": "Bedroom", "text": "<p>Beds, bedside tables and soft textiles for slower mornings.</p>" } },
-        { "type": "column", "settings": { "title": "Dining", "text": "<p>Tables and chairs made for gathering, every day.</p>" } }
+        {
+          "type": "column"
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "Bedroom",
+            "text": "<p>Beds, bedside tables and soft textiles for slower mornings.</p>"
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "Dining",
+            "text": "<p>Tables and chairs made for gathering, every day.</p>"
+          }
+        }
       ]
     },
     {
-      "name": "Multicolumn — icons",
-      "settings": { "style": "icon", "columns": 4, "heading": "Why Haven", "align": "center", "color_scheme": "scheme-2" },
+      "name": "t:sections.multicolumn.presets.presets__2.name",
+      "settings": {
+        "style": "icon",
+        "columns": 4,
+        "heading": "Why Haven",
+        "align": "center",
+        "color_scheme": "scheme-2"
+      },
       "blocks": [
-        { "type": "column", "settings": { "icon": "truck", "title": "White-glove delivery", "text": "<p>Room of choice, set up and packaging removed.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "icon": "swatch", "title": "Free fabric samples", "text": "<p>Up to five swatches, delivered free.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "icon": "return", "title": "30-day returns", "text": "<p>Easy returns on unused pieces.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "icon": "hammer", "title": "Built to last", "text": "<p>Solid wood frames and a one-year warranty.</p>", "link_label": "" } }
+        {
+          "type": "column",
+          "settings": {
+            "icon": "truck",
+            "title": "White-glove delivery",
+            "text": "<p>Room of choice, set up and packaging removed.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "icon": "swatch",
+            "title": "Free fabric samples",
+            "text": "<p>Up to five swatches, delivered free.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": "<p>Easy returns on unused pieces.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "icon": "hammer",
+            "title": "Built to last",
+            "text": "<p>Solid wood frames and a one-year warranty.</p>",
+            "link_label": ""
+          }
+        }
       ]
     },
     {
-      "name": "Multicolumn — numbered",
-      "settings": { "style": "numbered", "columns": 3, "kicker": "How it works", "heading": "Your room, in three steps", "align": "left", "color_scheme": "scheme-3" },
+      "name": "t:sections.multicolumn.presets.presets__3.name",
+      "settings": {
+        "style": "numbered",
+        "columns": 3,
+        "kicker": "How it works",
+        "heading": "Your room, in three steps",
+        "align": "left",
+        "color_scheme": "scheme-3"
+      },
       "blocks": [
-        { "type": "column", "settings": { "title": "Measure your space", "text": "<p>Use our size guide and the dimensions on every product page.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "title": "Order free samples", "text": "<p>Feel the fabrics and finishes at home before you decide.</p>", "link_label": "" } },
-        { "type": "column", "settings": { "title": "We deliver & set up", "text": "<p>White-glove delivery to the room of your choice.</p>", "link_label": "" } }
+        {
+          "type": "column",
+          "settings": {
+            "title": "Measure your space",
+            "text": "<p>Use our size guide and the dimensions on every product page.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "Order free samples",
+            "text": "<p>Feel the fabrics and finishes at home before you decide.</p>",
+            "link_label": ""
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "title": "We deliver & set up",
+            "text": "<p>White-glove delivery to the room of your choice.</p>",
+            "link_label": ""
+          }
+        }
       ]
     }
   ]

@@ -253,3 +253,21 @@ Until you add photos, each image slot shows a warm line drawing.
 10. **Breakpoints:** standardised to mobile under 750px, tablet 750–989px and desktop 990px and up.
 11. **Order note and gift message:** saved as cart attributes ("Gift", "Gift message") and the cart note.
 12. **Release zip:** the QA pages `templates/index.sections-demo*.json` (`?view=sections-demo`, `-2`, `-3`) are excluded from the zip.
+
+## Keeping in step with the store builder
+
+The store builder's copy (`store-builder/themes/haven/src`) is the live version. It has these, applied there:
+- the hardening passes
+- the theme editor in nine languages (`t:` keys, `locales/*.schema.json`)
+- the add-ons kits in `scripts/theme-addons`, including the product-information blocks: Emoji benefits, Urgency text, Clickable discount, Shipping checkpoints and Quantity selector
+
+This repo was synced from that copy on 2026-10-15.
+
+After changing files here:
+1. Commit, then import the theme: `node scripts/import-theme.mjs haven ../haven-home-decor-theme`
+2. Key and translate any new editor labels:
+   - `node scripts/theme-schema-i18n.mjs haven`
+   - `railway run node scripts/i18n-translate.mjs schema`
+3. Copy `themes/haven/src` back here, so the two stay identical.
+
+Never import an older checkout of this repo: it would undo the fixes made in the app.

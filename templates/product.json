@@ -340,7 +340,7 @@
         "limit": 4,
         "columns": 4,
         "card_style": "plain",
-        "image_ratio": "portrait",
+        "image_ratio": "adapt",
         "show_quick_add": true,
         "color_scheme": "scheme-3"
       }

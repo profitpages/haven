@@ -26,37 +26,118 @@
 
 {% schema %}
 {
-  "name": "Fabric swatches",
+  "name": "t:sections.swatch-band.name",
   "class": "section-swatch-band",
   "max_blocks": 8,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Try before you buy" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Free fabric samples" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Feel the texture and see the colour in your own light. Choose up to five swatches — delivered free in 3–5 days.</p>" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Order free samples" },
-    { "type": "url", "id": "button_link", "label": "Button link", "info": "E.g. your sample product or a samples page." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-4" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.swatch-band.settings.kicker.label",
+      "default": "Try before you buy"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.swatch-band.settings.heading.label",
+      "default": "Free fabric samples"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.swatch-band.settings.text.label",
+      "default": "<p>Feel the texture and see the colour in your own light. Choose up to five swatches — delivered free in 3–5 days.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.swatch-band.settings.button_label.label",
+      "default": "Order free samples"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.swatch-band.settings.button_link.label",
+      "info": "t:sections.swatch-band.settings.button_link.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.swatch-band.settings.color_scheme.label",
+      "default": "scheme-4"
+    }
   ],
   "blocks": [
     {
-      "type": "swatch", "name": "Swatch",
+      "type": "swatch",
+      "name": "t:sections.swatch-band.blocks.swatch.name",
       "settings": [
-        { "type": "color", "id": "color", "label": "Colour", "default": "#e8e1d4" },
-        { "type": "image_picker", "id": "image", "label": "Fabric close-up", "info": "Optional. Replaces the colour." },
-        { "type": "text", "id": "name", "label": "Name", "default": "Ivory bouclé" },
-        { "type": "text", "id": "note", "label": "Note", "default": "Soft loop" }
+        {
+          "type": "color",
+          "id": "color",
+          "label": "t:sections.swatch-band.blocks.swatch.settings.color.label",
+          "default": "#e8e1d4"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.swatch-band.blocks.swatch.settings.image.label",
+          "info": "t:sections.swatch-band.blocks.swatch.settings.image.info"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "t:sections.swatch-band.blocks.swatch.settings.name.label",
+          "default": "Ivory bouclé"
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "t:sections.swatch-band.blocks.swatch.settings.note.label",
+          "default": "Soft loop"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Fabric swatches",
+      "name": "t:sections.swatch-band.presets.presets__1.name",
       "blocks": [
-        { "type": "swatch" },
-        { "type": "swatch", "settings": { "color": "#cfc3ae", "name": "Oat linen", "note": "Washable" } },
-        { "type": "swatch", "settings": { "color": "#9b8a73", "name": "Mushroom", "note": "Performance" } },
-        { "type": "swatch", "settings": { "color": "#6f725c", "name": "Olive velvet", "note": "Plush" } },
-        { "type": "swatch", "settings": { "color": "#3d3d39", "name": "Charcoal", "note": "Spill resistant" } }
+        {
+          "type": "swatch"
+        },
+        {
+          "type": "swatch",
+          "settings": {
+            "color": "#cfc3ae",
+            "name": "Oat linen",
+            "note": "Washable"
+          }
+        },
+        {
+          "type": "swatch",
+          "settings": {
+            "color": "#9b8a73",
+            "name": "Mushroom",
+            "note": "Performance"
+          }
+        },
+        {
+          "type": "swatch",
+          "settings": {
+            "color": "#6f725c",
+            "name": "Olive velvet",
+            "note": "Plush"
+          }
+        },
+        {
+          "type": "swatch",
+          "settings": {
+            "color": "#3d3d39",
+            "name": "Charcoal",
+            "note": "Spill resistant"
+          }
+        }
       ]
     }
   ]

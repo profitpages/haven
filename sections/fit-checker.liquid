@@ -41,26 +41,93 @@
 
 {% schema %}
 {
-  "name": "Will it fit?",
+  "name": "t:sections.fit-checker.name",
   "class": "section-fit-checker",
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Plan your space" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Will it fit?" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Measure the floor space and your narrowest doorway. We'll check them against this piece, leaving room to walk around it.</p>" },
     {
-      "type": "select", "id": "unit", "label": "Unit",
-      "options": [{ "value": "cm", "label": "Centimetres" }, { "value": "in", "label": "Inches" }],
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.fit-checker.settings.kicker.label",
+      "default": "Plan your space"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.fit-checker.settings.heading.label",
+      "default": "Will it fit?"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.fit-checker.settings.text.label",
+      "default": "<p>Measure the floor space and your narrowest doorway. We'll check them against this piece, leaving room to walk around it.</p>"
+    },
+    {
+      "type": "select",
+      "id": "unit",
+      "label": "t:sections.fit-checker.settings.unit.label",
+      "options": [
+        {
+          "value": "cm",
+          "label": "t:sections.fit-checker.settings.unit.options__1.label"
+        },
+        {
+          "value": "in",
+          "label": "t:sections.fit-checker.settings.unit.options__2.label"
+        }
+      ],
       "default": "cm"
     },
-    { "type": "range", "id": "clearance", "label": "Walkway clearance to suggest", "min": 0, "max": 100, "step": 5, "default": 60, "info": "In the unit above. Used to flag 'tight' fits." },
-    { "type": "header", "content": "Piece size (outside product pages)" },
-    { "type": "paragraph", "content": "On product pages the sizes come from the metafields custom.width, custom.depth and custom.height. The section hides when no width and depth are available." },
-    { "type": "number", "id": "width", "label": "Width" },
-    { "type": "number", "id": "depth", "label": "Depth" },
-    { "type": "number", "id": "height", "label": "Height" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Check the fit" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" }
+    {
+      "type": "range",
+      "id": "clearance",
+      "label": "t:sections.fit-checker.settings.clearance.label",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 60,
+      "info": "t:sections.fit-checker.settings.clearance.info"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.fit-checker.settings.header__6.content"
+    },
+    {
+      "type": "paragraph",
+      "content": "t:sections.fit-checker.settings.paragraph__7.content"
+    },
+    {
+      "type": "number",
+      "id": "width",
+      "label": "t:sections.fit-checker.settings.width.label"
+    },
+    {
+      "type": "number",
+      "id": "depth",
+      "label": "t:sections.fit-checker.settings.depth.label"
+    },
+    {
+      "type": "number",
+      "id": "height",
+      "label": "t:sections.fit-checker.settings.height.label"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.fit-checker.settings.button_label.label",
+      "default": "Check the fit"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.fit-checker.settings.color_scheme.label",
+      "default": "scheme-2"
+    }
   ],
-  "presets": [{ "name": "Will it fit?" }]
+  "presets": [
+    {
+      "name": "t:sections.fit-checker.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

@@ -47,27 +47,104 @@
 
 {% schema %}
 {
-  "name": "Room makeover",
+  "name": "t:sections.room-makeover.name",
   "class": "section-room-makeover",
   "settings": [
-    { "type": "image_picker", "id": "before_image", "label": "Before image" },
-    { "type": "image_picker", "id": "after_image", "label": "After image", "info": "Use the same angle and size as the before image." },
-    { "type": "text", "id": "before_label", "label": "Before label", "default": "Before" },
-    { "type": "text", "id": "after_label", "label": "After label", "default": "After" },
-    { "type": "range", "id": "start", "label": "Divider start position", "min": 10, "max": 90, "step": 5, "unit": "%", "default": 50 },
     {
-      "type": "select", "id": "copy_side", "label": "Text position",
-      "options": [{ "value": "right", "label": "Right" }, { "value": "left", "label": "Left" }],
+      "type": "image_picker",
+      "id": "before_image",
+      "label": "t:sections.room-makeover.settings.before_image.label"
+    },
+    {
+      "type": "image_picker",
+      "id": "after_image",
+      "label": "t:sections.room-makeover.settings.after_image.label",
+      "info": "t:sections.room-makeover.settings.after_image.info"
+    },
+    {
+      "type": "text",
+      "id": "before_label",
+      "label": "t:sections.room-makeover.settings.before_label.label",
+      "default": "Before"
+    },
+    {
+      "type": "text",
+      "id": "after_label",
+      "label": "t:sections.room-makeover.settings.after_label.label",
+      "default": "After"
+    },
+    {
+      "type": "range",
+      "id": "start",
+      "label": "t:sections.room-makeover.settings.start.label",
+      "min": 10,
+      "max": 90,
+      "step": 5,
+      "unit": "%",
+      "default": 50
+    },
+    {
+      "type": "select",
+      "id": "copy_side",
+      "label": "t:sections.room-makeover.settings.copy_side.label",
+      "options": [
+        {
+          "value": "right",
+          "label": "t:sections.room-makeover.settings.copy_side.options__1.label"
+        },
+        {
+          "value": "left",
+          "label": "t:sections.room-makeover.settings.copy_side.options__2.label"
+        }
+      ],
       "default": "right"
     },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Room makeover" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "One sofa, a whole new room" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Drag to see how a few considered pieces changed this living room — softer light, warmer textures and space to breathe.</p>" },
-    { "type": "product_list", "id": "products", "label": "Pieces in this room", "limit": 4 },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop this room" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.room-makeover.settings.kicker.label",
+      "default": "Room makeover"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.room-makeover.settings.heading.label",
+      "default": "One sofa, a whole new room"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.room-makeover.settings.text.label",
+      "default": "<p>Drag to see how a few considered pieces changed this living room — softer light, warmer textures and space to breathe.</p>"
+    },
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "t:sections.room-makeover.settings.products.label",
+      "limit": 4
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.room-makeover.settings.button_label.label",
+      "default": "Shop this room"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.room-makeover.settings.button_link.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.room-makeover.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Room makeover" }]
+  "presets": [
+    {
+      "name": "t:sections.room-makeover.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

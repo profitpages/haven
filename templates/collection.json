@@ -16,7 +16,7 @@
         "filter_layout": "drawer",
         "columns": 4,
         "card_style": "plain",
-        "image_ratio": "haven",
+        "image_ratio": "adapt",
         "quick_add_position": "overlay",
         "per_page": 12,
         "load_more": true
@@ -114,7 +114,7 @@
         "limit": 4,
         "columns": 4,
         "card_style": "plain",
-        "image_ratio": "portrait",
+        "image_ratio": "adapt",
         "show_quick_add": false,
         "color_scheme": "scheme-4"
       }

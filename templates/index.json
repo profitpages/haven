@@ -125,7 +125,7 @@
         "limit": 4,
         "columns": 4,
         "card_style": "plain",
-        "image_ratio": "haven",
+        "image_ratio": "adapt",
         "quick_add_position": "below",
         "color_scheme": "scheme-1"
       }
@@ -158,7 +158,7 @@
         "limit": 4,
         "columns": 4,
         "card_style": "plain",
-        "image_ratio": "haven",
+        "image_ratio": "adapt",
         "show_rating": false,
         "color_scheme": "scheme-1"
       }
