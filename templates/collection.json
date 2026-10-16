@@ -149,7 +149,7 @@
           "type": "buttons",
           "settings": {
             "label": "Read our design philosophy",
-            "style": "link",
+            "style": "outline",
             "label2": ""
           }
         }
